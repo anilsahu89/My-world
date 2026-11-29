@@ -1,8 +1,8 @@
 {
- "updated_at": "29 Nov 2026 05:39:29 IST",
+ "updated_at": "29 Nov 2026 05:54:35 IST",
  "status": "RUNNING",
  "summary": {
-  "open_count": 0,
+  "open_count": 1,
   "closed_count": 70,
   "realized_total": -5.21,
   "unrealized": 0,
@@ -10,7 +10,24 @@
   "losses": 53,
   "win_rate": 24.3
  },
- "open": [],
+ "open": [
+  {
+   "id": 71,
+   "session": "2026-11-29",
+   "setup": "oh",
+   "symbol": "BTC",
+   "side": "SELL",
+   "qty": 0.001,
+   "entry_time": "05:54:34",
+   "entry_price": 59128.11,
+   "sl_price": 59611.28,
+   "exit_time": null,
+   "exit_price": null,
+   "reason": null,
+   "pnl": 0.0,
+   "ltp": 59128.11
+  }
+ ],
  "closed": [
   {
    "id": 70,
