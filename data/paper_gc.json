@@ -1,11 +1,11 @@
 {
- "updated_at": "29 Nov 2026 13:32:21 IST",
+ "updated_at": "29 Nov 2026 13:47:20 IST",
  "status": "RUNNING",
  "summary": {
   "open_count": 1,
   "closed_count": 70,
   "realized_total": -5.21,
-  "unrealized": -0.1,
+  "unrealized": -0.13,
   "wins": 17,
   "losses": 53,
   "win_rate": 24.3
@@ -24,8 +24,8 @@
    "exit_time": null,
    "exit_price": null,
    "reason": null,
-   "pnl": -0.1,
-   "ltp": 59232.71
+   "pnl": -0.13,
+   "ltp": 59259.08
   }
  ],
  "closed": [
