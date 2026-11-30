@@ -1,5 +1,5 @@
 {
- "updated_at": "30 Nov 2026 09:30:22 IST",
+ "updated_at": "30 Nov 2026 09:33:32 IST",
  "feed": "angel",
  "feed_note": "Angel SmartAPI live feed (cloud, no Mac)",
  "status": "RUNNING",
@@ -23,25 +23,108 @@
   "max_stop_pct": 1.5,
   "max_per_setup": 3
  },
- "vol_blocked": {},
+ "vol_blocked": {
+  "ol": {
+   "low_vol": 60,
+   "no_vol_data": 0
+  },
+  "oh": {
+   "low_vol": 0,
+   "no_vol_data": 0
+  }
+ },
  "trend_blocked": {},
  "vwap_blocked": {},
- "stop_blocked": {},
- "vol_audit": {},
+ "stop_blocked": {
+  "ol": {
+   "TARIL": 3.01,
+   "LODHA": 2.64,
+   "ITCHOTELS": 2.2,
+   "ANGELONE": 2.16
+  },
+  "oh": {}
+ },
+ "vol_audit": {
+  "ol": {
+   "ITCHOTELS": 27.8,
+   "ADANIENT": 4.28,
+   "IKS": 3.63,
+   "CIEINDIA": 2.83,
+   "CONCORDBIO": 2.69,
+   "DALBHARAT": 2.28,
+   "ANGELONE": 2.18,
+   "LODHA": 2.05,
+   "J&KBANK": 2.01,
+   "BRITANNIA": 1.82,
+   "TARIL": 1.73,
+   "TATAINVEST": 1.64,
+   "GRAPHITE": 1.46,
+   "TEGA": 1.43,
+   "SCHNEIDER": 1.43
+  },
+  "oh": {}
+ },
  "engine_errors": [],
  "summary": {
-  "open_count": 0,
+  "open_count": 2,
   "closed_count": 270,
-  "trades_today": 0,
+  "trades_today": 2,
   "today_pnl": 0,
   "realized_total": -2223.32,
   "unrealized": 0,
   "wins": 119,
   "losses": 151,
   "win_rate": 44.1,
-  "days": 40
+  "days": 41
  },
- "open": [],
+ "open": [
+  {
+   "id": 277,
+   "date": "2026-11-30",
+   "setup": "ol",
+   "symbol": "ADANIENT",
+   "side": "BUY",
+   "qty": 3,
+   "entry_time": "09:32:34",
+   "entry_price": 2653.1,
+   "candle_stop": 2650.0,
+   "sl_price": 2623.5,
+   "exit_time": null,
+   "exit_price": null,
+   "reason": null,
+   "pnl": 0.0,
+   "feed": "angel",
+   "rules": "v3-17nov",
+   "vol_ratio": 4.28,
+   "stop_pct": 0.12,
+   "open_px": 2650.1,
+   "ltp": 2653.1,
+   "pnl_pct": 0.0
+  },
+  {
+   "id": 278,
+   "date": "2026-11-30",
+   "setup": "ol",
+   "symbol": "J&KBANK",
+   "side": "BUY",
+   "qty": 24,
+   "entry_time": "09:32:34",
+   "entry_price": 168.92,
+   "candle_stop": 166.5,
+   "sl_price": 164.84,
+   "exit_time": null,
+   "exit_price": null,
+   "reason": null,
+   "pnl": 0.0,
+   "feed": "angel",
+   "rules": "v3-17nov",
+   "vol_ratio": 2.01,
+   "stop_pct": 1.43,
+   "open_px": 166.5,
+   "ltp": 168.92,
+   "pnl_pct": 0.0
+  }
+ ],
  "closed": [
   {
    "id": 274,
@@ -4935,6 +5018,16 @@
    "wins": 1,
    "losses": 2,
    "pnl": -64.84,
+   "cum": -2223.32
+  },
+  {
+   "date": "2026-11-30",
+   "trades": 2,
+   "ol": 2,
+   "oh": 0,
+   "wins": 0,
+   "losses": 0,
+   "pnl": 0,
    "cum": -2223.32
   }
  ]
