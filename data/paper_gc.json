@@ -1,8 +1,8 @@
 {
- "updated_at": "30 Nov 2026 05:19:02 IST",
+ "updated_at": "30 Nov 2026 05:30:24 IST",
  "status": "RUNNING",
  "summary": {
-  "open_count": 0,
+  "open_count": 1,
   "closed_count": 71,
   "realized_total": -5.69,
   "unrealized": 0,
@@ -10,7 +10,24 @@
   "losses": 54,
   "win_rate": 23.9
  },
- "open": [],
+ "open": [
+  {
+   "id": 72,
+   "session": "2026-11-29",
+   "setup": "ol",
+   "symbol": "GOLD",
+   "side": "BUY",
+   "qty": 0.0162,
+   "entry_time": "05:30:23",
+   "entry_price": 3708.1,
+   "sl_price": 3673.14,
+   "exit_time": null,
+   "exit_price": null,
+   "reason": null,
+   "pnl": 0.0,
+   "ltp": 3708.1
+  }
+ ],
  "closed": [
   {
    "id": 71,
