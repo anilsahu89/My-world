@@ -1,6 +1,6 @@
 {
   "strategy": "hm-btc-gold",
-  "scanned_at": "2026-11-30 17:13:04 IST",
+  "scanned_at": "2026-11-30 17:28:00 IST",
   "status": "success",
   "signals": 0,
   "open": [
@@ -720,5 +720,5 @@
       ]
     ]
   },
-  "text_report": "HM BTC/GOLD desk \u2014 Mon 30 Nov 2026 17:13\n\nBTC  1h      2026-11-30 10:00  RSI  46.5 red  51.5 green  41.6 gap   -5.0 ang   1.07   \u26a0\nBTC  daily   2026-11-29 00:00  RSI  30.9 red  24.2 green  28.4 gap    6.6 ang   0.64  \nBTC  weekly  2026-11-27 00:00  RSI  26.9 red  51.1 green  27.2 gap  -24.2 ang   -6.8  (state, not fresh) \u26a0\nGOLD weekly  2026-11-27 00:00  RSI  31.6 red  39.6 green  29.6 gap   -8.0 ang  -3.15  (state, not fresh) \u26a0\n\n  BTC (1h): fast line touched RSI after separation \u2014 exhaustion warning\n  BTC (weekly): fast line touched RSI after separation \u2014 exhaustion warning\n  GOLD (weekly): fast line touched RSI after separation \u2014 exhaustion warning\n\nOpen paper positions: 3\n  2026-10-09 00:00 GOLD weekly  GAP-ANGLE-SELL          SHORT @ 4216.3 (25,000)\n  2026-11-30 05:00 BTC  1h      GAP-ANGLE-SELL-OVER50   SHORT @ 60026.4 (12,500)\n  2026-11-30 05:00 BTC  1h      NEW-LOW-TRICK-SHORT     SHORT @ 60026.4 (25,000)"
+  "text_report": "HM BTC/GOLD desk \u2014 Mon 30 Nov 2026 17:28\n\nBTC  1h      2026-11-30 10:00  RSI  46.5 red  51.5 green  41.6 gap   -5.0 ang   1.07   \u26a0\nBTC  daily   2026-11-29 00:00  RSI  30.9 red  24.2 green  28.4 gap    6.6 ang   0.64  \nBTC  weekly  2026-11-27 00:00  RSI  26.9 red  51.1 green  27.2 gap  -24.2 ang   -6.8  (state, not fresh) \u26a0\nGOLD weekly  2026-11-27 00:00  RSI  31.6 red  39.6 green  29.6 gap   -8.0 ang  -3.15  (state, not fresh) \u26a0\n\n  BTC (1h): fast line touched RSI after separation \u2014 exhaustion warning\n  BTC (weekly): fast line touched RSI after separation \u2014 exhaustion warning\n  GOLD (weekly): fast line touched RSI after separation \u2014 exhaustion warning\n\nOpen paper positions: 3\n  2026-10-09 00:00 GOLD weekly  GAP-ANGLE-SELL          SHORT @ 4216.3 (25,000)\n  2026-11-30 05:00 BTC  1h      GAP-ANGLE-SELL-OVER50   SHORT @ 60026.4 (12,500)\n  2026-11-30 05:00 BTC  1h      NEW-LOW-TRICK-SHORT     SHORT @ 60026.4 (25,000)"
 }
