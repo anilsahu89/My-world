@@ -1,6 +1,6 @@
 {
- "updated_at": "27 Nov 2026 19:17 IST",
- "bhav_date": "2026-11-27",
+ "updated_at": "30 Nov 2026 19:28 IST",
+ "bhav_date": "2026-11-30",
  "desk": "NIFTY Long-Term Premium",
  "status": "RUNNING",
  "strategy": {
@@ -11,62 +11,158 @@
   "source": "NK Stock Talk session 2026-10-03; rules doc NK_NIFTY_PREMIUM_RULES.md"
  },
  "levels": {
-  "spot": 25588.9,
-  "weekly_20sma": 23947.8,
-  "near_iv": 0.136,
+  "spot": 26026.3,
+  "weekly_20sma": 24038.6,
+  "near_iv": 0.184,
   "bias": "above 20W-SMA (call side)"
  },
  "board": [
   {
    "expiry": "2027-01-25",
-   "strike": 26250.0,
-   "opt": "PE",
-   "dte": 59,
-   "price": 714.0,
-   "vol": 10,
-   "fair": 777.6,
-   "discount": 0.082,
-   "edge_pts": 63.6,
-   "own_iv": 0.12
+   "strike": 27300.0,
+   "opt": "CE",
+   "dte": 56,
+   "price": 186.75,
+   "vol": 967,
+   "fair": 362.2,
+   "discount": 0.484,
+   "edge_pts": 175.5,
+   "own_iv": 0.132
   },
   {
    "expiry": "2027-01-25",
-   "strike": 26050.0,
-   "opt": "PE",
-   "dte": 59,
-   "price": 634.05,
-   "vol": 47,
-   "fair": 660.5,
-   "discount": 0.04,
-   "edge_pts": 26.4,
-   "own_iv": 0.13
+   "strike": 27200.0,
+   "opt": "CE",
+   "dte": 56,
+   "price": 206.65,
+   "vol": 1283,
+   "fair": 391.5,
+   "discount": 0.472,
+   "edge_pts": 184.9,
+   "own_iv": 0.131
+  },
+  {
+   "expiry": "2027-01-25",
+   "strike": 27250.0,
+   "opt": "CE",
+   "dte": 56,
+   "price": 201.6,
+   "vol": 347,
+   "fair": 376.7,
+   "discount": 0.465,
+   "edge_pts": 175.1,
+   "own_iv": 0.133
+  },
+  {
+   "expiry": "2027-01-25",
+   "strike": 27100.0,
+   "opt": "CE",
+   "dte": 56,
+   "price": 236.2,
+   "vol": 500,
+   "fair": 422.6,
+   "discount": 0.441,
+   "edge_pts": 186.4,
+   "own_iv": 0.132
+  },
+  {
+   "expiry": "2027-01-25",
+   "strike": 27150.0,
+   "opt": "CE",
+   "dte": 56,
+   "price": 229.05,
+   "vol": 123,
+   "fair": 406.8,
+   "discount": 0.437,
+   "edge_pts": 177.8,
+   "own_iv": 0.134
+  },
+  {
+   "expiry": "2027-01-25",
+   "strike": 27000.0,
+   "opt": "CE",
+   "dte": 56,
+   "price": 265.6,
+   "vol": 12327,
+   "fair": 455.5,
+   "discount": 0.417,
+   "edge_pts": 189.9,
+   "own_iv": 0.133
+  },
+  {
+   "expiry": "2027-01-25",
+   "strike": 26850.0,
+   "opt": "CE",
+   "dte": 56,
+   "price": 297.9,
+   "vol": 14,
+   "fair": 508.4,
+   "discount": 0.414,
+   "edge_pts": 210.5,
+   "own_iv": 0.129
+  },
+  {
+   "expiry": "2027-01-25",
+   "strike": 27050.0,
+   "opt": "CE",
+   "dte": 56,
+   "price": 260.35,
+   "vol": 45,
+   "fair": 438.8,
+   "discount": 0.407,
+   "edge_pts": 178.5,
+   "own_iv": 0.135
+  },
+  {
+   "expiry": "2027-01-25",
+   "strike": 26900.0,
+   "opt": "CE",
+   "dte": 56,
+   "price": 301.0,
+   "vol": 564,
+   "fair": 490.3,
+   "discount": 0.386,
+   "edge_pts": 189.3,
+   "own_iv": 0.134
+  },
+  {
+   "expiry": "2027-01-25",
+   "strike": 26950.0,
+   "opt": "CE",
+   "dte": 56,
+   "price": 290.05,
+   "vol": 158,
+   "fair": 472.6,
+   "discount": 0.386,
+   "edge_pts": 182.6,
+   "own_iv": 0.135
   }
  ],
  "blocked": [],
  "open": [
   {
-   "id": 14,
+   "id": 15,
    "side": "call",
-   "entry": "2026-11-25",
-   "days": 3,
-   "points": 11.5,
+   "entry": "2026-11-30",
+   "days": 1,
+   "points": 0.0,
    "structure": "calendar",
    "far": {
     "expiry": "2027-01-25",
-    "strike": 27100.0,
+    "strike": 27300.0,
     "qty": 225,
-    "entry": 233.35,
-    "mark": 154.9,
+    "entry": 186.75,
+    "mark": 186.75,
     "exit": null,
     "exit_date": null
    },
    "shorts": [
     {
      "expiry": "2026-12-01",
-     "strike": 26100.0,
+     "strike": 26300.0,
      "qty": 225,
-     "entry": 112.85,
-     "mark": 22.9,
+     "entry": 21.9,
+     "mark": 21.9,
      "exit": null,
      "exit_date": null
     }
@@ -177,22 +273,33 @@
    "id": 14,
    "side": "call",
    "entry": "2026-11-25",
+   "exit": "2026-11-30",
+   "reason": "TIME",
+   "points": 45.6,
+   "pnl": 10260.0,
+   "structure": "calendar",
+   "discount_at_entry": 0.289
+  },
+  {
+   "id": 15,
+   "side": "call",
+   "entry": "2026-11-30",
    "exit": null,
    "reason": null,
    "points": null,
    "pnl": null,
    "structure": "calendar",
-   "discount_at_entry": 0.289
+   "discount_at_entry": 0.484
   }
  ],
  "summary": {
-  "trades": 10,
-  "closed": 9,
+  "trades": 11,
+  "closed": 10,
   "open": 1,
-  "this_month": 6,
-  "wins": 6,
-  "win_rate": 66.7,
-  "realized": 64102.5,
-  "unrealized": 2587.5
+  "this_month": 7,
+  "wins": 7,
+  "win_rate": 70.0,
+  "realized": 74362.5,
+  "unrealized": 0.0
  }
 }
