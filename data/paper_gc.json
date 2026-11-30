@@ -1,33 +1,16 @@
 {
- "updated_at": "30 Nov 2026 11:11:49 IST",
+ "updated_at": "30 Nov 2026 11:26:59 IST",
  "status": "RUNNING",
  "summary": {
-  "open_count": 1,
-  "closed_count": 72,
-  "realized_total": -6.07,
-  "unrealized": -0.44,
+  "open_count": 0,
+  "closed_count": 73,
+  "realized_total": -6.64,
+  "unrealized": 0,
   "wins": 17,
-  "losses": 55,
-  "win_rate": 23.6
+  "losses": 56,
+  "win_rate": 23.3
  },
- "open": [
-  {
-   "id": 72,
-   "session": "2026-11-29",
-   "setup": "ol",
-   "symbol": "GOLD",
-   "side": "BUY",
-   "qty": 0.0162,
-   "entry_time": "05:30:23",
-   "entry_price": 3708.1,
-   "sl_price": 3673.14,
-   "exit_time": null,
-   "exit_price": null,
-   "reason": null,
-   "pnl": -0.44,
-   "ltp": 3681.1
-  }
- ],
+ "open": [],
  "closed": [
   {
    "id": 73,
@@ -58,6 +41,21 @@
    "exit_price": 59611.28,
    "reason": "SL",
    "pnl": -0.48
+  },
+  {
+   "id": 72,
+   "session": "2026-11-29",
+   "setup": "ol",
+   "symbol": "GOLD",
+   "side": "BUY",
+   "qty": 0.0162,
+   "entry_time": "05:30:23",
+   "entry_price": 3708.1,
+   "sl_price": 3673.14,
+   "exit_time": "11:26:58",
+   "exit_price": 3673.14,
+   "reason": "SL",
+   "pnl": -0.57
   },
   {
    "id": 70,
