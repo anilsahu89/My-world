@@ -4842,7 +4842,8 @@
    "rules": "v3-17nov",
    "vol_ratio": 4.28,
    "stop_pct": 0.12,
-   "open_px": 2650.1
+   "open_px": 2650.1,
+   "mark_1200": 2682.0
   },
   {
    "id": 278,
@@ -4886,7 +4887,8 @@
    "rules": "v3-17nov",
    "vol_ratio": 2.02,
    "stop_pct": 1.45,
-   "open_px": 380.05
+   "open_px": 380.05,
+   "mark_1200": 387.2
   }
  ],
  "seeded": true,
