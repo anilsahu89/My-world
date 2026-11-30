@@ -1,5 +1,5 @@
 {
- "updated_at": "30 Nov 2026 11:37:36 IST",
+ "updated_at": "30 Nov 2026 11:42:37 IST",
  "feed": "angel",
  "feed_note": "Angel SmartAPI live feed (cloud, no Mac)",
  "status": "RUNNING",
@@ -71,7 +71,7 @@
   "trades_today": 3,
   "today_pnl": -58.8,
   "realized_total": -2282.12,
-  "unrealized": 128.2,
+  "unrealized": 152.7,
   "wins": 119,
   "losses": 152,
   "win_rate": 43.9,
@@ -92,14 +92,14 @@
    "exit_time": null,
    "exit_price": null,
    "reason": null,
-   "pnl": 67.2,
+   "pnl": 92.7,
    "feed": "angel",
    "rules": "v3-17nov",
    "vol_ratio": 4.28,
    "stop_pct": 0.12,
    "open_px": 2650.1,
-   "ltp": 2675.5,
-   "pnl_pct": 0.84
+   "ltp": 2684.0,
+   "pnl_pct": 1.16
   },
   {
    "id": 279,
@@ -115,14 +115,14 @@
    "exit_time": null,
    "exit_price": null,
    "reason": null,
-   "pnl": 61.0,
+   "pnl": 60.0,
    "feed": "angel",
    "rules": "v3-17nov",
    "vol_ratio": 2.02,
    "stop_pct": 1.45,
    "open_px": 380.05,
-   "ltp": 391.7,
-   "pnl_pct": 1.58
+   "ltp": 391.6,
+   "pnl_pct": 1.56
   }
  ],
  "closed": [
