@@ -1,6 +1,6 @@
 {
   "strategy": "hm-btc-gold",
-  "scanned_at": "2026-11-30 09:14:31 IST",
+  "scanned_at": "2026-11-30 09:29:13 IST",
   "status": "success",
   "signals": 1,
   "open": [
@@ -655,11 +655,11 @@
         "BTC",
         "1h",
         "2026-11-30 02:00",
-        60.8,
-        56.7,
-        57.6,
+        60.7,
+        56.6,
+        57.5,
         4.1,
-        1.84,
+        1.82,
         "GAP-ANGLE-BUY"
       ],
       [
@@ -697,5 +697,5 @@
       ]
     ]
   },
-  "text_report": "HM BTC/GOLD desk \u2014 Mon 30 Nov 2026 09:14\n\nBTC  1h      2026-11-30 02:00  RSI  60.8 red  56.7 green  57.6 gap    4.1 ang   1.84  GAP-ANGLE-BUY\nBTC  daily   2026-11-28 00:00  RSI  25.5 red  23.6 green  26.6 gap    1.9 ang  -0.88  \nBTC  weekly  2026-11-27 00:00  RSI  26.9 red  51.1 green  27.2 gap  -24.2 ang   -6.8  (state, not fresh) \u26a0\nGOLD weekly  2026-11-27 00:00  RSI  31.6 red  39.6 green  29.6 gap   -8.0 ang  -3.15  (state, not fresh) \u26a0\n\n  BTC (weekly): fast line touched RSI after separation \u2014 exhaustion warning\n  GOLD (weekly): fast line touched RSI after separation \u2014 exhaustion warning\n\nOpen paper positions: 2\n  2026-10-09 00:00 GOLD weekly  GAP-ANGLE-SELL          SHORT @ 4216.3 (25,000)\n  2026-11-30 02:00 BTC  1h      GAP-ANGLE-BUY           LONG  @ 60351.78 (25,000)"
+  "text_report": "HM BTC/GOLD desk \u2014 Mon 30 Nov 2026 09:29\n\nBTC  1h      2026-11-30 02:00  RSI  60.7 red  56.6 green  57.5 gap    4.1 ang   1.82  GAP-ANGLE-BUY\nBTC  daily   2026-11-28 00:00  RSI  25.5 red  23.6 green  26.6 gap    1.9 ang  -0.88  \nBTC  weekly  2026-11-27 00:00  RSI  26.9 red  51.1 green  27.2 gap  -24.2 ang   -6.8  (state, not fresh) \u26a0\nGOLD weekly  2026-11-27 00:00  RSI  31.6 red  39.6 green  29.6 gap   -8.0 ang  -3.15  (state, not fresh) \u26a0\n\n  BTC (weekly): fast line touched RSI after separation \u2014 exhaustion warning\n  GOLD (weekly): fast line touched RSI after separation \u2014 exhaustion warning\n\nOpen paper positions: 2\n  2026-10-09 00:00 GOLD weekly  GAP-ANGLE-SELL          SHORT @ 4216.3 (25,000)\n  2026-11-30 02:00 BTC  1h      GAP-ANGLE-BUY           LONG  @ 60351.78 (25,000)"
 }
