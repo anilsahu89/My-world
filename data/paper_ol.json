@@ -1,5 +1,5 @@
 {
- "updated_at": "01 Dec 2026 14:58:04 IST",
+ "updated_at": "01 Dec 2026 15:01:33 IST",
  "feed": "angel",
  "feed_note": "Angel SmartAPI live feed (cloud, no Mac)",
  "status": "RUNNING",
@@ -83,18 +83,19 @@
  },
  "engine_errors": [],
  "summary": {
-  "open_count": 1,
-  "closed_count": 275,
+  "open_count": 0,
+  "closed_count": 276,
   "trades_today": 1,
-  "today_pnl": 0,
-  "realized_total": -2101.22,
-  "unrealized": -32.7,
+  "today_pnl": -26.7,
+  "realized_total": -2127.92,
+  "unrealized": 0,
   "wins": 121,
-  "losses": 154,
-  "win_rate": 44.0,
+  "losses": 155,
+  "win_rate": 43.8,
   "days": 42
  },
- "open": [
+ "open": [],
+ "closed": [
   {
    "id": 282,
    "date": "2026-12-01",
@@ -106,10 +107,10 @@
    "entry_price": 819.3,
    "candle_stop": 810.8,
    "sl_price": 802.69,
-   "exit_time": null,
-   "exit_price": null,
-   "reason": null,
-   "pnl": -32.7,
+   "exit_time": "15:01:06",
+   "exit_price": 814.85,
+   "reason": "EOD",
+   "pnl": -26.7,
    "feed": "angel",
    "rules": "v3-17nov",
    "vol_ratio": 2.04,
@@ -117,12 +118,8 @@
    "open_px": 810.8,
    "mark_1200": 818.35,
    "mark_1230": 819.0,
-   "mark_1300": 821.85,
-   "ltp": 813.85,
-   "pnl_pct": -0.67
-  }
- ],
- "closed": [
+   "mark_1300": 821.85
+  },
   {
    "id": 280,
    "date": "2026-11-30",
@@ -5134,9 +5131,9 @@
    "ol": 1,
    "oh": 0,
    "wins": 0,
-   "losses": 0,
-   "pnl": 0,
-   "cum": -2101.22
+   "losses": 1,
+   "pnl": -26.7,
+   "cum": -2127.92
   }
  ]
 }
