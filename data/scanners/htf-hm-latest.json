@@ -1,12 +1,12 @@
 {
  "date": "2026-12-01",
- "updated_at": "01 Dec 2026 10:31:10 IST",
+ "updated_at": "01 Dec 2026 11:02:59 IST",
  "desk": "Intraday HM",
  "rule": "Intraday HM — HTF bias (weekly+daily) then 1H entry. BUY: weekly&daily BUY → 1H momentum. SELL: weekly&daily SELL → 1H sell-zone. EOD 15:15 · SL 3×1H · 1.5R · RSI86/HM-FLIP. ₹10k · max 5 · max 3/day · NSE-200.",
  "book": {
   "capital": 100000.0,
-  "open": 1,
-  "invested": 9900.0,
+  "open": 2,
+  "invested": 19845.44,
   "realized": 272.71,
   "wins": 10,
   "losses": 14,
@@ -15,6 +15,13 @@
  "signals": [
   {
    "symbol": "ATGL",
+   "side": "SELL",
+   "weekly": "SELL-MOMENTUM",
+   "daily": "SELL-MOMENTUM",
+   "setup": "IHM-SELL"
+  },
+  {
+   "symbol": "SAIL",
    "side": "SELL",
    "weekly": "SELL-MOMENTUM",
    "daily": "SELL-MOMENTUM",
@@ -46,7 +53,34 @@
    "htf_weekly": "SELL-MOMENTUM",
    "htf_daily": "SELL-MOMENTUM",
    "notes": "HTF SELL-MOMENTUM/SELL-MOMENTUM → 1H IHM-SELL",
-   "ltp": 550.0,
+   "ltp": 549.85,
+   "live_pnl": 2.7,
+   "live_pct": 0.03
+  },
+  {
+   "id": 26,
+   "symbol": "SAIL",
+   "side": "SELL",
+   "setup": "IHM-SELL",
+   "signal_date": "2026-12-01",
+   "entry_date": "2026-12-01",
+   "entry_time": "11:02",
+   "entry": 163.04,
+   "qty": 61,
+   "invested": 9945.44,
+   "rsi_entry": 47.8,
+   "sl": 164.5,
+   "tgt": 160.85,
+   "status": "OPEN",
+   "exit_date": "",
+   "exit_time": "",
+   "exit": 0.0,
+   "reason": "",
+   "pnl": 0.0,
+   "htf_weekly": "SELL-MOMENTUM",
+   "htf_daily": "SELL-MOMENTUM",
+   "notes": "HTF SELL-MOMENTUM/SELL-MOMENTUM → 1H IHM-SELL",
+   "ltp": 163.04,
    "live_pnl": 0.0
   }
  ],

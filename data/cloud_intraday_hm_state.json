@@ -1,6 +1,6 @@
 {
  "version": 1,
- "next_id": 26,
+ "next_id": 27,
  "trades": [
   {
    "id": 1,
@@ -670,7 +670,34 @@
    "htf_weekly": "SELL-MOMENTUM",
    "htf_daily": "SELL-MOMENTUM",
    "notes": "HTF SELL-MOMENTUM/SELL-MOMENTUM → 1H IHM-SELL",
-   "ltp": 550.0,
+   "ltp": 549.85,
+   "live_pnl": 2.7,
+   "live_pct": 0.03
+  },
+  {
+   "id": 26,
+   "symbol": "SAIL",
+   "side": "SELL",
+   "setup": "IHM-SELL",
+   "signal_date": "2026-12-01",
+   "entry_date": "2026-12-01",
+   "entry_time": "11:02",
+   "entry": 163.04,
+   "qty": 61,
+   "invested": 9945.44,
+   "rsi_entry": 47.8,
+   "sl": 164.5,
+   "tgt": 160.85,
+   "status": "OPEN",
+   "exit_date": "",
+   "exit_time": "",
+   "exit": 0.0,
+   "reason": "",
+   "pnl": 0.0,
+   "htf_weekly": "SELL-MOMENTUM",
+   "htf_daily": "SELL-MOMENTUM",
+   "notes": "HTF SELL-MOMENTUM/SELL-MOMENTUM → 1H IHM-SELL",
+   "ltp": 163.04,
    "live_pnl": 0.0
   }
  ]
