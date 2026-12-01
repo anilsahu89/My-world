@@ -1181,11 +1181,11 @@
    "entry_time": "05:34:43",
    "entry_price": 3645.3,
    "sl_price": 3722.02,
-   "exit_time": null,
-   "exit_price": null,
-   "reason": null,
-   "pnl": null,
-   "status": "OPEN"
+   "exit_time": "22:44:52",
+   "exit_price": 3638.4,
+   "reason": "EOD",
+   "pnl": 0.11,
+   "status": "CLOSED"
   },
   {
    "id": 75,
