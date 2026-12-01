@@ -3,9 +3,9 @@
  "next_id": 18,
  "trades": [],
  "decisions": [],
- "day": "2026-11-27",
+ "day": "2026-12-01",
  "day_losses": 0,
- "done_date": "2026-11-27",
+ "done_date": "2026-12-01",
  "btc": {
   "position": {
    "side": "LONG",
@@ -865,7 +865,7 @@
     "detail": "LONG @ 59567 (notional \u20b91L \u2248 0.018653 BTC)"
    }
   ],
-  "peak": 60308.6484375,
+  "peak": 60380.078125,
   "trough": 57798.26953125
  },
  "reversal_used": true
