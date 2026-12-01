@@ -1,5 +1,5 @@
 {
- "updated_at": "01 Dec 2026 09:35:24 IST",
+ "updated_at": "01 Dec 2026 09:38:13 IST",
  "feed": "angel",
  "feed_note": "Angel SmartAPI live feed (cloud, no Mac)",
  "status": "RUNNING",
@@ -25,7 +25,7 @@
  },
  "vol_blocked": {
   "ol": {
-   "low_vol": 0,
+   "low_vol": 37,
    "no_vol_data": 0
   },
   "oh": {
@@ -38,9 +38,31 @@
   "ol": 0,
   "oh": 12
  },
- "stop_blocked": {},
+ "stop_blocked": {
+  "ol": {
+   "ZENTEC": 2.03,
+   "SWANCORP": 1.92
+  },
+  "oh": {}
+ },
  "vol_audit": {
-  "ol": {},
+  "ol": {
+   "ANANDRATHI": 2.68,
+   "SWANCORP": 2.61,
+   "CAPLIPOINT": 2.43,
+   "GRAPHITE": 2.04,
+   "JBMA": 1.95,
+   "ZENTEC": 1.73,
+   "CHALET": 1.56,
+   "ABDL": 1.33,
+   "TIMKEN": 1.32,
+   "IRCON": 1.25,
+   "OLECTRA": 1.25,
+   "RVNL": 1.23,
+   "ABB": 1.14,
+   "IGL": 1.08,
+   "AARTIIND": 1.04
+  },
   "oh": {
    "PHOENIXLTD": 14.42,
    "NCC": 11.5,
@@ -61,18 +83,42 @@
  },
  "engine_errors": [],
  "summary": {
-  "open_count": 0,
+  "open_count": 1,
   "closed_count": 275,
-  "trades_today": 0,
+  "trades_today": 1,
   "today_pnl": 0,
   "realized_total": -2101.22,
   "unrealized": 0,
   "wins": 121,
   "losses": 154,
   "win_rate": 44.0,
-  "days": 41
+  "days": 42
  },
- "open": [],
+ "open": [
+  {
+   "id": 282,
+   "date": "2026-12-01",
+   "setup": "ol",
+   "symbol": "GRAPHITE",
+   "side": "BUY",
+   "qty": 6,
+   "entry_time": "09:37:19",
+   "entry_price": 819.3,
+   "candle_stop": 810.8,
+   "sl_price": 802.69,
+   "exit_time": null,
+   "exit_price": null,
+   "reason": null,
+   "pnl": 0.0,
+   "feed": "angel",
+   "rules": "v3-17nov",
+   "vol_ratio": 2.04,
+   "stop_pct": 1.04,
+   "open_px": 810.8,
+   "ltp": 819.3,
+   "pnl_pct": 0.0
+  }
+ ],
  "closed": [
   {
    "id": 280,
@@ -5077,6 +5123,16 @@
    "wins": 2,
    "losses": 3,
    "pnl": 122.1,
+   "cum": -2101.22
+  },
+  {
+   "date": "2026-12-01",
+   "trades": 1,
+   "ol": 1,
+   "oh": 0,
+   "wins": 0,
+   "losses": 0,
+   "pnl": 0,
    "cum": -2101.22
   }
  ]
