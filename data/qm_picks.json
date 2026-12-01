@@ -1,6 +1,6 @@
 {
- "date": "2026-11-30",
- "updated_at": "30 Nov 2026 21:15:15 IST",
+ "date": "2026-12-01",
+ "updated_at": "01 Dec 2026 17:29:04 IST",
  "nifty_gate": {
   "hm_buy_state": false,
   "above_sma20": true,
@@ -9,184 +9,112 @@
  "rule": "QM entry families: HM-buy (RSI9>55 V-turn, NIFTY in HM buy state) · 52-week closing high (vol ≥1.5x) · BB Blast squeeze on daily/weekly/monthly (NIFTY > SMA20) · 50-day return must beat NIFTY (RS-50 gate) · NIFTY-500 · ₹5cr turnover · entries capped 2/day by the desk",
  "signals": [
   {
-   "sym": "LTTS",
+   "sym": "ZENTEC",
    "setup": "QM-BBd",
-   "rsi": 63.8,
-   "note": "BB squeeze rank 12% blast on d bars",
-   "close": 4418.8,
-   "date": "2026-11-30",
-   "rs50": 1.334
+   "rsi": 84.4,
+   "note": "BB squeeze rank 4% blast on d bars",
+   "close": 1909.3,
+   "date": "2026-12-01",
+   "rs50": 1.148
   },
   {
-   "sym": "ATHERENERG",
-   "setup": "QM-BBd",
-   "rsi": 58.1,
-   "note": "BB squeeze rank 9% blast on d bars",
-   "close": 2002.8,
-   "date": "2026-11-30",
-   "rs50": 1.277
+   "sym": "HAL",
+   "setup": "QM-BBw",
+   "rsi": 58.9,
+   "note": "BB squeeze rank 0% blast on w bars",
+   "close": 5410.0,
+   "date": "2026-12-01",
+   "rs50": 1.152
   },
   {
    "sym": "BEML",
    "setup": "QM-BBw",
    "rsi": 65.6,
    "note": "BB squeeze rank 19% blast on w bars",
-   "close": 2370.8,
-   "date": "2026-11-30",
-   "rs50": 1.223
+   "close": 2388.4,
+   "date": "2026-12-01",
+   "rs50": 1.199
   },
   {
    "sym": "OBEROIRLTY",
    "setup": "QM-BBw",
    "rsi": 52.9,
    "note": "BB squeeze rank 9% blast on w bars",
-   "close": 1985.9,
-   "date": "2026-11-30",
-   "rs50": 1.19
+   "close": 1957.0,
+   "date": "2026-12-01",
+   "rs50": 1.147
   },
   {
    "sym": "LODHA",
    "setup": "QM-BBw",
    "rsi": 58.8,
    "note": "BB squeeze rank 11% blast on w bars",
-   "close": 1291.8,
-   "date": "2026-11-30",
-   "rs50": 1.213
+   "close": 1270.9,
+   "date": "2026-12-01",
+   "rs50": 1.169
   },
   {
-   "sym": "MARUTI",
+   "sym": "GESHIP",
    "setup": "QM-HM",
-   "rsi": 80.0,
-   "note": "RSI9 80 V-turn above rising SMA20",
-   "close": 13880.0,
-   "date": "2026-11-30",
-   "rs50": 1.135
+   "rsi": 70.2,
+   "note": "RSI9 70 V-turn above rising SMA20",
+   "close": 1627.3,
+   "date": "2026-12-01",
+   "rs50": 1.169
   },
   {
-   "sym": "ANURAS",
-   "setup": "QM-HM",
-   "rsi": 75.7,
-   "note": "RSI9 76 V-turn above rising SMA20",
-   "close": 1354.4,
-   "date": "2026-11-30",
-   "rs50": 1.157
-  },
-  {
-   "sym": "SBIN",
-   "setup": "QM-HM",
-   "rsi": 72.1,
-   "note": "RSI9 72 V-turn above rising SMA20",
-   "close": 1164.5,
-   "date": "2026-11-30",
-   "rs50": 1.203
+   "sym": "BOSCHLTD",
+   "setup": "QM-52W",
+   "rsi": 86.2,
+   "note": "new 52w closing high 53800.0, vol 1.6x",
+   "close": 53800.0,
+   "date": "2026-12-01",
+   "rs50": 1.131
   },
   {
    "sym": "BAJAJHLDNG",
    "setup": "QM-52W",
-   "rsi": 75.2,
-   "note": "new 52w closing high 12558.0, vol 5.0x",
-   "close": 12558.0,
-   "date": "2026-11-30",
-   "rs50": 1.131
+   "rsi": 75.4,
+   "note": "new 52w closing high 12649.0, vol 2.5x",
+   "close": 12649.0,
+   "date": "2026-12-01",
+   "rs50": 1.157
   },
   {
-   "sym": "TVSMOTOR",
+   "sym": "HAL",
    "setup": "QM-52W",
-   "rsi": 62.0,
-   "note": "new 52w closing high 4613.9, vol 1.8x",
-   "close": 4613.9,
-   "date": "2026-11-30",
-   "rs50": 1.139
+   "rsi": 88.0,
+   "note": "new 52w closing high 5410.0, vol 2.2x",
+   "close": 5410.0,
+   "date": "2026-12-01",
+   "rs50": 1.152
   },
   {
-   "sym": "GLAND",
+   "sym": "WOCKPHARMA",
    "setup": "QM-52W",
-   "rsi": 58.6,
-   "note": "new 52w closing high 3468.8, vol 1.5x",
-   "close": 3468.8,
-   "date": "2026-11-30",
-   "rs50": 1.198
+   "rsi": 83.3,
+   "note": "new 52w closing high 2445.2, vol 3.1x",
+   "close": 2445.2,
+   "date": "2026-12-01",
+   "rs50": 1.21
   },
   {
-   "sym": "MANKIND",
+   "sym": "SHYAMMETL",
    "setup": "QM-52W",
-   "rsi": 71.9,
-   "note": "new 52w closing high 2730.0, vol 2.7x",
-   "close": 2730.0,
-   "date": "2026-11-30",
-   "rs50": 1.197
+   "rsi": 67.3,
+   "note": "new 52w closing high 1390.2, vol 2.1x",
+   "close": 1390.2,
+   "date": "2026-12-01",
+   "rs50": 1.327
   },
   {
-   "sym": "BEML",
+   "sym": "JYOTICNC",
    "setup": "QM-52W",
-   "rsi": 81.9,
-   "note": "new 52w closing high 2370.8, vol 2.7x",
-   "close": 2370.8,
-   "date": "2026-11-30",
-   "rs50": 1.223
-  },
-  {
-   "sym": "PHOENIXLTD",
-   "setup": "QM-52W",
-   "rsi": 70.3,
-   "note": "new 52w closing high 2331.6, vol 2.6x",
-   "close": 2331.6,
-   "date": "2026-11-30",
-   "rs50": 1.272
-  },
-  {
-   "sym": "OBEROIRLTY",
-   "setup": "QM-52W",
-   "rsi": 87.4,
-   "note": "new 52w closing high 1985.9, vol 2.7x",
-   "close": 1985.9,
-   "date": "2026-11-30",
-   "rs50": 1.19
-  },
-  {
-   "sym": "ABDL",
-   "setup": "QM-52W",
-   "rsi": 87.1,
-   "note": "new 52w closing high 864.3, vol 2.2x",
-   "close": 864.3,
-   "date": "2026-11-30",
-   "rs50": 1.368
-  },
-  {
-   "sym": "THELEELA",
-   "setup": "QM-52W",
-   "rsi": 75.7,
-   "note": "new 52w closing high 709.8, vol 2.1x",
-   "close": 709.85,
-   "date": "2026-11-30",
-   "rs50": 1.359
-  },
-  {
-   "sym": "IGIL",
-   "setup": "QM-52W",
-   "rsi": 66.5,
-   "note": "new 52w closing high 470.9, vol 3.7x",
-   "close": 470.9,
-   "date": "2026-11-30",
-   "rs50": 1.504
-  },
-  {
-   "sym": "ANGELONE",
-   "setup": "QM-52W",
-   "rsi": 71.6,
-   "note": "new 52w closing high 385.5, vol 1.8x",
-   "close": 385.5,
-   "date": "2026-11-30",
-   "rs50": 1.296
-  },
-  {
-   "sym": "URBANCO",
-   "setup": "QM-52W",
-   "rsi": 63.8,
-   "note": "new 52w closing high 187.9, vol 3.1x",
-   "close": 187.86,
-   "date": "2026-11-30",
-   "rs50": 1.187
+   "rsi": 73.3,
+   "note": "new 52w closing high 1132.7, vol 1.5x",
+   "close": 1132.7,
+   "date": "2026-12-01",
+   "rs50": 1.171
   }
  ]
 }

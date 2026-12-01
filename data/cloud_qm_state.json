@@ -40,11 +40,11 @@
    "booked": 0.0,
    "avg_count": 0,
    "trail": false,
-   "sessions": 21,
+   "sessions": 22,
    "exit": null,
    "reason": null,
    "pnl": null,
-   "mark": 1854.0,
+   "mark": 1867.5999755859375,
    "note": "BB squeeze rank 5% blast on w bars"
   },
   {
@@ -62,11 +62,11 @@
    "booked": 0.0,
    "avg_count": 0,
    "trail": false,
-   "sessions": 20,
+   "sessions": 21,
    "exit": null,
    "reason": null,
    "pnl": null,
-   "mark": 1749.0999755859375,
+   "mark": 1719.5,
    "note": "BB squeeze rank 6% blast on d bars"
   },
   {
@@ -107,11 +107,11 @@
    "booked": 0.0,
    "avg_count": 0,
    "trail": false,
-   "sessions": 19,
+   "sessions": 20,
    "exit": null,
    "reason": null,
    "pnl": null,
-   "mark": 379.20001220703125,
+   "mark": 386.45001220703125,
    "note": "BB squeeze rank 0% blast on d bars"
   },
   {
@@ -152,11 +152,11 @@
    "booked": 0.0,
    "avg_count": 0,
    "trail": false,
-   "sessions": 18,
+   "sessions": 19,
    "exit": null,
    "reason": null,
    "pnl": null,
-   "mark": 1177.4000244140625,
+   "mark": 1195.4000244140625,
    "note": "BB squeeze rank 11% blast on w bars"
   },
   {
@@ -243,11 +243,11 @@
    "booked": 0.0,
    "avg_count": 0,
    "trail": false,
-   "sessions": 14,
+   "sessions": 15,
    "exit": null,
    "reason": null,
    "pnl": null,
-   "mark": 1366.9000244140625,
+   "mark": 1378.300048828125,
    "note": "RSI9 84 V-turn above rising SMA20"
   },
   {
@@ -265,11 +265,11 @@
    "booked": 317.61,
    "avg_count": 0,
    "trail": true,
-   "sessions": 14,
+   "sessions": 15,
    "exit": null,
    "reason": null,
    "pnl": null,
-   "mark": 286.7799987792969,
+   "mark": 283.0,
    "note": "half booked @ 285.5"
   },
   {
@@ -333,11 +333,11 @@
    "booked": 0.0,
    "avg_count": 0,
    "trail": false,
-   "sessions": 12,
+   "sessions": 13,
    "exit": null,
    "reason": null,
    "pnl": null,
-   "mark": 1858.0,
+   "mark": 1852.0999755859375,
    "note": "BB squeeze rank 15% blast on w bars"
   },
   {
@@ -378,14 +378,14 @@
    "booked": 0.0,
    "avg_count": 0,
    "trail": false,
-   "sessions": 10,
+   "sessions": 11,
    "exit": null,
    "reason": null,
    "pnl": null,
-   "mark": 3309.0,
+   "mark": 3325.0,
    "note": "RSI9 76 V-turn above rising SMA20"
   }
  ],
- "done_date": "2026-11-30",
+ "done_date": "2026-12-01",
  "circuit_breaker": false
 }
