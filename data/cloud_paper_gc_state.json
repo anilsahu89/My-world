@@ -1197,11 +1197,11 @@
    "entry_time": "05:34:43",
    "entry_price": 59367.43,
    "sl_price": 59847.37,
-   "exit_time": null,
-   "exit_price": null,
-   "reason": null,
-   "pnl": null,
-   "status": "OPEN"
+   "exit_time": "08:00:01",
+   "exit_price": 59847.37,
+   "reason": "SL",
+   "pnl": -0.48,
+   "status": "CLOSED"
   }
  ],
  "seeded": true
