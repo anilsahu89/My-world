@@ -1,56 +1,20 @@
 {
  "date": "2026-12-02",
- "updated_at": "02 Dec 2026 13:30:19 IST",
+ "updated_at": "02 Dec 2026 14:01:01 IST",
  "desk": "Intraday HM",
  "rule": "Intraday HM — HTF bias (weekly+daily) then 1H entry. BUY: weekly&daily BUY → 1H momentum. SELL: weekly&daily SELL → 1H sell-zone. EOD 15:15 · SL 3×1H · 1.5R · RSI86/HM-FLIP. ₹10k · max 5 · max 3/day · NSE-200.",
  "book": {
   "capital": 100000.0,
-  "open": 1,
-  "invested": 9144.5,
-  "realized": 96.31,
+  "open": 0,
+  "invested": 0,
+  "realized": 38.88,
   "wins": 11,
-  "losses": 17,
-  "win_rate": 39.3
+  "losses": 18,
+  "win_rate": 37.9
  },
- "signals": [
-  {
-   "symbol": "HINDALCO",
-   "side": "SELL",
-   "weekly": "SELL",
-   "daily": "SELL-MOMENTUM",
-   "setup": "IHM-SELL"
-  }
- ],
+ "signals": [],
  "monthly_watchlist": [],
- "open": [
-  {
-   "id": 28,
-   "symbol": "HINDALCO",
-   "side": "SELL",
-   "setup": "IHM-SELL",
-   "signal_date": "2026-12-02",
-   "entry_date": "2026-12-02",
-   "entry_time": "10:32",
-   "entry": 914.45,
-   "qty": 10,
-   "invested": 9144.5,
-   "rsi_entry": 46.5,
-   "sl": 930.86,
-   "tgt": 889.84,
-   "status": "OPEN",
-   "exit_date": "",
-   "exit_time": "",
-   "exit": 0.0,
-   "reason": "",
-   "pnl": 0.0,
-   "htf_weekly": "SELL",
-   "htf_daily": "SELL-MOMENTUM",
-   "notes": "HTF SELL/SELL-MOMENTUM → 1H IHM-SELL",
-   "ltp": 913.6,
-   "live_pnl": 8.5,
-   "live_pct": 0.09
-  }
- ],
+ "open": [],
  "closed": [
   {
    "id": 1,
@@ -777,6 +741,33 @@
    "ltp": 226.09,
    "live_pnl": -52.03,
    "live_pct": -0.53
+  },
+  {
+   "id": 28,
+   "symbol": "HINDALCO",
+   "side": "SELL",
+   "setup": "IHM-SELL",
+   "signal_date": "2026-12-02",
+   "entry_date": "2026-12-02",
+   "entry_time": "10:32",
+   "entry": 914.45,
+   "qty": 10,
+   "invested": 9144.5,
+   "rsi_entry": 46.5,
+   "sl": 930.86,
+   "tgt": 889.84,
+   "status": "CLOSED",
+   "exit_date": "2026-12-02",
+   "exit_time": "14:01",
+   "exit": 917.45,
+   "reason": "HM-FLIP",
+   "pnl": -57.43,
+   "htf_weekly": "SELL",
+   "htf_daily": "SELL-MOMENTUM",
+   "notes": "HTF SELL/SELL-MOMENTUM → 1H IHM-SELL",
+   "ltp": 917.45,
+   "live_pnl": -30.0,
+   "live_pct": -0.33
   },
   {
    "id": 29,
