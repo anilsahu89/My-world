@@ -1,16 +1,16 @@
 {
  "date": "2026-12-02",
- "updated_at": "02 Dec 2026 13:03:03 IST",
+ "updated_at": "02 Dec 2026 13:30:19 IST",
  "desk": "Intraday HM",
  "rule": "Intraday HM — HTF bias (weekly+daily) then 1H entry. BUY: weekly&daily BUY → 1H momentum. SELL: weekly&daily SELL → 1H sell-zone. EOD 15:15 · SL 3×1H · 1.5R · RSI86/HM-FLIP. ₹10k · max 5 · max 3/day · NSE-200.",
  "book": {
   "capital": 100000.0,
-  "open": 2,
-  "invested": 19108.85,
-  "realized": 248.3,
+  "open": 1,
+  "invested": 9144.5,
+  "realized": 96.31,
   "wins": 11,
-  "losses": 16,
-  "win_rate": 40.7
+  "losses": 17,
+  "win_rate": 39.3
  },
  "signals": [
   {
@@ -18,13 +18,6 @@
    "side": "SELL",
    "weekly": "SELL",
    "daily": "SELL-MOMENTUM",
-   "setup": "IHM-SELL"
-  },
-  {
-   "symbol": "NATIONALUM",
-   "side": "SELL",
-   "weekly": "SELL-MOMENTUM",
-   "daily": "SELL",
    "setup": "IHM-SELL"
   }
  ],
@@ -53,36 +46,9 @@
    "htf_weekly": "SELL",
    "htf_daily": "SELL-MOMENTUM",
    "notes": "HTF SELL/SELL-MOMENTUM → 1H IHM-SELL",
-   "ltp": 914.4,
-   "live_pnl": 0.5,
-   "live_pct": 0.01
-  },
-  {
-   "id": 29,
-   "symbol": "NATIONALUM",
-   "side": "SELL",
-   "setup": "IHM-SELL",
-   "signal_date": "2026-12-02",
-   "entry_date": "2026-12-02",
-   "entry_time": "11:03",
-   "entry": 301.95,
-   "qty": 33,
-   "invested": 9964.35,
-   "rsi_entry": 45.2,
-   "sl": 307.46,
-   "tgt": 293.68,
-   "status": "OPEN",
-   "exit_date": "",
-   "exit_time": "",
-   "exit": 0.0,
-   "reason": "",
-   "pnl": 0.0,
-   "htf_weekly": "SELL-MOMENTUM",
-   "htf_daily": "SELL",
-   "notes": "HTF SELL-MOMENTUM/SELL → 1H IHM-SELL",
-   "ltp": 304.5,
-   "live_pnl": -84.15,
-   "live_pct": -0.84
+   "ltp": 913.6,
+   "live_pnl": 8.5,
+   "live_pct": 0.09
   }
  ],
  "closed": [
@@ -811,6 +777,33 @@
    "ltp": 226.09,
    "live_pnl": -52.03,
    "live_pct": -0.53
+  },
+  {
+   "id": 29,
+   "symbol": "NATIONALUM",
+   "side": "SELL",
+   "setup": "IHM-SELL",
+   "signal_date": "2026-12-02",
+   "entry_date": "2026-12-02",
+   "entry_time": "11:03",
+   "entry": 301.95,
+   "qty": 33,
+   "invested": 9964.35,
+   "rsi_entry": 45.2,
+   "sl": 307.46,
+   "tgt": 293.68,
+   "status": "CLOSED",
+   "exit_date": "2026-12-02",
+   "exit_time": "13:30",
+   "exit": 305.65,
+   "reason": "HM-FLIP",
+   "pnl": -151.99,
+   "htf_weekly": "SELL-MOMENTUM",
+   "htf_daily": "SELL",
+   "notes": "HTF SELL-MOMENTUM/SELL → 1H IHM-SELL",
+   "ltp": 305.65,
+   "live_pnl": -122.1,
+   "live_pct": -1.23
   }
  ],
  "entered_this_run": 0

@@ -15,8 +15,13 @@
    "driver_low": 25556.650390625,
    "r_multiple": 0.0,
    "lots": 2,
-   "status": "OPEN",
-   "structure": "trend-continuation"
+   "status": "CLOSED",
+   "structure": "trend-continuation",
+   "exit_bar": 0,
+   "exit_reason": "TARGET",
+   "exit_idx": 25763.77,
+   "pnl_pts": 124.3,
+   "pnl": 9320.25
   }
  ],
  "decisions": [
@@ -24,6 +29,11 @@
    "time": "13:30:17",
    "decision": "ENTRY",
    "detail": "FIRST3 stack @ 25639.5 SL 25556.7 TGT 25763.8"
+  },
+  {
+   "time": "13:33:43",
+   "decision": "EXIT",
+   "detail": "NIFTY ATM CE TARGET @ 25763.8 -> +124.3 pts"
   }
  ],
  "day": "2026-12-02",
