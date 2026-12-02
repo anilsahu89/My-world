@@ -1,6 +1,6 @@
 {
- "date": "2026-12-01",
- "updated_at": "01 Dec 2026 17:29:04 IST",
+ "date": "2026-12-02",
+ "updated_at": "02 Dec 2026 17:28:53 IST",
  "nifty_gate": {
   "hm_buy_state": false,
   "above_sma20": true,
@@ -9,112 +9,67 @@
  "rule": "QM entry families: HM-buy (RSI9>55 V-turn, NIFTY in HM buy state) · 52-week closing high (vol ≥1.5x) · BB Blast squeeze on daily/weekly/monthly (NIFTY > SMA20) · 50-day return must beat NIFTY (RS-50 gate) · NIFTY-500 · ₹5cr turnover · entries capped 2/day by the desk",
  "signals": [
   {
-   "sym": "ZENTEC",
+   "sym": "THELEELA",
    "setup": "QM-BBd",
-   "rsi": 84.4,
-   "note": "BB squeeze rank 4% blast on d bars",
-   "close": 1909.3,
-   "date": "2026-12-01",
-   "rs50": 1.148
+   "rsi": 72.2,
+   "note": "BB squeeze rank 16% blast on d bars",
+   "close": 717.45,
+   "date": "2026-12-02",
+   "rs50": 1.354
   },
   {
    "sym": "HAL",
    "setup": "QM-BBw",
    "rsi": 58.9,
    "note": "BB squeeze rank 0% blast on w bars",
-   "close": 5410.0,
-   "date": "2026-12-01",
-   "rs50": 1.152
+   "close": 5460.0,
+   "date": "2026-12-02",
+   "rs50": 1.14
   },
   {
    "sym": "BEML",
    "setup": "QM-BBw",
    "rsi": 65.6,
    "note": "BB squeeze rank 19% blast on w bars",
-   "close": 2388.4,
-   "date": "2026-12-01",
-   "rs50": 1.199
+   "close": 2380.9,
+   "date": "2026-12-02",
+   "rs50": 1.183
   },
   {
    "sym": "OBEROIRLTY",
    "setup": "QM-BBw",
    "rsi": 52.9,
    "note": "BB squeeze rank 9% blast on w bars",
-   "close": 1957.0,
-   "date": "2026-12-01",
-   "rs50": 1.147
+   "close": 1955.5,
+   "date": "2026-12-02",
+   "rs50": 1.123
   },
   {
    "sym": "LODHA",
    "setup": "QM-BBw",
    "rsi": 58.8,
    "note": "BB squeeze rank 11% blast on w bars",
-   "close": 1270.9,
-   "date": "2026-12-01",
-   "rs50": 1.169
+   "close": 1248.4,
+   "date": "2026-12-02",
+   "rs50": 1.132
   },
   {
-   "sym": "GESHIP",
-   "setup": "QM-HM",
-   "rsi": 70.2,
-   "note": "RSI9 70 V-turn above rising SMA20",
-   "close": 1627.3,
-   "date": "2026-12-01",
-   "rs50": 1.169
-  },
-  {
-   "sym": "BOSCHLTD",
+   "sym": "THELEELA",
    "setup": "QM-52W",
-   "rsi": 86.2,
-   "note": "new 52w closing high 53800.0, vol 1.6x",
-   "close": 53800.0,
-   "date": "2026-12-01",
-   "rs50": 1.131
+   "rsi": 72.2,
+   "note": "new 52w closing high 717.5, vol 2.1x",
+   "close": 717.45,
+   "date": "2026-12-02",
+   "rs50": 1.354
   },
   {
-   "sym": "BAJAJHLDNG",
+   "sym": "IGIL",
    "setup": "QM-52W",
-   "rsi": 75.4,
-   "note": "new 52w closing high 12649.0, vol 2.5x",
-   "close": 12649.0,
-   "date": "2026-12-01",
-   "rs50": 1.157
-  },
-  {
-   "sym": "HAL",
-   "setup": "QM-52W",
-   "rsi": 88.0,
-   "note": "new 52w closing high 5410.0, vol 2.2x",
-   "close": 5410.0,
-   "date": "2026-12-01",
-   "rs50": 1.152
-  },
-  {
-   "sym": "WOCKPHARMA",
-   "setup": "QM-52W",
-   "rsi": 83.3,
-   "note": "new 52w closing high 2445.2, vol 3.1x",
-   "close": 2445.2,
-   "date": "2026-12-01",
-   "rs50": 1.21
-  },
-  {
-   "sym": "SHYAMMETL",
-   "setup": "QM-52W",
-   "rsi": 67.3,
-   "note": "new 52w closing high 1390.2, vol 2.1x",
-   "close": 1390.2,
-   "date": "2026-12-01",
-   "rs50": 1.327
-  },
-  {
-   "sym": "JYOTICNC",
-   "setup": "QM-52W",
-   "rsi": 73.3,
-   "note": "new 52w closing high 1132.7, vol 1.5x",
-   "close": 1132.7,
-   "date": "2026-12-01",
-   "rs50": 1.171
+   "rsi": 72.2,
+   "note": "new 52w closing high 493.8, vol 2.8x",
+   "close": 493.75,
+   "date": "2026-12-02",
+   "rs50": 1.568
   }
  ]
 }
