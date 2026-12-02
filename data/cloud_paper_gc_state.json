@@ -1213,11 +1213,11 @@
    "entry_time": "05:45:24",
    "entry_price": 59750.2,
    "sl_price": 59340.84,
-   "exit_time": null,
-   "exit_price": null,
-   "reason": null,
-   "pnl": null,
-   "status": "OPEN"
+   "exit_time": "19:43:14",
+   "exit_price": 59340.84,
+   "reason": "SL",
+   "pnl": -0.41,
+   "status": "CLOSED"
   }
  ],
  "seeded": true
