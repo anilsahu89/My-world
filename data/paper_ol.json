@@ -1,5 +1,5 @@
 {
- "updated_at": "02 Dec 2026 09:37:44 IST",
+ "updated_at": "02 Dec 2026 09:42:00 IST",
  "feed": "angel",
  "feed_note": "Angel SmartAPI live feed (cloud, no Mac)",
  "status": "RUNNING",
@@ -29,7 +29,7 @@
    "no_vol_data": 0
   },
   "oh": {
-   "low_vol": 76,
+   "low_vol": 78,
    "no_vol_data": 0
   }
  },
@@ -48,15 +48,15 @@
    "VEDL": 1.58,
    "POONAWALLA": 1.19,
    "NIACL": 1.08,
-   "USHAMART": 1.01,
+   "USHAMART": 1.03,
    "TATACHEM": 1.0,
    "ABDL": 0.98,
    "SHRIRAMFIN": 0.96,
+   "CARTRADE": 0.93,
+   "VBL": 0.91,
+   "ANTHEM": 0.88,
    "SHYAMMETL": 0.87,
-   "RAMCOCEM": 0.87,
-   "LTTS": 0.85,
-   "CARTRADE": 0.83,
-   "MARUTI": 0.83
+   "RAMCOCEM": 0.87
   }
  },
  "engine_errors": [],
