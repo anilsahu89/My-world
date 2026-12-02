@@ -1,12 +1,35 @@
 {
- "updated_at": "02 Dec 2026 13:26:53 IST",
+ "updated_at": "02 Dec 2026 13:30:18 IST",
  "desk": "NIFTY Scalp Monitor",
  "rule": "First-3 Morning Drive + VWAP Station Bounce (15-min, index ATM options, paper \u00b7 premium = delta approx 0.5 \u00d7 75 \u00d7 2 lots) \u00b7 entry 09:50-14:15 \u00b7 +70pt-class targets (1.5R / 2R) \u00b7 tactical VWAP exit \u00b7 re-entry + once-daily reversal \u00b7 square-off 15:20 \u00b7 2-loss day stop",
- "decisions": [],
- "open": [],
+ "decisions": [
+  {
+   "time": "13:30:17",
+   "decision": "ENTRY",
+   "detail": "FIRST3 stack @ 25639.5 SL 25556.7 TGT 25763.8"
+  }
+ ],
+ "open": [
+  {
+   "id": 18,
+   "setup": "FIRST3",
+   "side": "CE",
+   "symbol": "NIFTY ATM CE",
+   "entry_date": "2026-12-02",
+   "entry_bar": 16,
+   "entry_idx": 25639.5,
+   "stop_idx": 25556.65,
+   "target_idx": 25763.77,
+   "driver_low": 25556.650390625,
+   "r_multiple": 0.0,
+   "lots": 2,
+   "status": "OPEN",
+   "structure": "trend-continuation"
+  }
+ ],
  "closed": [],
  "summary": {
-  "open": 0,
+  "open": 1,
   "closed": 0,
   "wins": 0,
   "losses": 0,
