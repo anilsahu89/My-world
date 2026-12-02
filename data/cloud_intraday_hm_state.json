@@ -1,6 +1,6 @@
 {
  "version": 1,
- "next_id": 29,
+ "next_id": 30,
  "trades": [
   {
    "id": 1,
@@ -724,8 +724,9 @@
    "htf_weekly": "BUY-MOMENTUM",
    "htf_daily": "BUY-MOMENTUM",
    "notes": "HTF BUY-MOMENTUM/BUY-MOMENTUM → 1H IHM-BUY",
-   "ltp": 227.3,
-   "live_pnl": 0.0
+   "ltp": 227.44,
+   "live_pnl": 6.02,
+   "live_pct": 0.06
   },
   {
    "id": 28,
@@ -750,7 +751,34 @@
    "htf_weekly": "SELL",
    "htf_daily": "SELL-MOMENTUM",
    "notes": "HTF SELL/SELL-MOMENTUM → 1H IHM-SELL",
-   "ltp": 914.45,
+   "ltp": 915.1,
+   "live_pnl": -6.5,
+   "live_pct": -0.07
+  },
+  {
+   "id": 29,
+   "symbol": "NATIONALUM",
+   "side": "SELL",
+   "setup": "IHM-SELL",
+   "signal_date": "2026-12-02",
+   "entry_date": "2026-12-02",
+   "entry_time": "11:03",
+   "entry": 301.95,
+   "qty": 33,
+   "invested": 9964.35,
+   "rsi_entry": 45.2,
+   "sl": 307.46,
+   "tgt": 293.68,
+   "status": "OPEN",
+   "exit_date": "",
+   "exit_time": "",
+   "exit": 0.0,
+   "reason": "",
+   "pnl": 0.0,
+   "htf_weekly": "SELL-MOMENTUM",
+   "htf_daily": "SELL",
+   "notes": "HTF SELL-MOMENTUM/SELL → 1H IHM-SELL",
+   "ltp": 301.95,
    "live_pnl": 0.0
   }
  ]
