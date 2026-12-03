@@ -1,6 +1,6 @@
 {
  "version": 1,
- "next_id": 34,
+ "next_id": 35,
  "trades": [
   {
    "id": 17,
@@ -40,11 +40,11 @@
    "booked": 0.0,
    "avg_count": 0,
    "trail": false,
-   "sessions": 23,
+   "sessions": 24,
    "exit": null,
    "reason": null,
    "pnl": null,
-   "mark": 1904.0,
+   "mark": 1921.9000244140625,
    "note": "BB squeeze rank 5% blast on w bars"
   },
   {
@@ -62,11 +62,11 @@
    "booked": 0.0,
    "avg_count": 0,
    "trail": false,
-   "sessions": 22,
+   "sessions": 23,
    "exit": null,
    "reason": null,
    "pnl": null,
-   "mark": 1721.5,
+   "mark": 1745.199951171875,
    "note": "BB squeeze rank 6% blast on d bars"
   },
   {
@@ -107,11 +107,11 @@
    "booked": 0.0,
    "avg_count": 0,
    "trail": false,
-   "sessions": 21,
+   "sessions": 22,
    "exit": null,
    "reason": null,
    "pnl": null,
-   "mark": 378.0,
+   "mark": 377.5,
    "note": "BB squeeze rank 0% blast on d bars"
   },
   {
@@ -152,11 +152,11 @@
    "booked": 0.0,
    "avg_count": 0,
    "trail": false,
-   "sessions": 20,
+   "sessions": 21,
    "exit": null,
    "reason": null,
    "pnl": null,
-   "mark": 1199.0,
+   "mark": 1205.800048828125,
    "note": "BB squeeze rank 11% blast on w bars"
   },
   {
@@ -243,11 +243,11 @@
    "booked": 0.0,
    "avg_count": 0,
    "trail": false,
-   "sessions": 16,
+   "sessions": 17,
    "exit": null,
    "reason": null,
    "pnl": null,
-   "mark": 1365.800048828125,
+   "mark": 1405.0,
    "note": "RSI9 84 V-turn above rising SMA20"
   },
   {
@@ -256,7 +256,7 @@
    "symbol": "WELSPUNLIV",
    "setup": "QM-HM",
    "side": "BUY",
-   "status": "OPEN",
+   "status": "CLOSED",
    "ref_close": 252.21,
    "entry_date": "2026-11-11",
    "qty": 10.0,
@@ -265,12 +265,13 @@
    "booked": 317.61,
    "avg_count": 0,
    "trail": true,
-   "sessions": 16,
-   "exit": null,
-   "reason": null,
-   "pnl": null,
-   "mark": 288.75,
-   "note": "half booked @ 285.5"
+   "sessions": 17,
+   "exit": 291.05,
+   "reason": "RSI86",
+   "pnl": 690.52,
+   "mark": 291.04998779296875,
+   "note": "half booked @ 285.5",
+   "exit_date": "2026-12-03"
   },
   {
    "id": 29,
@@ -333,11 +334,11 @@
    "booked": 0.0,
    "avg_count": 0,
    "trail": false,
-   "sessions": 14,
+   "sessions": 15,
    "exit": null,
    "reason": null,
    "pnl": null,
-   "mark": 1830.0,
+   "mark": 1878.4000244140625,
    "note": "BB squeeze rank 15% blast on w bars"
   },
   {
@@ -378,14 +379,36 @@
    "booked": 0.0,
    "avg_count": 0,
    "trail": false,
-   "sessions": 12,
+   "sessions": 13,
    "exit": null,
    "reason": null,
    "pnl": null,
-   "mark": 3450.0,
+   "mark": 3445.0,
    "note": "RSI9 76 V-turn above rising SMA20"
+  },
+  {
+   "id": 34,
+   "signal_date": "2026-12-03",
+   "symbol": "PPLPHARMA",
+   "setup": "QM-BBd",
+   "side": "BUY",
+   "status": "PENDING",
+   "ref_close": 252.55,
+   "entry_date": null,
+   "qty": null,
+   "entry": null,
+   "invested": null,
+   "booked": 0.0,
+   "avg_count": 0,
+   "trail": false,
+   "sessions": 0,
+   "exit": null,
+   "reason": null,
+   "pnl": null,
+   "mark": null,
+   "note": "BB squeeze rank 10% blast on d bars"
   }
  ],
- "done_date": "2026-12-02",
+ "done_date": "2026-12-03",
  "circuit_breaker": false
 }
