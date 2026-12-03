@@ -1,6 +1,6 @@
 {
- "updated_at": "02 Dec 2026 18:47 IST",
- "bhav_date": "2026-12-02",
+ "updated_at": "03 Dec 2026 19:02 IST",
+ "bhav_date": "2026-12-03",
  "desk": "NIFTY Long-Term Premium",
  "status": "RUNNING",
  "strategy": {
@@ -11,170 +11,160 @@
   "source": "NK Stock Talk session 2026-10-03; rules doc NK_NIFTY_PREMIUM_RULES.md"
  },
  "levels": {
-  "spot": 25651.3,
-  "weekly_20sma": 24014.6,
-  "near_iv": 0.151,
+  "spot": 25700.5,
+  "weekly_20sma": 24013.5,
+  "near_iv": 0.141,
   "bias": "above 20W-SMA (call side)"
  },
  "board": [
   {
    "expiry": "2027-01-25",
-   "strike": 26850.0,
+   "strike": 26350.0,
    "opt": "CE",
-   "dte": 54,
-   "price": 195.7,
-   "vol": 65,
-   "fair": 246.5,
-   "discount": 0.206,
-   "edge_pts": 50.8,
-   "own_iv": 0.135
-  },
-  {
-   "expiry": "2027-01-25",
-   "strike": 26900.0,
-   "opt": "CE",
-   "dte": 54,
-   "price": 186.1,
-   "vol": 1298,
-   "fair": 234.0,
-   "discount": 0.205,
-   "edge_pts": 47.9,
-   "own_iv": 0.136
-  },
-  {
-   "expiry": "2027-01-25",
-   "strike": 26800.0,
-   "opt": "CE",
-   "dte": 54,
-   "price": 209.7,
-   "vol": 2754,
-   "fair": 259.5,
-   "discount": 0.192,
-   "edge_pts": 49.8,
-   "own_iv": 0.136
-  },
-  {
-   "expiry": "2027-01-25",
-   "strike": 26750.0,
-   "opt": "CE",
-   "dte": 54,
-   "price": 220.55,
-   "vol": 89,
-   "fair": 273.0,
-   "discount": 0.192,
-   "edge_pts": 52.5,
-   "own_iv": 0.135
-  },
-  {
-   "expiry": "2027-01-25",
-   "strike": 26700.0,
-   "opt": "CE",
-   "dte": 54,
-   "price": 237.6,
-   "vol": 832,
-   "fair": 287.1,
-   "discount": 0.172,
-   "edge_pts": 49.5,
-   "own_iv": 0.136
+   "dte": 53,
+   "price": 322.95,
+   "vol": 26,
+   "fair": 377.0,
+   "discount": 0.143,
+   "edge_pts": 54.1,
+   "own_iv": 0.127
   },
   {
    "expiry": "2027-01-25",
    "strike": 26650.0,
    "opt": "CE",
-   "dte": 54,
-   "price": 254.6,
-   "vol": 50,
-   "fair": 301.7,
-   "discount": 0.156,
-   "edge_pts": 47.1,
-   "own_iv": 0.137
+   "dte": 53,
+   "price": 245.8,
+   "vol": 24,
+   "fair": 276.9,
+   "discount": 0.112,
+   "edge_pts": 31.1,
+   "own_iv": 0.132
+  },
+  {
+   "expiry": "2027-01-25",
+   "strike": 26900.0,
+   "opt": "CE",
+   "dte": 53,
+   "price": 186.75,
+   "vol": 529,
+   "fair": 210.0,
+   "discount": 0.111,
+   "edge_pts": 23.2,
+   "own_iv": 0.134
+  },
+  {
+   "expiry": "2027-01-25",
+   "strike": 26950.0,
+   "opt": "CE",
+   "dte": 53,
+   "price": 177.3,
+   "vol": 47,
+   "fair": 198.3,
+   "discount": 0.106,
+   "edge_pts": 21.0,
+   "own_iv": 0.134
+  },
+  {
+   "expiry": "2027-01-25",
+   "strike": 26850.0,
+   "opt": "CE",
+   "dte": 53,
+   "price": 198.65,
+   "vol": 46,
+   "fair": 222.2,
+   "discount": 0.106,
+   "edge_pts": 23.6,
+   "own_iv": 0.134
+  },
+  {
+   "expiry": "2027-01-25",
+   "strike": 26800.0,
+   "opt": "CE",
+   "dte": 53,
+   "price": 212.05,
+   "vol": 989,
+   "fair": 235.0,
+   "discount": 0.098,
+   "edge_pts": 23.0,
+   "own_iv": 0.134
+  },
+  {
+   "expiry": "2027-01-25",
+   "strike": 26750.0,
+   "opt": "CE",
+   "dte": 53,
+   "price": 224.1,
+   "vol": 19,
+   "fair": 248.4,
+   "discount": 0.098,
+   "edge_pts": 24.3,
+   "own_iv": 0.134
+  },
+  {
+   "expiry": "2027-02-23",
+   "strike": 26050.0,
+   "opt": "PE",
+   "dte": 82,
+   "price": 610.95,
+   "vol": 15,
+   "fair": 670.6,
+   "discount": 0.089,
+   "edge_pts": 59.6,
+   "own_iv": 0.129
+  },
+  {
+   "expiry": "2027-01-25",
+   "strike": 26700.0,
+   "opt": "CE",
+   "dte": 53,
+   "price": 240.55,
+   "vol": 597,
+   "fair": 262.3,
+   "discount": 0.083,
+   "edge_pts": 21.8,
+   "own_iv": 0.135
   },
   {
    "expiry": "2027-01-25",
    "strike": 26600.0,
    "opt": "CE",
-   "dte": 54,
-   "price": 267.65,
-   "vol": 1092,
-   "fair": 316.9,
-   "discount": 0.155,
-   "edge_pts": 49.2,
-   "own_iv": 0.137
-  },
-  {
-   "expiry": "2027-01-25",
-   "strike": 26550.0,
-   "opt": "CE",
-   "dte": 54,
-   "price": 281.9,
-   "vol": 61,
-   "fair": 332.6,
-   "discount": 0.153,
-   "edge_pts": 50.7,
-   "own_iv": 0.137
-  },
-  {
-   "expiry": "2027-01-25",
-   "strike": 26500.0,
-   "opt": "CE",
-   "dte": 54,
-   "price": 300.85,
-   "vol": 6622,
-   "fair": 349.0,
-   "discount": 0.138,
-   "edge_pts": 48.1,
-   "own_iv": 0.138
-  },
-  {
-   "expiry": "2027-01-25",
-   "strike": 26350.0,
-   "opt": "CE",
-   "dte": 54,
-   "price": 350.0,
-   "vol": 48,
-   "fair": 401.5,
-   "discount": 0.128,
-   "edge_pts": 51.5,
-   "own_iv": 0.137
+   "dte": 53,
+   "price": 271.3,
+   "vol": 871,
+   "fair": 292.0,
+   "discount": 0.071,
+   "edge_pts": 20.7,
+   "own_iv": 0.135
   }
  ],
  "blocked": [],
  "open": [
   {
-   "id": 15,
+   "id": 16,
    "side": "call",
-   "entry": "2026-11-30",
-   "days": 3,
-   "points": 17.9,
+   "entry": "2026-12-03",
+   "days": 1,
+   "points": 0.0,
    "structure": "calendar",
    "far": {
     "expiry": "2027-01-25",
-    "strike": 27300.0,
+    "strike": 26350.0,
     "qty": 225,
-    "entry": 186.75,
-    "mark": 109.5,
+    "entry": 322.95,
+    "mark": 322.95,
     "exit": null,
     "exit_date": null
    },
    "shorts": [
     {
-     "expiry": "2026-12-01",
-     "strike": 26300.0,
-     "qty": 225,
-     "entry": 21.9,
-     "mark": 0.2,
-     "exit": 0.2,
-     "exit_date": "2026-12-01"
-    },
-    {
      "expiry": "2026-12-08",
-     "strike": 26300.0,
+     "strike": 26000.0,
      "qty": 225,
-     "entry": 100.3,
-     "mark": 26.8,
+     "entry": 60.75,
+     "mark": 60.75,
      "exit": null,
-     "exit_date": null,
-     "rolled": true
+     "exit_date": null
     }
    ]
   }
@@ -294,22 +284,33 @@
    "id": 15,
    "side": "call",
    "entry": "2026-11-30",
+   "exit": "2026-12-03",
+   "reason": "TIME",
+   "points": 25.6,
+   "pnl": 5760.0,
+   "structure": "calendar",
+   "discount_at_entry": 0.484
+  },
+  {
+   "id": 16,
+   "side": "call",
+   "entry": "2026-12-03",
    "exit": null,
    "reason": null,
    "points": null,
    "pnl": null,
    "structure": "calendar",
-   "discount_at_entry": 0.484
+   "discount_at_entry": 0.143
   }
  ],
  "summary": {
-  "trades": 11,
-  "closed": 10,
+  "trades": 12,
+  "closed": 11,
   "open": 1,
-  "this_month": 0,
-  "wins": 7,
-  "win_rate": 70.0,
-  "realized": 74362.5,
-  "unrealized": 4038.75
+  "this_month": 1,
+  "wins": 8,
+  "win_rate": 72.7,
+  "realized": 80122.5,
+  "unrealized": 0.0
  }
 }

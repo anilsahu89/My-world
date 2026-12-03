@@ -1,5 +1,5 @@
 {
- "updated_at": "03 Dec 2026 18:47 IST",
+ "updated_at": "03 Dec 2026 19:02 IST",
  "desk": "Future Arbitrage",
  "status": "RUNNING",
  "preset": "r1",
@@ -9,89 +9,21 @@
  },
  "situation": [
   {
-   "symbol": "LTF",
-   "spot": 272.5,
-   "current": 270.3,
-   "next": 269.8,
-   "basis": 2.2,
-   "spread": 0.5,
-   "basis_pct": 0.81,
-   "spread_value": 1125,
-   "lot": 2250,
-   "vol_curr": 2442,
-   "vol_next": 420,
-   "dte": 27,
-   "preset": "R1 relaxed",
-   "preset_pass": false,
-   "verdict": "rejected: basis<10 (2.2); basis<1%; dte 27"
-  },
-  {
-   "symbol": "NHPC",
-   "spot": 78.15,
-   "current": 77.8,
-   "next": 77.63,
-   "basis": 0.35,
-   "spread": 0.17,
-   "basis_pct": 0.45,
-   "spread_value": 1182,
-   "lot": 6950,
-   "vol_curr": 1262,
-   "vol_next": 234,
-   "dte": 27,
-   "preset": "R1 relaxed",
-   "preset_pass": false,
-   "verdict": "rejected: basis<10 (0.4); basis<1%; nextvol<250 (234)"
-  },
-  {
    "symbol": "DIXON",
-   "spot": 13187.0,
-   "current": 13136.0,
-   "next": 13099.0,
-   "basis": 51.0,
+   "spot": 13200.0,
+   "current": 13020.0,
+   "next": 12983.0,
+   "basis": 180.0,
    "spread": 37.0,
-   "basis_pct": 0.39,
+   "basis_pct": 1.36,
    "spread_value": 1850,
    "lot": 50,
-   "vol_curr": 3753,
-   "vol_next": 417,
-   "dte": 27,
+   "vol_curr": 5475,
+   "vol_next": 574,
+   "dte": 26,
    "preset": "R1 relaxed",
    "preset_pass": false,
-   "verdict": "rejected: basis<1%; spread>0.6x-basis; dte 27"
-  },
-  {
-   "symbol": "IRFC",
-   "spot": 80.24,
-   "current": 79.94,
-   "next": 79.78,
-   "basis": 0.3,
-   "spread": 0.16,
-   "basis_pct": 0.37,
-   "spread_value": 868,
-   "lot": 5425,
-   "vol_curr": 1917,
-   "vol_next": 440,
-   "dte": 27,
-   "preset": "R1 relaxed",
-   "preset_pass": false,
-   "verdict": "rejected: basis<10 (0.3); basis<1%; dte 27"
-  },
-  {
-   "symbol": "WAAREEENER",
-   "spot": 2350.0,
-   "current": 2341.4,
-   "next": 2331.2,
-   "basis": 8.6,
-   "spread": 10.2,
-   "basis_pct": 0.37,
-   "spread_value": 1785,
-   "lot": 175,
-   "vol_curr": 1693,
-   "vol_next": 443,
-   "dte": 27,
-   "preset": "R1 relaxed",
-   "preset_pass": false,
-   "verdict": "rejected: basis<10 (8.6); basis<1%; spread>0.6x-basis"
+   "verdict": "rejected: dte 26"
   }
  ],
  "open": [],
@@ -191,5 +123,5 @@
    "pnl": -4990.0
   }
  },
- "bhav_date": "2026-12-02"
+ "bhav_date": "2026-12-03"
 }
