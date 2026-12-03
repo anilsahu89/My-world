@@ -1,20 +1,55 @@
 {
  "date": "2026-12-03",
- "updated_at": "03 Dec 2026 10:24:40 IST",
+ "updated_at": "03 Dec 2026 10:31:40 IST",
  "desk": "Intraday HM",
  "rule": "Intraday HM — HTF bias (weekly+daily) then 1H entry. BUY: weekly&daily BUY → 1H momentum. SELL: weekly&daily SELL → 1H sell-zone. EOD 15:15 · SL 3×1H · 1.5R · RSI86/HM-FLIP. ₹10k · max 5 · max 3/day · NSE-200.",
  "book": {
   "capital": 100000.0,
-  "open": 0,
-  "invested": 0,
+  "open": 1,
+  "invested": 9411.5,
   "realized": 38.88,
   "wins": 11,
   "losses": 18,
   "win_rate": 37.9
  },
- "signals": [],
+ "signals": [
+  {
+   "symbol": "ADANIENSOL",
+   "side": "SELL",
+   "weekly": "SELL",
+   "daily": "SELL-MOMENTUM",
+   "setup": "IHM-SELL"
+  }
+ ],
  "monthly_watchlist": [],
- "open": [],
+ "open": [
+  {
+   "id": 30,
+   "symbol": "ADANIENSOL",
+   "side": "SELL",
+   "setup": "IHM-SELL",
+   "signal_date": "2026-12-03",
+   "entry_date": "2026-12-03",
+   "entry_time": "10:31",
+   "entry": 1344.5,
+   "qty": 7,
+   "invested": 9411.5,
+   "rsi_entry": 47.9,
+   "sl": 1365.33,
+   "tgt": 1313.26,
+   "status": "OPEN",
+   "exit_date": "",
+   "exit_time": "",
+   "exit": 0.0,
+   "reason": "",
+   "pnl": 0.0,
+   "htf_weekly": "SELL",
+   "htf_daily": "SELL-MOMENTUM",
+   "notes": "HTF SELL/SELL-MOMENTUM → 1H IHM-SELL",
+   "ltp": 1344.5,
+   "live_pnl": 0.0
+  }
+ ],
  "closed": [
   {
    "id": 1,
@@ -797,5 +832,5 @@
    "live_pct": -1.23
   }
  ],
- "entered_this_run": 0
+ "entered_this_run": 1
 }

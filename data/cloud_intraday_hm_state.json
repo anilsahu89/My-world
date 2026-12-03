@@ -1,6 +1,6 @@
 {
  "version": 1,
- "next_id": 30,
+ "next_id": 31,
  "trades": [
   {
    "id": 1,
@@ -781,6 +781,32 @@
    "ltp": 305.65,
    "live_pnl": -122.1,
    "live_pct": -1.23
+  },
+  {
+   "id": 30,
+   "symbol": "ADANIENSOL",
+   "side": "SELL",
+   "setup": "IHM-SELL",
+   "signal_date": "2026-12-03",
+   "entry_date": "2026-12-03",
+   "entry_time": "10:31",
+   "entry": 1344.5,
+   "qty": 7,
+   "invested": 9411.5,
+   "rsi_entry": 47.9,
+   "sl": 1365.33,
+   "tgt": 1313.26,
+   "status": "OPEN",
+   "exit_date": "",
+   "exit_time": "",
+   "exit": 0.0,
+   "reason": "",
+   "pnl": 0.0,
+   "htf_weekly": "SELL",
+   "htf_daily": "SELL-MOMENTUM",
+   "notes": "HTF SELL/SELL-MOMENTUM → 1H IHM-SELL",
+   "ltp": 1344.5,
+   "live_pnl": 0.0
   }
  ]
 }
