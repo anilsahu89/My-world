@@ -1,5 +1,5 @@
 {
- "updated_at": "03 Dec 2026 09:34:18 IST",
+ "updated_at": "03 Dec 2026 09:38:26 IST",
  "feed": "angel",
  "feed_note": "Angel SmartAPI live feed (cloud, no Mac)",
  "status": "RUNNING",
@@ -36,7 +36,7 @@
  "trend_blocked": {},
  "vwap_blocked": {
   "ol": 0,
-  "oh": 3
+  "oh": 4
  },
  "stop_blocked": {},
  "vol_audit": {
@@ -44,15 +44,15 @@
   "oh": {
    "CROMPTON": 11.49,
    "BRIGADE": 2.69,
-   "IDBI": 1.78,
-   "AFCONS": 1.49,
+   "IDBI": 1.8,
+   "CHALET": 1.59,
+   "AFCONS": 1.5,
    "ADANIPOWER": 1.34,
    "IGIL": 1.34,
    "JSL": 1.16,
    "BOSCHLTD": 1.05,
-   "CHALET": 1.03,
-   "ICICIGI": 0.95,
-   "JSWCEMENT": 0.95,
+   "ICICIGI": 0.98,
+   "JSWCEMENT": 0.98,
    "J&KBANK": 0.89,
    "NIACL": 0.89,
    "BATAINDIA": 0.87,
