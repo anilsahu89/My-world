@@ -1,6 +1,6 @@
 {
   "strategy": "hm-btc-gold",
-  "scanned_at": "2026-12-04 05:24:36 IST",
+  "scanned_at": "2026-12-04 05:39:37 IST",
   "status": "success",
   "signals": 0,
   "open": [
@@ -750,12 +750,12 @@
       [
         "BTC",
         "1h",
-        "2026-12-03 22:00",
-        48.2,
-        30.8,
-        46.7,
-        17.4,
-        6.62,
+        "2026-12-03 23:00",
+        47.3,
+        32.5,
+        47.7,
+        14.8,
+        2.62,
         "GAP-ANGLE-BUY-SUB50"
       ],
       [
@@ -793,5 +793,5 @@
       ]
     ]
   },
-  "text_report": "HM BTC/GOLD desk \u2014 Fri 04 Dec 2026 05:24\n\nBTC  1h      2026-12-03 22:00  RSI  48.2 red  30.8 green  46.7 gap   17.4 ang   6.62  (state, not fresh) \u26a0\nBTC  daily   2026-12-02 00:00  RSI  27.0 red  25.6 green  28.4 gap    1.5 ang  -1.27  \nBTC  weekly  2026-11-27 00:00  RSI  26.9 red  51.1 green  27.2 gap  -24.2 ang   -6.8  (state, not fresh) \u26a0\nGOLD weekly  2026-11-27 00:00  RSI  31.6 red  39.6 green  29.6 gap   -8.0 ang  -3.15  (state, not fresh) \u26a0\n\n  BTC (1h): fast line touched RSI after separation \u2014 exhaustion warning\n  BTC (weekly): fast line touched RSI after separation \u2014 exhaustion warning\n  GOLD (weekly): fast line touched RSI after separation \u2014 exhaustion warning\n\nOpen paper positions: 2\n  2026-10-09 00:00 GOLD weekly  GAP-ANGLE-SELL          SHORT @ 4216.3 (25,000)\n  2026-12-03 00:00 BTC  1h      GAP-ANGLE-SELL          SHORT @ 59188.31 (25,000)"
+  "text_report": "HM BTC/GOLD desk \u2014 Fri 04 Dec 2026 05:39\n\nBTC  1h      2026-12-03 23:00  RSI  47.3 red  32.5 green  47.7 gap   14.8 ang   2.62  (state, not fresh)\nBTC  daily   2026-12-02 00:00  RSI  27.0 red  25.6 green  28.4 gap    1.5 ang  -1.27  \nBTC  weekly  2026-11-27 00:00  RSI  26.9 red  51.1 green  27.2 gap  -24.2 ang   -6.8  (state, not fresh) \u26a0\nGOLD weekly  2026-11-27 00:00  RSI  31.6 red  39.6 green  29.6 gap   -8.0 ang  -3.15  (state, not fresh) \u26a0\n\n  BTC (weekly): fast line touched RSI after separation \u2014 exhaustion warning\n  GOLD (weekly): fast line touched RSI after separation \u2014 exhaustion warning\n\nOpen paper positions: 2\n  2026-10-09 00:00 GOLD weekly  GAP-ANGLE-SELL          SHORT @ 4216.3 (25,000)\n  2026-12-03 00:00 BTC  1h      GAP-ANGLE-SELL          SHORT @ 59188.31 (25,000)"
 }
