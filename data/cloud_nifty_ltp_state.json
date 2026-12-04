@@ -1,5 +1,5 @@
 {
- "done_date": "2026-12-03",
+ "done_date": "2026-12-04",
  "trades": [
   {
    "id": 2,
@@ -426,7 +426,7 @@
    "id": 16,
    "side": "call",
    "entry_date": "2026-12-03",
-   "days_seen": 1,
+   "days_seen": 2,
    "status": "OPEN",
    "spot_entry": 25700.5,
    "iv_near_entry": 0.141,
@@ -437,7 +437,7 @@
     "strike": 26350.0,
     "qty": 225,
     "entry": 322.95,
-    "mark": 322.95,
+    "mark": 377.05,
     "exit": null,
     "exit_date": null
    },
@@ -447,7 +447,7 @@
      "strike": 26000.0,
      "qty": 225,
      "entry": 60.75,
-     "mark": 60.75,
+     "mark": 48.6,
      "exit": null,
      "exit_date": null
     }
@@ -459,10 +459,6 @@
  ],
  "next_id": 17,
  "spot_history": [
-  [
-   "2026-11-12",
-   25284.5
-  ],
   [
    "2026-11-13",
    25151.7
@@ -518,6 +514,10 @@
   [
    "2026-12-03",
    25700.5
+  ],
+  [
+   "2026-12-04",
+   25766.45
   ]
  ]
 }
