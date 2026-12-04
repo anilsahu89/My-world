@@ -1,5 +1,5 @@
 {
- "updated_at": "04 Dec 2026 12:20:06 IST",
+ "updated_at": "04 Dec 2026 12:23:52 IST",
  "feed": "angel",
  "feed_note": "Angel SmartAPI live feed (cloud, no Mac)",
  "status": "RUNNING",
@@ -61,18 +61,76 @@
  },
  "engine_errors": [],
  "summary": {
-  "open_count": 0,
+  "open_count": 3,
   "closed_count": 276,
-  "trades_today": 0,
+  "trades_today": 3,
   "today_pnl": 0,
   "realized_total": -2127.92,
   "unrealized": 0,
   "wins": 121,
   "losses": 155,
   "win_rate": 43.8,
-  "days": 42
+  "days": 43
  },
- "open": [],
+ "open": [
+  {
+   "id": 283,
+   "date": "2026-12-04",
+   "setup": "f3",
+   "symbol": "SUMICHEM",
+   "side": "BUY",
+   "qty": 7,
+   "entry_time": "12:23:07",
+   "entry_price": 350.95,
+   "sl_price": 338.35,
+   "exit_time": null,
+   "exit_price": null,
+   "reason": null,
+   "pnl": 0.0,
+   "feed": "angel-f3",
+   "drive_pct": 2.9,
+   "ltp": 350.95,
+   "pnl_pct": 0.0
+  },
+  {
+   "id": 284,
+   "date": "2026-12-04",
+   "setup": "f3",
+   "symbol": "GROWW",
+   "side": "BUY",
+   "qty": 12,
+   "entry_time": "12:23:07",
+   "entry_price": 235.3,
+   "sl_price": 227.01,
+   "exit_time": null,
+   "exit_price": null,
+   "reason": null,
+   "pnl": 0.0,
+   "feed": "angel-f3",
+   "drive_pct": 1.67,
+   "ltp": 235.3,
+   "pnl_pct": 0.0
+  },
+  {
+   "id": 285,
+   "date": "2026-12-04",
+   "setup": "f3",
+   "symbol": "ANTHEM",
+   "side": "BUY",
+   "qty": 2,
+   "entry_time": "12:23:07",
+   "entry_price": 1042.4,
+   "sl_price": 1006.44,
+   "exit_time": null,
+   "exit_price": null,
+   "reason": null,
+   "pnl": 0.0,
+   "feed": "angel-f3",
+   "drive_pct": 1.35,
+   "ltp": 1042.4,
+   "pnl_pct": 0.0
+  }
+ ],
  "closed": [
   {
    "id": 282,
@@ -5111,6 +5169,16 @@
    "wins": 0,
    "losses": 1,
    "pnl": -26.7,
+   "cum": -2127.92
+  },
+  {
+   "date": "2026-12-04",
+   "trades": 3,
+   "ol": 0,
+   "oh": 0,
+   "wins": 0,
+   "losses": 0,
+   "pnl": 0,
    "cum": -2127.92
   }
  ]

@@ -1,6 +1,6 @@
 {
  "version": 1,
- "next_id": 283,
+ "next_id": 286,
  "trades": [
   {
    "id": 1,
@@ -4954,10 +4954,64 @@
    "mark_1200": 818.35,
    "mark_1230": 819.0,
    "mark_1300": 821.85
+  },
+  {
+   "id": 283,
+   "date": "2026-12-04",
+   "setup": "f3",
+   "symbol": "SUMICHEM",
+   "side": "BUY",
+   "qty": 7,
+   "entry_time": "12:23:07",
+   "entry_price": 350.95,
+   "sl_price": 338.35,
+   "exit_time": null,
+   "exit_price": null,
+   "reason": null,
+   "pnl": null,
+   "status": "OPEN",
+   "feed": "angel-f3",
+   "drive_pct": 2.9
+  },
+  {
+   "id": 284,
+   "date": "2026-12-04",
+   "setup": "f3",
+   "symbol": "GROWW",
+   "side": "BUY",
+   "qty": 12,
+   "entry_time": "12:23:07",
+   "entry_price": 235.3,
+   "sl_price": 227.01,
+   "exit_time": null,
+   "exit_price": null,
+   "reason": null,
+   "pnl": null,
+   "status": "OPEN",
+   "feed": "angel-f3",
+   "drive_pct": 1.67
+  },
+  {
+   "id": 285,
+   "date": "2026-12-04",
+   "setup": "f3",
+   "symbol": "ANTHEM",
+   "side": "BUY",
+   "qty": 2,
+   "entry_time": "12:23:07",
+   "entry_price": 1042.4,
+   "sl_price": 1006.44,
+   "exit_time": null,
+   "exit_price": null,
+   "reason": null,
+   "pnl": null,
+   "status": "OPEN",
+   "feed": "angel-f3",
+   "drive_pct": 1.35
   }
  ],
  "seeded": true,
- "f3_done_date": "2026-12-03",
+ "f3_done_date": "2026-12-04",
  "reentry_watch": [],
  "vol_blocked": {
   "date": "2026-12-04",
