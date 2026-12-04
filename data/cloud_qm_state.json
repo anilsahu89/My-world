@@ -40,11 +40,11 @@
    "booked": 0.0,
    "avg_count": 0,
    "trail": false,
-   "sessions": 24,
+   "sessions": 25,
    "exit": null,
    "reason": null,
    "pnl": null,
-   "mark": 1921.9000244140625,
+   "mark": 1917.0,
    "note": "BB squeeze rank 5% blast on w bars"
   },
   {
@@ -62,11 +62,11 @@
    "booked": 0.0,
    "avg_count": 0,
    "trail": false,
-   "sessions": 23,
+   "sessions": 24,
    "exit": null,
    "reason": null,
    "pnl": null,
-   "mark": 1745.199951171875,
+   "mark": 1760.9000244140625,
    "note": "BB squeeze rank 6% blast on d bars"
   },
   {
@@ -107,11 +107,11 @@
    "booked": 0.0,
    "avg_count": 0,
    "trail": false,
-   "sessions": 22,
+   "sessions": 23,
    "exit": null,
    "reason": null,
    "pnl": null,
-   "mark": 377.5,
+   "mark": 376.1499938964844,
    "note": "BB squeeze rank 0% blast on d bars"
   },
   {
@@ -152,11 +152,11 @@
    "booked": 0.0,
    "avg_count": 0,
    "trail": false,
-   "sessions": 21,
+   "sessions": 22,
    "exit": null,
    "reason": null,
    "pnl": null,
-   "mark": 1205.800048828125,
+   "mark": 1188.0,
    "note": "BB squeeze rank 11% blast on w bars"
   },
   {
@@ -243,11 +243,11 @@
    "booked": 0.0,
    "avg_count": 0,
    "trail": false,
-   "sessions": 17,
+   "sessions": 18,
    "exit": null,
    "reason": null,
    "pnl": null,
-   "mark": 1405.0,
+   "mark": 1383.5999755859375,
    "note": "RSI9 84 V-turn above rising SMA20"
   },
   {
@@ -334,11 +334,11 @@
    "booked": 0.0,
    "avg_count": 0,
    "trail": false,
-   "sessions": 15,
+   "sessions": 16,
    "exit": null,
    "reason": null,
    "pnl": null,
-   "mark": 1878.4000244140625,
+   "mark": 1901.5999755859375,
    "note": "BB squeeze rank 15% blast on w bars"
   },
   {
@@ -379,11 +379,11 @@
    "booked": 0.0,
    "avg_count": 0,
    "trail": false,
-   "sessions": 13,
+   "sessions": 14,
    "exit": null,
    "reason": null,
    "pnl": null,
-   "mark": 3445.0,
+   "mark": 3354.300048828125,
    "note": "RSI9 76 V-turn above rising SMA20"
   },
   {
@@ -392,23 +392,23 @@
    "symbol": "PPLPHARMA",
    "setup": "QM-BBd",
    "side": "BUY",
-   "status": "PENDING",
+   "status": "OPEN",
    "ref_close": 252.55,
-   "entry_date": null,
-   "qty": null,
-   "entry": null,
-   "invested": null,
+   "entry_date": "2026-12-04",
+   "qty": 20.0,
+   "entry": 253.1999969482422,
+   "invested": 5064.0,
    "booked": 0.0,
    "avg_count": 0,
    "trail": false,
-   "sessions": 0,
+   "sessions": 1,
    "exit": null,
    "reason": null,
    "pnl": null,
-   "mark": null,
+   "mark": 249.00999450683594,
    "note": "BB squeeze rank 10% blast on d bars"
   }
  ],
- "done_date": "2026-12-03",
+ "done_date": "2026-12-04",
  "circuit_breaker": false
 }
