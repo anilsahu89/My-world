@@ -1,25 +1,18 @@
 {
  "date": "2026-12-04",
- "updated_at": "04 Dec 2026 11:31:33 IST",
+ "updated_at": "04 Dec 2026 12:02:35 IST",
  "desk": "Intraday HM",
  "rule": "Intraday HM — HTF bias (weekly+daily) then 1H entry. BUY: weekly&daily BUY → 1H momentum. SELL: weekly&daily SELL → 1H sell-zone. EOD 15:15 · SL 3×1H · 1.5R · RSI86/HM-FLIP. ₹10k · max 5 · max 3/day · NSE-200.",
  "book": {
   "capital": 100000.0,
-  "open": 3,
-  "invested": 28043.18,
-  "realized": -146.93,
+  "open": 2,
+  "invested": 18931.18,
+  "realized": -304.67,
   "wins": 12,
-  "losses": 20,
-  "win_rate": 37.5
+  "losses": 21,
+  "win_rate": 36.4
  },
  "signals": [
-  {
-   "symbol": "BDL",
-   "side": "BUY",
-   "weekly": "BUY-MOMENTUM",
-   "daily": "BUY-MOMENTUM",
-   "setup": "IHM-BUY"
-  },
   {
    "symbol": "BAJAJFINSV",
    "side": "SELL",
@@ -37,33 +30,6 @@
  ],
  "monthly_watchlist": [],
  "open": [
-  {
-   "id": 33,
-   "symbol": "BDL",
-   "side": "BUY",
-   "setup": "IHM-BUY",
-   "signal_date": "2026-12-04",
-   "entry_date": "2026-12-04",
-   "entry_time": "10:19",
-   "entry": 1139.0,
-   "qty": 8,
-   "invested": 9112.0,
-   "rsi_entry": 63.9,
-   "sl": 1117.76,
-   "tgt": 1170.86,
-   "status": "OPEN",
-   "exit_date": "",
-   "exit_time": "",
-   "exit": 0.0,
-   "reason": "",
-   "pnl": 0.0,
-   "htf_weekly": "BUY-MOMENTUM",
-   "htf_daily": "BUY-MOMENTUM",
-   "notes": "HTF BUY-MOMENTUM/BUY-MOMENTUM → 1H IHM-BUY",
-   "ltp": 1130.0,
-   "live_pnl": -72.0,
-   "live_pct": -0.79
-  },
   {
    "id": 34,
    "symbol": "BAJAJFINSV",
@@ -87,8 +53,9 @@
    "htf_weekly": "SELL",
    "htf_daily": "SELL-MOMENTUM",
    "notes": "HTF SELL/SELL-MOMENTUM → 1H IHM-SELL",
-   "ltp": 1790.9,
-   "live_pnl": 0.0
+   "ltp": 1779.8,
+   "live_pnl": 55.5,
+   "live_pct": 0.62
   },
   {
    "id": 35,
@@ -113,8 +80,9 @@
    "htf_weekly": "SELL-MOMENTUM",
    "htf_daily": "SELL-MOMENTUM",
    "notes": "HTF SELL-MOMENTUM/SELL-MOMENTUM → 1H IHM-SELL",
-   "ltp": 158.36,
-   "live_pnl": 0.0
+   "ltp": 157.41,
+   "live_pnl": 59.85,
+   "live_pct": 0.6
   }
  ],
  "closed": [
@@ -978,7 +946,34 @@
    "ltp": 2750.0,
    "live_pnl": 57.9,
    "live_pct": 0.71
+  },
+  {
+   "id": 33,
+   "symbol": "BDL",
+   "side": "BUY",
+   "setup": "IHM-BUY",
+   "signal_date": "2026-12-04",
+   "entry_date": "2026-12-04",
+   "entry_time": "10:19",
+   "entry": 1139.0,
+   "qty": 8,
+   "invested": 9112.0,
+   "rsi_entry": 63.9,
+   "sl": 1117.76,
+   "tgt": 1170.86,
+   "status": "CLOSED",
+   "exit_date": "2026-12-04",
+   "exit_time": "12:02",
+   "exit": 1122.7,
+   "reason": "HM-FLIP",
+   "pnl": -157.74,
+   "htf_weekly": "BUY-MOMENTUM",
+   "htf_daily": "BUY-MOMENTUM",
+   "notes": "HTF BUY-MOMENTUM/BUY-MOMENTUM → 1H IHM-BUY",
+   "ltp": 1122.7,
+   "live_pnl": -130.4,
+   "live_pct": -1.43
   }
  ],
- "entered_this_run": 2
+ "entered_this_run": 0
 }
