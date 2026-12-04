@@ -1,5 +1,5 @@
 {
- "updated_at": "04 Dec 2026 12:48:19 IST",
+ "updated_at": "04 Dec 2026 12:51:50 IST",
  "feed": "angel",
  "feed_note": "Angel SmartAPI live feed (cloud, no Mac)",
  "status": "RUNNING",
@@ -66,7 +66,7 @@
   "trades_today": 3,
   "today_pnl": 0,
   "realized_total": -2127.92,
-  "unrealized": 23.91,
+  "unrealized": 28.75,
   "wins": 121,
   "losses": 155,
   "win_rate": 43.8,
@@ -86,11 +86,11 @@
    "exit_time": null,
    "exit_price": null,
    "reason": null,
-   "pnl": 7.35,
+   "pnl": 4.55,
    "feed": "angel-f3",
    "drive_pct": 2.9,
-   "ltp": 352.0,
-   "pnl_pct": 0.3
+   "ltp": 351.6,
+   "pnl_pct": 0.19
   },
   {
    "id": 284,
@@ -105,11 +105,11 @@
    "exit_time": null,
    "exit_price": null,
    "reason": null,
-   "pnl": 15.96,
+   "pnl": 31.2,
    "feed": "angel-f3",
    "drive_pct": 1.67,
-   "ltp": 236.63,
-   "pnl_pct": 0.57
+   "ltp": 237.9,
+   "pnl_pct": 1.1
   },
   {
    "id": 285,
@@ -124,11 +124,11 @@
    "exit_time": null,
    "exit_price": null,
    "reason": null,
-   "pnl": 0.6,
+   "pnl": -7.0,
    "feed": "angel-f3",
    "drive_pct": 1.35,
-   "ltp": 1042.7,
-   "pnl_pct": 0.03
+   "ltp": 1038.9,
+   "pnl_pct": -0.34
   }
  ],
  "closed": [
