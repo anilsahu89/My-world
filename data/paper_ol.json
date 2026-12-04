@@ -1,5 +1,5 @@
 {
- "updated_at": "04 Dec 2026 09:30:13 IST",
+ "updated_at": "04 Dec 2026 09:36:04 IST",
  "feed": "angel",
  "feed_note": "Angel SmartAPI live feed (cloud, no Mac)",
  "status": "RUNNING",
@@ -23,11 +23,42 @@
   "max_stop_pct": 1.5,
   "max_per_setup": 3
  },
- "vol_blocked": {},
+ "vol_blocked": {
+  "ol": {
+   "low_vol": 0,
+   "no_vol_data": 0
+  },
+  "oh": {
+   "low_vol": 101,
+   "no_vol_data": 0
+  }
+ },
  "trend_blocked": {},
- "vwap_blocked": {},
+ "vwap_blocked": {
+  "ol": 0,
+  "oh": 4
+ },
  "stop_blocked": {},
- "vol_audit": {},
+ "vol_audit": {
+  "ol": {},
+  "oh": {
+   "DIXON": 3.03,
+   "CUB": 2.85,
+   "ENGINERSIN": 2.46,
+   "CROMPTON": 2.2,
+   "KEI": 2.07,
+   "WELCORP": 1.54,
+   "GVT&D": 1.19,
+   "LTTS": 1.13,
+   "CESC": 0.98,
+   "RRKABEL": 0.96,
+   "NBCC": 0.93,
+   "BIOCON": 0.91,
+   "DLF": 0.91,
+   "TARIL": 0.91,
+   "ICICIBANK": 0.88
+  }
+ },
  "engine_errors": [],
  "summary": {
   "open_count": 0,
