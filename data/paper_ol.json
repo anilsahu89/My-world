@@ -1,5 +1,5 @@
 {
- "updated_at": "04 Dec 2026 09:36:04 IST",
+ "updated_at": "04 Dec 2026 09:38:07 IST",
  "feed": "angel",
  "feed_note": "Angel SmartAPI live feed (cloud, no Mac)",
  "status": "RUNNING",
@@ -29,7 +29,7 @@
    "no_vol_data": 0
   },
   "oh": {
-   "low_vol": 101,
+   "low_vol": 102,
    "no_vol_data": 0
   }
  },
@@ -46,17 +46,17 @@
    "CUB": 2.85,
    "ENGINERSIN": 2.46,
    "CROMPTON": 2.2,
-   "KEI": 2.07,
+   "KEI": 2.09,
    "WELCORP": 1.54,
    "GVT&D": 1.19,
    "LTTS": 1.13,
+   "CANBK": 0.99,
    "CESC": 0.98,
    "RRKABEL": 0.96,
-   "NBCC": 0.93,
+   "NBCC": 0.94,
    "BIOCON": 0.91,
    "DLF": 0.91,
-   "TARIL": 0.91,
-   "ICICIBANK": 0.88
+   "TARIL": 0.91
   }
  },
  "engine_errors": [],
