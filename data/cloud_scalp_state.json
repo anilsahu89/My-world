@@ -1,6 +1,6 @@
 {
  "version": 1,
- "next_id": 20,
+ "next_id": 21,
  "trades": [
   {
    "id": 19,
@@ -21,6 +21,22 @@
    "exit_idx": 25593.7,
    "pnl_pts": -177.0,
    "pnl": -13271.31
+  },
+  {
+   "id": 20,
+   "setup": "VWAPBOUNCE",
+   "side": "PE",
+   "symbol": "NIFTY ATM PE",
+   "entry_date": "2026-12-04",
+   "entry_bar": 12,
+   "entry_idx": 25684.55,
+   "stop_idx": 25730.9,
+   "target_idx": 25591.85,
+   "r_multiple": 0.0,
+   "lots": 1,
+   "status": "OPEN",
+   "structure": "trend-pullback",
+   "reversal": true
   }
  ],
  "decisions": [
@@ -33,6 +49,11 @@
    "time": "11:06:19",
    "decision": "EXIT",
    "detail": "NIFTY ATM CE TACTICAL-VWAP @ 25593.7 -> -177.0 pts"
+  },
+  {
+   "time": "12:30:51",
+   "decision": "REVERSAL",
+   "detail": "trend flip -> PE @ 25684.6 (half size)"
   }
  ],
  "day": "2026-12-04",
