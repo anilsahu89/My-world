@@ -1,15 +1,15 @@
 {
- "updated_at": "30 Nov 2026 21:14:24 IST",
+ "updated_at": "04 Dec 2026 19:15:36 IST",
  "overall": "stale",
  "checks": [
   {
    "id": "relay",
    "label": "Market poller / relay",
    "status": "ok",
-   "detail": "board ok (5.8m via paper_gc)",
+   "detail": "board ok (1.2m via paper_gc)",
    "needs_fix": false,
    "fix": "relay",
-   "age_sec": 348.8,
+   "age_sec": 73.3,
    "source": "paper_gc"
   },
   {
@@ -27,9 +27,9 @@
    "label": "Intraday O=L/O=H + F3",
    "path": "data/paper_ol.json",
    "status": "ok",
-   "age_min": 31.9,
-   "updated_at": "30 Nov 2026 20:42:33 IST",
-   "detail": "ok age=32m",
+   "age_min": 247.7,
+   "updated_at": "04 Dec 2026 15:07:55 IST",
+   "detail": "ok age=248m",
    "needs_fix": false,
    "fix": "nse",
    "open_count": 0
@@ -39,9 +39,9 @@
    "label": "Gold / BTC (GC desk)",
    "path": "data/paper_gc.json",
    "status": "ok",
-   "age_min": 5.8,
-   "updated_at": "30 Nov 2026 21:08:36 IST",
-   "detail": "ok age=6m",
+   "age_min": 1.2,
+   "updated_at": "04 Dec 2026 19:14:23 IST",
+   "detail": "ok age=1m",
    "needs_fix": false,
    "fix": "gc",
    "open_count": 0
@@ -51,9 +51,9 @@
    "label": "BTC Theta",
    "path": "data/paper_btc_theta.json",
    "status": "ok",
-   "age_min": 5.8,
-   "updated_at": "30 Nov 2026 21:08:36 IST",
-   "detail": "ok age=6m",
+   "age_min": 11.3,
+   "updated_at": "04 Dec 2026 19:04:18 IST",
+   "detail": "ok age=11m",
    "needs_fix": false,
    "fix": "btc_theta",
    "open_count": 0
@@ -63,9 +63,9 @@
    "label": "QM Swing",
    "path": "data/paper_qm.json",
    "status": "stale",
-   "age_min": 4546.1,
-   "updated_at": "27 Nov 2026 17:28:21 IST",
-   "detail": "stale 4546m (limit 90m in live window)",
+   "age_min": 106.2,
+   "updated_at": "04 Dec 2026 17:29:25 IST",
+   "detail": "stale 106m (limit 90m in live window)",
    "needs_fix": true,
    "fix": "qm"
   },
@@ -74,9 +74,9 @@
    "label": "Candle Swing",
    "path": "data/swing_picks.json",
    "status": "stale",
-   "age_min": 214.4,
-   "updated_at": "30 Nov 2026 17:40:02 IST",
-   "detail": "stale 214m (limit 90m in live window)",
+   "age_min": 106.7,
+   "updated_at": "04 Dec 2026 17:28:56 IST",
+   "detail": "stale 107m (limit 90m in live window)",
    "needs_fix": true,
    "fix": "swing"
   },
@@ -84,21 +84,22 @@
    "id": "ltp",
    "label": "NIFTY Long-Term Premium",
    "path": "data/paper_nifty_ltp.json",
-   "status": "stale",
-   "age_min": 106.4,
-   "updated_at": "30 Nov 2026 19:28 IST",
-   "detail": "stale 106m (limit 90m in live window)",
-   "needs_fix": true,
-   "fix": "ltp"
+   "status": "ok",
+   "age_min": 26.6,
+   "updated_at": "04 Dec 2026 18:49 IST",
+   "detail": "ok age=27m",
+   "needs_fix": false,
+   "fix": "ltp",
+   "open_count": 1
   },
   {
    "id": "arb",
    "label": "Future Arbitrage",
    "path": "data/paper_future_arb.json",
    "status": "ok",
-   "age_min": 6.4,
-   "updated_at": "30 Nov 2026 21:08 IST",
-   "detail": "ok age=6m",
+   "age_min": 11.6,
+   "updated_at": "04 Dec 2026 19:04 IST",
+   "detail": "ok age=12m",
    "needs_fix": false,
    "fix": "arb",
    "open_count": 0
@@ -108,17 +109,12 @@
   {
    "id": "qm",
    "result": "qm run_day ok",
-   "reason": "stale 4546m (limit 90m in live window)"
+   "reason": "stale 106m (limit 90m in live window)"
   },
   {
    "id": "swing",
    "result": "swing run_day ok",
-   "reason": "stale 214m (limit 90m in live window)"
-  },
-  {
-   "id": "ltp",
-   "result": "ltp tick ok",
-   "reason": "stale 106m (limit 90m in live window)"
+   "reason": "stale 107m (limit 90m in live window)"
   }
  ],
  "check_only": false
