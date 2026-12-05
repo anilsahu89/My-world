@@ -1,6 +1,6 @@
 {
   "strategy": "hm-btc-gold",
-  "scanned_at": "2026-12-05 08:29:39 IST",
+  "scanned_at": "2026-12-05 08:44:45 IST",
   "status": "success",
   "signals": 1,
   "open": [
@@ -762,13 +762,13 @@
       [
         "BTC",
         "1h",
-        "2026-12-05 01:00",
-        8.5,
-        25.4,
-        9.5,
-        -16.9,
-        -1.63,
-        "GAP-ANGLE-SELL"
+        "2026-12-05 02:00",
+        17.8,
+        24.3,
+        13.3,
+        -6.5,
+        1.87,
+        ""
       ],
       [
         "BTC",
@@ -805,5 +805,5 @@
       ]
     ]
   },
-  "text_report": "HM BTC/GOLD desk \u2014 Sat 05 Dec 2026 08:29\n\nBTC  1h      2026-12-05 01:00  RSI   8.5 red  25.4 green   9.5 gap  -16.9 ang  -1.63  (state, not fresh)\nBTC  daily   2026-12-03 00:00  RSI  14.0 red  24.7 green  21.0 gap  -10.7 ang  -5.09  GAP-ANGLE-SELL\nBTC  weekly  2026-11-27 00:00  RSI  26.9 red  51.1 green  27.2 gap  -24.2 ang   -6.8  (state, not fresh) \u26a0\nGOLD weekly  2026-12-04 00:00  RSI  40.8 red  39.5 green  35.0 gap    1.3 ang   2.32  \n\n  BTC (weekly): fast line touched RSI after separation \u2014 exhaustion warning\n\nOpen paper positions: 2\n  2026-10-09 00:00 GOLD weekly  GAP-ANGLE-SELL          SHORT @ 4216.3 (25,000)\n  2026-12-03 00:00 BTC  daily   GAP-ANGLE-SELL          SHORT @ 52760.89 (25,000)"
+  "text_report": "HM BTC/GOLD desk \u2014 Sat 05 Dec 2026 08:44\n\nBTC  1h      2026-12-05 02:00  RSI  17.8 red  24.3 green  13.3 gap   -6.5 ang   1.87  \nBTC  daily   2026-12-03 00:00  RSI  14.0 red  24.7 green  21.0 gap  -10.7 ang  -5.09  GAP-ANGLE-SELL\nBTC  weekly  2026-11-27 00:00  RSI  26.9 red  51.1 green  27.2 gap  -24.2 ang   -6.8  (state, not fresh) \u26a0\nGOLD weekly  2026-12-04 00:00  RSI  40.8 red  39.5 green  35.0 gap    1.3 ang   2.32  \n\n  BTC (weekly): fast line touched RSI after separation \u2014 exhaustion warning\n\nOpen paper positions: 2\n  2026-10-09 00:00 GOLD weekly  GAP-ANGLE-SELL          SHORT @ 4216.3 (25,000)\n  2026-12-03 00:00 BTC  daily   GAP-ANGLE-SELL          SHORT @ 52760.89 (25,000)"
 }
