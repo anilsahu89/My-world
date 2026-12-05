@@ -77,7 +77,7 @@
    "qty_btc": 0.026439,
    "notional_inr": 100000.0,
    "status": "OPEN",
-   "opened": "2026-12-05 18:12:32.721979+05:30"
+   "opened": "2026-12-05 18:13:03.147897+05:30"
   },
   "trades": [
    {
@@ -1164,7 +1164,7 @@
     "detail": "CHANDELIER @ 44334 -> -1.86% (\u20b9-1,858)"
    },
    {
-    "time": "05 Dec 18:12",
+    "time": "05 Dec 18:13",
     "decision": "ENTRY",
     "detail": "SHORT @ 42025 (notional \u20b91L \u2248 0.026439 BTC)"
    }
