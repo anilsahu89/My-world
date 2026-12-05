@@ -1,5 +1,5 @@
 {
- "updated_at": "05 Dec 2026 05:49:11 IST",
+ "updated_at": "05 Dec 2026 06:04:15 IST",
  "desk": "NIFTY Scalp Monitor",
  "rule": "First-3 Morning Drive + VWAP Station Bounce (15-min, index ATM options, paper \u00b7 premium = delta approx 0.5 \u00d7 75 \u00d7 2 lots) \u00b7 entry 09:50-14:15 \u00b7 +70pt-class targets (1.5R / 2R) \u00b7 tactical VWAP exit \u00b7 re-entry + once-daily reversal \u00b7 square-off 15:20 \u00b7 2-loss day stop",
  "decisions": [
@@ -78,21 +78,8 @@
  },
  "btc": {
   "rule": "Donchian(24) breakout + 1h EMA50 regime filter \u00b7 15-min Binance BTCUSDT \u00b7 1-year backtest: PF 1.46, 844 trades, +131% net of 0.2% costs \u00b7 both directions \u00b7 chandelier 0.8% / target 2% / stop 0.7% \u00b7 Rs 1L notional per trade",
-  "position": {
-   "side": "SHORT",
-   "entry": 44709.71,
-   "entry_ts": "2026-12-05 05:30:00+05:30",
-   "qty_btc": 0.024852,
-   "notional_inr": 100000.0,
-   "status": "OPEN",
-   "opened": "2026-12-05 05:49:10.915155+05:30"
-  },
+  "position": null,
   "decisions": [
-   {
-    "time": "27 Nov 04:59",
-    "decision": "EXIT",
-    "detail": "STOP @ 60382 -> -0.93% (\u20b9-928)"
-   },
    {
     "time": "27 Nov 07:59",
     "decision": "ENTRY",
@@ -287,23 +274,14 @@
     "time": "05 Dec 05:49",
     "decision": "ENTRY",
     "detail": "SHORT @ 44710 (notional \u20b91L \u2248 0.024852 BTC)"
+   },
+   {
+    "time": "05 Dec 06:04",
+    "decision": "EXIT",
+    "detail": "CHANDELIER @ 45184 -> -1.26% (\u20b9-1,262)"
    }
   ],
   "closed": [
-   {
-    "side": "LONG",
-    "entry": 60824.98,
-    "entry_ts": "2026-11-27 02:45:00+05:30",
-    "qty_btc": 0.018267,
-    "notional_inr": 100000.0,
-    "status": "CLOSED",
-    "opened": "2026-11-27 03:04:12.227922+05:30",
-    "exit_ts": "2026-11-27 04:30:00+05:30",
-    "exit_px": 60382.13,
-    "exit_reason": "STOP",
-    "pnl_pct": -0.93,
-    "pnl": -928.07
-   },
    {
     "side": "LONG",
     "entry": 61183.86,
@@ -569,15 +547,29 @@
     "exit_reason": "CHANDELIER",
     "pnl_pct": -2.4,
     "pnl": -2404.23
+   },
+   {
+    "side": "SHORT",
+    "entry": 44709.71,
+    "entry_ts": "2026-12-05 05:30:00+05:30",
+    "qty_btc": 0.024852,
+    "notional_inr": 100000.0,
+    "status": "CLOSED",
+    "opened": "2026-12-05 05:49:10.915155+05:30",
+    "exit_ts": "2026-12-05 05:45:00+05:30",
+    "exit_px": 45184.48,
+    "exit_reason": "CHANDELIER",
+    "pnl_pct": -1.26,
+    "pnl": -1261.9
    }
   ],
   "summary": {
-   "open": 1,
-   "closed": 47,
+   "open": 0,
+   "closed": 48,
    "wins": 14,
-   "losses": 33,
-   "win_rate": 29.8,
-   "pnl": -19435.36
+   "losses": 34,
+   "win_rate": 29.2,
+   "pnl": -20697.26
   }
  }
 }
