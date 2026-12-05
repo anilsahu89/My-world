@@ -1,5 +1,5 @@
 {
- "updated_at": "05 Dec 2026 07:19:24 IST",
+ "updated_at": "05 Dec 2026 07:34:21 IST",
  "engine": "cloud gc desk (GitHub Actions relay — no Mac needed)",
  "markets": [
   {
@@ -12,7 +12,7 @@
    "ltp": 3820.10009765625,
    "chg_pct": 3.34,
    "minutes_since_open": null,
-   "entry_window_open": true,
+   "entry_window_open": false,
    "ol": false,
    "oh": false,
    "position": null,
@@ -25,11 +25,11 @@
    "session": "2026-12-05",
    "open": 45381.83984375,
    "high": 45842.98828125,
-   "low": 43377.21875,
-   "ltp": 43769.26171875,
-   "chg_pct": -3.55,
+   "low": 43023.859375,
+   "ltp": 43333.51171875,
+   "chg_pct": -4.51,
    "minutes_since_open": null,
-   "entry_window_open": true,
+   "entry_window_open": false,
    "ol": false,
    "oh": false,
    "position": null,
