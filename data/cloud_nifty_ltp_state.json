@@ -1,5 +1,5 @@
 {
- "done_date": "2026-12-04",
+ "done_date": "2026-12-07",
  "trades": [
   {
    "id": 2,
@@ -426,8 +426,8 @@
    "id": 16,
    "side": "call",
    "entry_date": "2026-12-03",
-   "days_seen": 2,
-   "status": "OPEN",
+   "days_seen": 3,
+   "status": "CLOSED",
    "spot_entry": 25700.5,
    "iv_near_entry": 0.141,
    "discount_at_entry": 0.143,
@@ -437,9 +437,9 @@
     "strike": 26350.0,
     "qty": 225,
     "entry": 322.95,
-    "mark": 377.05,
-    "exit": null,
-    "exit_date": null
+    "mark": 428.0,
+    "exit": 428.0,
+    "exit_date": "2026-12-07"
    },
    "shorts": [
     {
@@ -447,7 +447,43 @@
      "strike": 26000.0,
      "qty": 225,
      "entry": 60.75,
-     "mark": 48.6,
+     "mark": 42.15,
+     "exit": 42.15,
+     "exit_date": "2026-12-07"
+    }
+   ],
+   "pnl": 27821.25,
+   "points": 123.7,
+   "exit_reason": "TARGET",
+   "exit_date": "2026-12-07",
+   "exit_spot": 25879.699999999997
+  },
+  {
+   "id": 17,
+   "side": "call",
+   "entry_date": "2026-12-07",
+   "days_seen": 1,
+   "status": "OPEN",
+   "spot_entry": 25879.699999999997,
+   "iv_near_entry": 0.167,
+   "discount_at_entry": 0.386,
+   "structure": "calendar",
+   "far": {
+    "expiry": "2027-01-25",
+    "strike": 27150.0,
+    "qty": 225,
+    "entry": 156.1,
+    "mark": 156.1,
+    "exit": null,
+    "exit_date": null
+   },
+   "shorts": [
+    {
+     "expiry": "2026-12-08",
+     "strike": 26150.0,
+     "qty": 225,
+     "entry": 13.2,
+     "mark": 13.2,
      "exit": null,
      "exit_date": null
     }
@@ -457,12 +493,8 @@
    "exit_reason": null
   }
  ],
- "next_id": 17,
+ "next_id": 18,
  "spot_history": [
-  [
-   "2026-11-13",
-   25151.7
-  ],
   [
    "2026-11-16",
    25262.25
@@ -518,6 +550,10 @@
   [
    "2026-12-04",
    25766.45
+  ],
+  [
+   "2026-12-07",
+   25879.699999999997
   ]
  ]
 }

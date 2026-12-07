@@ -1,6 +1,6 @@
 {
- "updated_at": "04 Dec 2026 18:49 IST",
- "bhav_date": "2026-12-04",
+ "updated_at": "07 Dec 2026 19:19 IST",
+ "bhav_date": "2026-12-07",
  "desk": "NIFTY Long-Term Premium",
  "status": "RUNNING",
  "strategy": {
@@ -11,37 +11,158 @@
   "source": "NK Stock Talk session 2026-10-03; rules doc NK_NIFTY_PREMIUM_RULES.md"
  },
  "levels": {
-  "spot": 25766.5,
-  "weekly_20sma": 24016.1,
-  "near_iv": 0.127,
+  "spot": 25879.7,
+  "weekly_20sma": 24123.7,
+  "near_iv": 0.167,
   "bias": "above 20W-SMA (call side)"
  },
- "board": [],
+ "board": [
+  {
+   "expiry": "2027-01-25",
+   "strike": 27150.0,
+   "opt": "CE",
+   "dte": 49,
+   "price": 156.1,
+   "vol": 115,
+   "fair": 254.1,
+   "discount": 0.386,
+   "edge_pts": 98.0,
+   "own_iv": 0.134
+  },
+  {
+   "expiry": "2027-01-25",
+   "strike": 27100.0,
+   "opt": "CE",
+   "dte": 49,
+   "price": 168.3,
+   "vol": 375,
+   "fair": 266.7,
+   "discount": 0.369,
+   "edge_pts": 98.4,
+   "own_iv": 0.135
+  },
+  {
+   "expiry": "2027-01-25",
+   "strike": 27050.0,
+   "opt": "CE",
+   "dte": 49,
+   "price": 178.4,
+   "vol": 36,
+   "fair": 279.9,
+   "discount": 0.363,
+   "edge_pts": 101.5,
+   "own_iv": 0.134
+  },
+  {
+   "expiry": "2027-01-25",
+   "strike": 27000.0,
+   "opt": "CE",
+   "dte": 49,
+   "price": 190.75,
+   "vol": 12133,
+   "fair": 293.5,
+   "discount": 0.35,
+   "edge_pts": 102.8,
+   "own_iv": 0.135
+  },
+  {
+   "expiry": "2027-01-25",
+   "strike": 26950.0,
+   "opt": "CE",
+   "dte": 49,
+   "price": 205.0,
+   "vol": 32,
+   "fair": 307.7,
+   "discount": 0.334,
+   "edge_pts": 102.7,
+   "own_iv": 0.135
+  },
+  {
+   "expiry": "2027-01-25",
+   "strike": 26900.0,
+   "opt": "CE",
+   "dte": 49,
+   "price": 221.85,
+   "vol": 478,
+   "fair": 322.4,
+   "discount": 0.312,
+   "edge_pts": 100.5,
+   "own_iv": 0.136
+  },
+  {
+   "expiry": "2027-01-25",
+   "strike": 26850.0,
+   "opt": "CE",
+   "dte": 49,
+   "price": 236.45,
+   "vol": 62,
+   "fair": 337.6,
+   "discount": 0.3,
+   "edge_pts": 101.1,
+   "own_iv": 0.137
+  },
+  {
+   "expiry": "2027-01-25",
+   "strike": 26800.0,
+   "opt": "CE",
+   "dte": 49,
+   "price": 251.8,
+   "vol": 545,
+   "fair": 353.3,
+   "discount": 0.287,
+   "edge_pts": 101.5,
+   "own_iv": 0.137
+  },
+  {
+   "expiry": "2027-06-29",
+   "strike": 25500.0,
+   "opt": "PE",
+   "dte": 204,
+   "price": 509.9,
+   "vol": 902,
+   "fair": 713.3,
+   "discount": 0.285,
+   "edge_pts": 203.4,
+   "own_iv": 0.137
+  },
+  {
+   "expiry": "2027-01-25",
+   "strike": 26750.0,
+   "opt": "CE",
+   "dte": 49,
+   "price": 265.6,
+   "vol": 162,
+   "fair": 369.6,
+   "discount": 0.281,
+   "edge_pts": 104.0,
+   "own_iv": 0.137
+  }
+ ],
  "blocked": [],
  "open": [
   {
-   "id": 16,
+   "id": 17,
    "side": "call",
-   "entry": "2026-12-03",
-   "days": 2,
-   "points": 66.3,
+   "entry": "2026-12-07",
+   "days": 1,
+   "points": 0.0,
    "structure": "calendar",
    "far": {
     "expiry": "2027-01-25",
-    "strike": 26350.0,
+    "strike": 27150.0,
     "qty": 225,
-    "entry": 322.95,
-    "mark": 377.05,
+    "entry": 156.1,
+    "mark": 156.1,
     "exit": null,
     "exit_date": null
    },
    "shorts": [
     {
      "expiry": "2026-12-08",
-     "strike": 26000.0,
+     "strike": 26150.0,
      "qty": 225,
-     "entry": 60.75,
-     "mark": 48.6,
+     "entry": 13.2,
+     "mark": 13.2,
      "exit": null,
      "exit_date": null
     }
@@ -174,22 +295,33 @@
    "id": 16,
    "side": "call",
    "entry": "2026-12-03",
+   "exit": "2026-12-07",
+   "reason": "TARGET",
+   "points": 123.7,
+   "pnl": 27821.25,
+   "structure": "calendar",
+   "discount_at_entry": 0.143
+  },
+  {
+   "id": 17,
+   "side": "call",
+   "entry": "2026-12-07",
    "exit": null,
    "reason": null,
    "points": null,
    "pnl": null,
    "structure": "calendar",
-   "discount_at_entry": 0.143
+   "discount_at_entry": 0.386
   }
  ],
  "summary": {
-  "trades": 12,
-  "closed": 11,
+  "trades": 13,
+  "closed": 12,
   "open": 1,
-  "this_month": 1,
-  "wins": 8,
-  "win_rate": 72.7,
-  "realized": 80122.5,
-  "unrealized": 14906.25
+  "this_month": 2,
+  "wins": 9,
+  "win_rate": 75.0,
+  "realized": 107943.75,
+  "unrealized": 0.0
  }
 }
