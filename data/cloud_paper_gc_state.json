@@ -1245,11 +1245,11 @@
    "entry_time": "05:44:34",
    "entry_price": 3840.7,
    "sl_price": 3800.4,
-   "exit_time": null,
-   "exit_price": null,
-   "reason": null,
-   "pnl": null,
-   "status": "OPEN"
+   "exit_time": "06:59:39",
+   "exit_price": 3800.4,
+   "reason": "SL",
+   "pnl": -0.63,
+   "status": "CLOSED"
   },
   {
    "id": 79,
