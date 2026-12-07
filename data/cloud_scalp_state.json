@@ -1,74 +1,11 @@
 {
  "version": 1,
  "next_id": 21,
- "trades": [
-  {
-   "id": 19,
-   "setup": "VWAPBOUNCE",
-   "side": "CE",
-   "symbol": "NIFTY ATM CE",
-   "entry_date": "2026-12-04",
-   "entry_bar": 6,
-   "entry_idx": 25770.65,
-   "stop_idx": 25452.15,
-   "target_idx": 26407.65,
-   "r_multiple": 0.0,
-   "lots": 2,
-   "status": "CLOSED",
-   "structure": "trend-pullback",
-   "exit_bar": 1,
-   "exit_reason": "TACTICAL-VWAP",
-   "exit_idx": 25593.7,
-   "pnl_pts": -177.0,
-   "pnl": -13271.31
-  },
-  {
-   "id": 20,
-   "setup": "VWAPBOUNCE",
-   "side": "PE",
-   "symbol": "NIFTY ATM PE",
-   "entry_date": "2026-12-04",
-   "entry_bar": 12,
-   "entry_idx": 25684.55,
-   "stop_idx": 25730.9,
-   "target_idx": 25591.85,
-   "r_multiple": 0.0,
-   "lots": 1,
-   "status": "CLOSED",
-   "structure": "trend-pullback",
-   "reversal": true,
-   "exit_bar": 0,
-   "exit_reason": "TARGET",
-   "exit_idx": 25591.85,
-   "pnl_pts": 92.7,
-   "pnl": 6952.5
-  }
- ],
- "decisions": [
-  {
-   "time": "11:02:42",
-   "decision": "ENTRY",
-   "detail": "VWAP bounce @ 25770.7 SL 25452.2 TGT 26407.7"
-  },
-  {
-   "time": "11:06:19",
-   "decision": "EXIT",
-   "detail": "NIFTY ATM CE TACTICAL-VWAP @ 25593.7 -> -177.0 pts"
-  },
-  {
-   "time": "12:30:51",
-   "decision": "REVERSAL",
-   "detail": "trend flip -> PE @ 25684.6 (half size)"
-  },
-  {
-   "time": "12:34:20",
-   "decision": "EXIT",
-   "detail": "NIFTY ATM PE TARGET @ 25591.8 -> +92.7 pts"
-  }
- ],
- "day": "2026-12-04",
- "day_losses": 1,
- "done_date": "2026-12-04",
+ "trades": [],
+ "decisions": [],
+ "day": "2026-12-07",
+ "day_losses": 0,
+ "done_date": "2026-12-07",
  "btc": {
   "position": {
    "side": "LONG",
@@ -1239,7 +1176,7 @@
     "detail": "LONG @ 46960 (notional \u20b91L \u2248 0.023661 BTC)"
    }
   ],
-  "peak": 47193.80078125,
+  "peak": 47353.05078125,
   "trough": 45769.671875
  },
  "reversal_used": true
