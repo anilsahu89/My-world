@@ -1,41 +1,7 @@
 {
- "date": "2026-12-04",
- "scanned_at": "15:07:55",
+ "date": "2026-12-07",
+ "scanned_at": "12:20:40",
  "rule": "day's first 3 hourly candles same-side, each closing above the previous HIGH -> BUY | SL = candle-1 low - 0.5% | square-off 15:00 | NIFTY-gated | cutoff 13:30",
  "max_trades": 3,
- "signals": [
-  {
-   "symbol": "SUMICHEM",
-   "drive_pct": 2.9,
-   "qty": 7,
-   "entry": 350.95,
-   "sl": 338.35,
-   "status": "CLOSED",
-   "exit": 360.15,
-   "reason": "EOD",
-   "pnl": 64.4
-  },
-  {
-   "symbol": "GROWW",
-   "drive_pct": 1.67,
-   "qty": 12,
-   "entry": 235.3,
-   "sl": 227.01,
-   "status": "CLOSED",
-   "exit": 241.09,
-   "reason": "EOD",
-   "pnl": 69.48
-  },
-  {
-   "symbol": "ANTHEM",
-   "drive_pct": 1.35,
-   "qty": 2,
-   "entry": 1042.4,
-   "sl": 1006.44,
-   "status": "CLOSED",
-   "exit": 1042.7,
-   "reason": "EOD",
-   "pnl": 0.6
-  }
- ]
+ "signals": []
 }
