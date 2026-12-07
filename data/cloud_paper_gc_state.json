@@ -1,6 +1,6 @@
 {
  "version": 1,
- "next_id": 78,
+ "next_id": 80,
  "trades": [
   {
    "session": "2026-09-04",
@@ -1234,6 +1234,38 @@
    "reason": "SL",
    "pnl": -0.41,
    "status": "CLOSED"
+  },
+  {
+   "id": 78,
+   "session": "2026-12-06",
+   "setup": "ol",
+   "symbol": "GOLD",
+   "side": "BUY",
+   "qty": 0.0156,
+   "entry_time": "05:44:34",
+   "entry_price": 3840.7,
+   "sl_price": 3800.4,
+   "exit_time": null,
+   "exit_price": null,
+   "reason": null,
+   "pnl": null,
+   "status": "OPEN"
+  },
+  {
+   "id": 79,
+   "session": "2026-12-07",
+   "setup": "ol",
+   "symbol": "BTC",
+   "side": "BUY",
+   "qty": 0.0013,
+   "entry_time": "05:44:34",
+   "entry_price": 46527.49,
+   "sl_price": 46099.12,
+   "exit_time": null,
+   "exit_price": null,
+   "reason": null,
+   "pnl": null,
+   "status": "OPEN"
   }
  ],
  "seeded": true
