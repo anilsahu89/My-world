@@ -1,5 +1,5 @@
 {
- "updated_at": "07 Dec 2026 06:29:30 IST",
+ "updated_at": "07 Dec 2026 06:44:37 IST",
  "engine": "cloud gc desk (GitHub Actions relay — no Mac needed)",
  "markets": [
   {
@@ -8,12 +8,12 @@
    "session": "2026-12-06",
    "open": 3820.800048828125,
    "high": 3847.800048828125,
-   "low": 3819.5,
-   "ltp": 3833.0,
-   "chg_pct": 0.32,
+   "low": 3811.39990234375,
+   "ltp": 3821.699951171875,
+   "chg_pct": 0.02,
    "minutes_since_open": null,
    "entry_window_open": true,
-   "ol": true,
+   "ol": false,
    "oh": false,
    "position": {
     "side": "BUY",
@@ -33,22 +33,14 @@
    "session": "2026-12-07",
    "open": 46382.28125,
    "high": 46650.171875,
-   "low": 46107.96875,
-   "ltp": 46107.96875,
-   "chg_pct": -0.59,
+   "low": 45845.328125,
+   "ltp": 46049.41015625,
+   "chg_pct": -0.72,
    "minutes_since_open": null,
    "entry_window_open": true,
    "ol": false,
    "oh": false,
-   "position": {
-    "side": "BUY",
-    "setup": "ol",
-    "qty": 0.0013,
-    "entry_price": 46527.49,
-    "entry_time": "05:44:34",
-    "sl_price": 46099.12,
-    "pnl": null
-   },
+   "position": null,
    "square_off": "22:30",
    "capital_usd": 60.0
   }

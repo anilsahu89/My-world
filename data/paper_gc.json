@@ -1,14 +1,14 @@
 {
- "updated_at": "07 Dec 2026 06:29:30 IST",
+ "updated_at": "07 Dec 2026 06:44:37 IST",
  "status": "RUNNING",
  "summary": {
-  "open_count": 2,
-  "closed_count": 77,
-  "realized_total": -7.83,
-  "unrealized": -0.67,
+  "open_count": 1,
+  "closed_count": 78,
+  "realized_total": -8.39,
+  "unrealized": -0.3,
   "wins": 18,
-  "losses": 59,
-  "win_rate": 23.4
+  "losses": 60,
+  "win_rate": 23.1
  },
  "open": [
   {
@@ -24,9 +24,11 @@
    "exit_time": null,
    "exit_price": null,
    "reason": null,
-   "pnl": -0.12,
-   "ltp": 3833.0
-  },
+   "pnl": -0.3,
+   "ltp": 3821.7
+  }
+ ],
+ "closed": [
   {
    "id": 79,
    "session": "2026-12-07",
@@ -37,14 +39,11 @@
    "entry_time": "05:44:34",
    "entry_price": 46527.49,
    "sl_price": 46099.12,
-   "exit_time": null,
-   "exit_price": null,
-   "reason": null,
-   "pnl": -0.55,
-   "ltp": 46107.97
-  }
- ],
- "closed": [
+   "exit_time": "06:44:36",
+   "exit_price": 46099.12,
+   "reason": "SL",
+   "pnl": -0.56
+  },
   {
    "id": 77,
    "session": "2026-12-03",
