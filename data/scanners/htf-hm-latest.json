@@ -1,20 +1,121 @@
 {
- "date": "2026-12-04",
- "updated_at": "04 Dec 2026 17:29:27 IST",
+ "date": "2026-12-07",
+ "updated_at": "07 Dec 2026 10:25:48 IST",
  "desk": "Intraday HM",
  "rule": "Intraday HM — HTF bias (weekly+daily) then 1H entry. BUY: weekly&daily BUY → 1H momentum. SELL: weekly&daily SELL → 1H sell-zone. EOD 15:15 · SL 3×1H · 1.5R · RSI86/HM-FLIP. ₹10k · max 5 · max 3/day · NSE-200.",
  "book": {
   "capital": 100000.0,
-  "open": 0,
-  "invested": 0,
+  "open": 3,
+  "invested": 28052.09,
   "realized": -342.88,
   "wins": 13,
   "losses": 22,
   "win_rate": 37.1
  },
- "signals": [],
+ "signals": [
+  {
+   "symbol": "BHEL",
+   "side": "BUY",
+   "weekly": "BUY-MOMENTUM",
+   "daily": "BUY-MOMENTUM",
+   "setup": "IHM-BUY"
+  },
+  {
+   "symbol": "LUPIN",
+   "side": "BUY",
+   "weekly": "BUY-MOMENTUM",
+   "daily": "BUY-MOMENTUM",
+   "setup": "IHM-BUY"
+  },
+  {
+   "symbol": "NHPC",
+   "side": "BUY",
+   "weekly": "BUY-MOMENTUM",
+   "daily": "BUY-MOMENTUM",
+   "setup": "IHM-BUY"
+  }
+ ],
  "monthly_watchlist": [],
- "open": [],
+ "open": [
+  {
+   "id": 36,
+   "symbol": "BHEL",
+   "side": "BUY",
+   "setup": "IHM-BUY",
+   "signal_date": "2026-12-07",
+   "entry_date": "2026-12-07",
+   "entry_time": "10:24",
+   "entry": 439.2,
+   "qty": 22,
+   "invested": 9662.4,
+   "rsi_entry": 51.3,
+   "sl": 432.73,
+   "tgt": 448.9,
+   "status": "OPEN",
+   "exit_date": "",
+   "exit_time": "",
+   "exit": 0.0,
+   "reason": "",
+   "pnl": 0.0,
+   "htf_weekly": "BUY-MOMENTUM",
+   "htf_daily": "BUY-MOMENTUM",
+   "notes": "HTF BUY-MOMENTUM/BUY-MOMENTUM → 1H IHM-BUY",
+   "ltp": 439.2,
+   "live_pnl": 0.0
+  },
+  {
+   "id": 37,
+   "symbol": "LUPIN",
+   "side": "BUY",
+   "setup": "IHM-BUY",
+   "signal_date": "2026-12-07",
+   "entry_date": "2026-12-07",
+   "entry_time": "10:24",
+   "entry": 2106.0,
+   "qty": 4,
+   "invested": 8424.0,
+   "rsi_entry": 51.8,
+   "sl": 2082.83,
+   "tgt": 2140.76,
+   "status": "OPEN",
+   "exit_date": "",
+   "exit_time": "",
+   "exit": 0.0,
+   "reason": "",
+   "pnl": 0.0,
+   "htf_weekly": "BUY-MOMENTUM",
+   "htf_daily": "BUY-MOMENTUM",
+   "notes": "HTF BUY-MOMENTUM/BUY-MOMENTUM → 1H IHM-BUY",
+   "ltp": 2106.0,
+   "live_pnl": 0.0
+  },
+  {
+   "id": 38,
+   "symbol": "NHPC",
+   "side": "BUY",
+   "setup": "IHM-BUY",
+   "signal_date": "2026-12-07",
+   "entry_date": "2026-12-07",
+   "entry_time": "10:24",
+   "entry": 78.47,
+   "qty": 127,
+   "invested": 9965.69,
+   "rsi_entry": 52.2,
+   "sl": 77.84,
+   "tgt": 79.41,
+   "status": "OPEN",
+   "exit_date": "",
+   "exit_time": "",
+   "exit": 0.0,
+   "reason": "",
+   "pnl": 0.0,
+   "htf_weekly": "BUY-MOMENTUM",
+   "htf_daily": "BUY-MOMENTUM",
+   "notes": "HTF BUY-MOMENTUM/BUY-MOMENTUM → 1H IHM-BUY",
+   "ltp": 78.47,
+   "live_pnl": 0.0
+  }
+ ],
  "closed": [
   {
    "id": 1,
@@ -959,5 +1060,5 @@
    "live_pct": -0.53
   }
  ],
- "entered_this_run": 0
+ "entered_this_run": 3
 }
