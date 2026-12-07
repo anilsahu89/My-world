@@ -1,9 +1,9 @@
 {
- "updated_at": "07 Dec 2026 15:07:57 IST",
+ "updated_at": "08 Dec 2026 05:15:33 IST",
  "feed": "angel",
  "feed_note": "Angel SmartAPI live feed (cloud, no Mac)",
  "status": "RUNNING",
- "today": "2026-12-07",
+ "today": "2026-12-08",
  "strategy": {
   "rule": "first 5-min candle O=L -> BUY / O=H -> SELL (v3 17 Nov: entries 09:30-09:45 only, RVOL >= 1.5, top-3 per setup, candle stop <= 1.5% away), ₹10,000/stock",
   "sl": "primary: 5-min candle CLOSE below opening low (long) / above opening high (short) | backstop: 0.5% beyond day low/high",
@@ -23,54 +23,17 @@
   "max_stop_pct": 1.5,
   "max_per_setup": 3
  },
- "vol_blocked": {
-  "ol": {
-   "low_vol": 29,
-   "no_vol_data": 0
-  },
-  "oh": {
-   "low_vol": 0,
-   "no_vol_data": 0
-  }
- },
+ "vol_blocked": {},
  "trend_blocked": {},
  "vwap_blocked": {},
- "stop_blocked": {
-  "ol": {
-   "REDINGTON": 4.56,
-   "INTELLECT": 2.37,
-   "WIPRO": 2.12,
-   "SONATSOFTW": 1.81,
-   "HCLTECH": 1.65
-  },
-  "oh": {}
- },
- "vol_audit": {
-  "ol": {
-   "TATAELXSI": 11.45,
-   "LTM": 9.76,
-   "REDINGTON": 8.01,
-   "INTELLECT": 5.83,
-   "HEXT": 5.51,
-   "LATENTVIEW": 2.67,
-   "WIPRO": 2.66,
-   "LTTS": 2.21,
-   "TATATECH": 2.15,
-   "SONATSOFTW": 1.88,
-   "HCLTECH": 1.77,
-   "CROMPTON": 1.6,
-   "JUBLINGREA": 1.22,
-   "PARADEEP": 1.17,
-   "CARTRADE": 1.12
-  },
-  "oh": {}
- },
+ "stop_blocked": {},
+ "vol_audit": {},
  "engine_errors": [],
  "summary": {
   "open_count": 0,
   "closed_count": 281,
-  "trades_today": 2,
-  "today_pnl": -34.44,
+  "trades_today": 0,
+  "today_pnl": 0,
   "realized_total": -2027.88,
   "unrealized": 0,
   "wins": 125,
