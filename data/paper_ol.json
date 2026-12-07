@@ -1,9 +1,9 @@
 {
- "updated_at": "04 Dec 2026 15:07:55 IST",
+ "updated_at": "07 Dec 2026 09:17:37 IST",
  "feed": "angel",
  "feed_note": "Angel SmartAPI live feed (cloud, no Mac)",
  "status": "RUNNING",
- "today": "2026-12-04",
+ "today": "2026-12-07",
  "strategy": {
   "rule": "first 5-min candle O=L -> BUY / O=H -> SELL (v3 17 Nov: entries 09:30-09:45 only, RVOL >= 1.5, top-3 per setup, candle stop <= 1.5% away), ₹10,000/stock",
   "sl": "primary: 5-min candle CLOSE below opening low (long) / above opening high (short) | backstop: 0.5% beyond day low/high",
@@ -23,48 +23,17 @@
   "max_stop_pct": 1.5,
   "max_per_setup": 3
  },
- "vol_blocked": {
-  "ol": {
-   "low_vol": 0,
-   "no_vol_data": 0
-  },
-  "oh": {
-   "low_vol": 102,
-   "no_vol_data": 0
-  }
- },
+ "vol_blocked": {},
  "trend_blocked": {},
- "vwap_blocked": {
-  "ol": 0,
-  "oh": 4
- },
+ "vwap_blocked": {},
  "stop_blocked": {},
- "vol_audit": {
-  "ol": {},
-  "oh": {
-   "DIXON": 3.03,
-   "CUB": 2.9,
-   "ENGINERSIN": 2.46,
-   "CROMPTON": 2.2,
-   "KEI": 2.09,
-   "WELCORP": 1.54,
-   "GVT&D": 1.19,
-   "LTTS": 1.13,
-   "CANBK": 0.99,
-   "CESC": 0.98,
-   "RRKABEL": 0.96,
-   "NBCC": 0.94,
-   "BIOCON": 0.91,
-   "DLF": 0.91,
-   "TARIL": 0.91
-  }
- },
+ "vol_audit": {},
  "engine_errors": [],
  "summary": {
   "open_count": 0,
   "closed_count": 279,
-  "trades_today": 3,
-  "today_pnl": 134.48,
+  "trades_today": 0,
+  "today_pnl": 0,
   "realized_total": -1993.44,
   "unrealized": 0,
   "wins": 124,
