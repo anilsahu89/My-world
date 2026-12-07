@@ -1,6 +1,6 @@
 {
- "date": "2026-12-04",
- "updated_at": "04 Dec 2026 17:29:25 IST",
+ "date": "2026-12-07",
+ "updated_at": "07 Dec 2026 17:29:34 IST",
  "nifty_gate": {
   "hm_buy_state": false,
   "above_sma20": true,
@@ -13,27 +13,72 @@
    "setup": "QM-BBw",
    "rsi": 84.3,
    "note": "BB squeeze rank 12% blast on w bars",
-   "close": 22945.0,
-   "date": "2026-12-04",
-   "rs50": 1.312
+   "close": 22720.0,
+   "date": "2026-12-07",
+   "rs50": 1.315
   },
   {
-   "sym": "HCLTECH",
+   "sym": "TATAELXSI",
    "setup": "QM-HM",
-   "rsi": 65.9,
-   "note": "RSI9 66 V-turn above rising SMA20",
-   "close": 1438.8,
-   "date": "2026-12-04",
-   "rs50": 1.123
+   "rsi": 71.5,
+   "note": "RSI9 72 V-turn above rising SMA20",
+   "close": 4071.0,
+   "date": "2026-12-07",
+   "rs50": 1.264
+  },
+  {
+   "sym": "BOSCHLTD",
+   "setup": "QM-52W",
+   "rsi": 92.2,
+   "note": "new 52w closing high 56300.0, vol 2.3x",
+   "close": 56300.0,
+   "date": "2026-12-07",
+   "rs50": 1.166
   },
   {
    "sym": "FLUOROCHEM",
    "setup": "QM-52W",
-   "rsi": 63.5,
-   "note": "new 52w closing high 5180.3, vol 3.1x",
-   "close": 5180.3,
-   "date": "2026-12-04",
-   "rs50": 1.136
+   "rsi": 73.0,
+   "note": "new 52w closing high 5397.4, vol 3.7x",
+   "close": 5397.4,
+   "date": "2026-12-07",
+   "rs50": 1.203
+  },
+  {
+   "sym": "ACUTAAS",
+   "setup": "QM-52W",
+   "rsi": 97.0,
+   "note": "new 52w closing high 4337.0, vol 1.8x",
+   "close": 4337.0,
+   "date": "2026-12-07",
+   "rs50": 1.35
+  },
+  {
+   "sym": "WOCKPHARMA",
+   "setup": "QM-52W",
+   "rsi": 77.9,
+   "note": "new 52w closing high 2502.1, vol 4.6x",
+   "close": 2502.1,
+   "date": "2026-12-07",
+   "rs50": 1.145
+  },
+  {
+   "sym": "ANTHEM",
+   "setup": "QM-52W",
+   "rsi": 88.4,
+   "note": "new 52w closing high 1101.6, vol 2.4x",
+   "close": 1101.6,
+   "date": "2026-12-07",
+   "rs50": 1.235
+  },
+  {
+   "sym": "TECHM",
+   "setup": "QM-52W",
+   "rsi": 66.6,
+   "note": "new 52w closing high 963.0, vol 2.4x",
+   "close": 963.05,
+   "date": "2026-12-07",
+   "rs50": 1.241
   }
  ]
 }
