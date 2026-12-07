@@ -1,5 +1,5 @@
 {
- "updated_at": "07 Dec 2026 14:57:26 IST",
+ "updated_at": "07 Dec 2026 15:00:57 IST",
  "feed": "angel",
  "feed_note": "Angel SmartAPI live feed (cloud, no Mac)",
  "status": "RUNNING",
@@ -67,45 +67,18 @@
  },
  "engine_errors": [],
  "summary": {
-  "open_count": 1,
-  "closed_count": 280,
+  "open_count": 0,
+  "closed_count": 281,
   "trades_today": 2,
-  "today_pnl": -57.0,
-  "realized_total": -2050.44,
-  "unrealized": 17.76,
-  "wins": 124,
+  "today_pnl": -34.44,
+  "realized_total": -2027.88,
+  "unrealized": 0,
+  "wins": 125,
   "losses": 156,
-  "win_rate": 44.3,
+  "win_rate": 44.5,
   "days": 44
  },
- "open": [
-  {
-   "id": 287,
-   "date": "2026-12-07",
-   "setup": "ol",
-   "symbol": "CROMPTON",
-   "side": "BUY",
-   "qty": 24,
-   "entry_time": "09:33:05",
-   "entry_price": 194.41,
-   "candle_stop": 192.21,
-   "sl_price": 190.29,
-   "exit_time": null,
-   "exit_price": null,
-   "reason": null,
-   "pnl": 17.76,
-   "feed": "angel",
-   "rules": "v3-17nov",
-   "vol_ratio": 1.6,
-   "stop_pct": 1.13,
-   "open_px": 192.21,
-   "mark_1200": 195.25,
-   "mark_1230": 194.99,
-   "mark_1300": 195.28,
-   "ltp": 195.15,
-   "pnl_pct": 0.38
-  }
- ],
+ "open": [],
  "closed": [
   {
    "id": 286,
@@ -127,6 +100,30 @@
    "vol_ratio": 2.15,
    "stop_pct": 1.46,
    "open_px": 710.15
+  },
+  {
+   "id": 287,
+   "date": "2026-12-07",
+   "setup": "ol",
+   "symbol": "CROMPTON",
+   "side": "BUY",
+   "qty": 24,
+   "entry_time": "09:33:05",
+   "entry_price": 194.41,
+   "candle_stop": 192.21,
+   "sl_price": 190.29,
+   "exit_time": "15:00:28",
+   "exit_price": 195.35,
+   "reason": "EOD",
+   "pnl": 22.56,
+   "feed": "angel",
+   "rules": "v3-17nov",
+   "vol_ratio": 1.6,
+   "stop_pct": 1.13,
+   "open_px": 192.21,
+   "mark_1200": 195.25,
+   "mark_1230": 194.99,
+   "mark_1300": 195.28
   },
   {
    "id": 283,
@@ -5230,10 +5227,10 @@
    "trades": 2,
    "ol": 2,
    "oh": 0,
-   "wins": 0,
+   "wins": 1,
    "losses": 1,
-   "pnl": -57.0,
-   "cum": -2050.44
+   "pnl": -34.44,
+   "cum": -2027.88
   }
  ]
 }
