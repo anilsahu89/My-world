@@ -1,5 +1,5 @@
 {
- "updated_at": "07 Dec 2026 09:37:53 IST",
+ "updated_at": "07 Dec 2026 09:41:55 IST",
  "feed": "angel",
  "feed_note": "Angel SmartAPI live feed (cloud, no Mac)",
  "status": "RUNNING",
@@ -37,31 +37,31 @@
  "vwap_blocked": {},
  "stop_blocked": {
   "ol": {
-   "REDINGTON": 5.11,
-   "WIPRO": 2.17,
-   "INTELLECT": 1.99,
-   "SONATSOFTW": 1.95,
-   "HCLTECH": 1.74
+   "REDINGTON": 4.56,
+   "INTELLECT": 2.37,
+   "WIPRO": 2.12,
+   "SONATSOFTW": 1.81,
+   "HCLTECH": 1.65
   },
   "oh": {}
  },
  "vol_audit": {
   "ol": {
-   "TATAELXSI": 9.66,
-   "LTM": 9.01,
-   "REDINGTON": 7.66,
+   "TATAELXSI": 11.45,
+   "LTM": 9.76,
+   "REDINGTON": 8.01,
    "INTELLECT": 5.83,
    "HEXT": 5.51,
+   "LATENTVIEW": 2.67,
    "WIPRO": 2.66,
-   "LATENTVIEW": 2.29,
    "LTTS": 2.21,
    "TATATECH": 2.15,
    "SONATSOFTW": 1.88,
    "HCLTECH": 1.77,
    "CROMPTON": 1.6,
+   "JUBLINGREA": 1.22,
    "PARADEEP": 1.17,
-   "CARTRADE": 1.12,
-   "JUBLINGREA": 1.11
+   "CARTRADE": 1.12
   },
   "oh": {}
  },
@@ -72,7 +72,7 @@
   "trades_today": 2,
   "today_pnl": 0,
   "realized_total": -1993.44,
-  "unrealized": -0.37,
+  "unrealized": -26.28,
   "wins": 124,
   "losses": 155,
   "win_rate": 44.4,
@@ -93,14 +93,14 @@
    "exit_time": null,
    "exit_price": null,
    "reason": null,
-   "pnl": -9.25,
+   "pnl": -33.0,
    "feed": "angel",
    "rules": "v3-17nov",
    "vol_ratio": 2.15,
    "stop_pct": 1.46,
    "open_px": 710.15,
-   "ltp": 718.85,
-   "pnl_pct": -0.26
+   "ltp": 714.1,
+   "pnl_pct": -0.92
   },
   {
    "id": 287,
@@ -116,14 +116,14 @@
    "exit_time": null,
    "exit_price": null,
    "reason": null,
-   "pnl": 8.88,
+   "pnl": 6.72,
    "feed": "angel",
    "rules": "v3-17nov",
    "vol_ratio": 1.6,
    "stop_pct": 1.13,
    "open_px": 192.21,
-   "ltp": 194.78,
-   "pnl_pct": 0.19
+   "ltp": 194.69,
+   "pnl_pct": 0.14
   }
  ],
  "closed": [
