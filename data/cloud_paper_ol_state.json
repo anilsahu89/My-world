@@ -5076,7 +5076,8 @@
    "rules": "v3-17nov",
    "vol_ratio": 5.65,
    "stop_pct": 1.12,
-   "open_px": 1940.0
+   "open_px": 1940.0,
+   "mark_1200": 1966.0
   },
   {
    "id": 289,
@@ -5098,7 +5099,8 @@
    "rules": "v3-17nov",
    "vol_ratio": 2.89,
    "stop_pct": 0.91,
-   "open_px": 384.5
+   "open_px": 384.5,
+   "mark_1200": 386.35
   },
   {
    "id": 290,
@@ -5120,7 +5122,8 @@
    "rules": "v3-17nov",
    "vol_ratio": 2.0,
    "stop_pct": 1.07,
-   "open_px": 449.0
+   "open_px": 449.0,
+   "mark_1200": 451.3
   }
  ],
  "seeded": true,
