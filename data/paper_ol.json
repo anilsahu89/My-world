@@ -1,5 +1,5 @@
 {
- "updated_at": "08 Dec 2026 14:34:35 IST",
+ "updated_at": "08 Dec 2026 14:38:02 IST",
  "feed": "angel",
  "feed_note": "Angel SmartAPI live feed (cloud, no Mac)",
  "status": "RUNNING",
@@ -70,15 +70,15 @@
  },
  "engine_errors": [],
  "summary": {
-  "open_count": 4,
-  "closed_count": 283,
+  "open_count": 3,
+  "closed_count": 284,
   "trades_today": 6,
-  "today_pnl": -178.65,
-  "realized_total": -2206.53,
-  "unrealized": -111.5,
+  "today_pnl": -227.65,
+  "realized_total": -2255.53,
+  "unrealized": -77.5,
   "wins": 125,
-  "losses": 158,
-  "win_rate": 44.2,
+  "losses": 159,
+  "win_rate": 44.0,
   "days": 45
  },
  "open": [
@@ -96,7 +96,7 @@
    "exit_time": null,
    "exit_price": null,
    "reason": null,
-   "pnl": 4.6,
+   "pnl": -6.8,
    "feed": "angel",
    "rules": "v3-17nov",
    "vol_ratio": 5.65,
@@ -105,34 +105,8 @@
    "mark_1200": 1966.0,
    "mark_1230": 1965.4,
    "mark_1300": 1961.8,
-   "ltp": 1964.2,
-   "pnl_pct": 0.12
-  },
-  {
-   "id": 290,
-   "date": "2026-12-08",
-   "setup": "ol",
-   "symbol": "GMDCLTD",
-   "side": "BUY",
-   "qty": 10,
-   "entry_time": "09:32:37",
-   "entry_price": 453.85,
-   "candle_stop": 449.0,
-   "sl_price": 444.51,
-   "exit_time": null,
-   "exit_price": null,
-   "reason": null,
-   "pnl": -49.5,
-   "feed": "angel",
-   "rules": "v3-17nov",
-   "vol_ratio": 2.0,
-   "stop_pct": 1.07,
-   "open_px": 449.0,
-   "mark_1200": 451.3,
-   "mark_1230": 450.25,
-   "mark_1300": 449.6,
-   "ltp": 448.9,
-   "pnl_pct": -1.09
+   "ltp": 1958.5,
+   "pnl_pct": -0.17
   },
   {
    "id": 291,
@@ -147,11 +121,11 @@
    "exit_time": null,
    "exit_price": null,
    "reason": null,
-   "pnl": -8.1,
+   "pnl": -10.3,
    "feed": "angel-f3",
    "drive_pct": 8.22,
-   "ltp": 615.7,
-   "pnl_pct": -1.3
+   "ltp": 613.5,
+   "pnl_pct": -1.65
   },
   {
    "id": 293,
@@ -166,11 +140,11 @@
    "exit_time": null,
    "exit_price": null,
    "reason": null,
-   "pnl": -58.5,
+   "pnl": -60.4,
    "feed": "angel-f3",
    "drive_pct": 4.65,
-   "ltp": 3900.4,
-   "pnl_pct": -1.48
+   "ltp": 3898.5,
+   "pnl_pct": -1.53
   }
  ],
  "closed": [
@@ -213,6 +187,30 @@
    "mark_1200": 386.35,
    "mark_1230": 386.35,
    "mark_1300": 385.55
+  },
+  {
+   "id": 290,
+   "date": "2026-12-08",
+   "setup": "ol",
+   "symbol": "GMDCLTD",
+   "side": "BUY",
+   "qty": 10,
+   "entry_time": "09:32:37",
+   "entry_price": 453.85,
+   "candle_stop": 449.0,
+   "sl_price": 444.51,
+   "exit_time": "14:35:00",
+   "exit_price": 448.95,
+   "reason": "CANDLE-CLOSE",
+   "pnl": -49.0,
+   "feed": "angel",
+   "rules": "v3-17nov",
+   "vol_ratio": 2.0,
+   "stop_pct": 1.07,
+   "open_px": 449.0,
+   "mark_1200": 451.3,
+   "mark_1230": 450.25,
+   "mark_1300": 449.6
   },
   {
    "id": 286,
@@ -5372,9 +5370,9 @@
    "ol": 3,
    "oh": 0,
    "wins": 0,
-   "losses": 2,
-   "pnl": -178.65,
-   "cum": -2206.53
+   "losses": 3,
+   "pnl": -227.65,
+   "cum": -2255.53
   }
  ]
 }
