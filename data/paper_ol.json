@@ -1,5 +1,5 @@
 {
- "updated_at": "08 Dec 2026 09:29:42 IST",
+ "updated_at": "08 Dec 2026 09:33:36 IST",
  "feed": "angel",
  "feed_note": "Angel SmartAPI live feed (cloud, no Mac)",
  "status": "RUNNING",
@@ -23,25 +23,135 @@
   "max_stop_pct": 1.5,
   "max_per_setup": 3
  },
- "vol_blocked": {},
+ "vol_blocked": {
+  "ol": {
+   "low_vol": 84,
+   "no_vol_data": 0
+  },
+  "oh": {
+   "low_vol": 0,
+   "no_vol_data": 0
+  }
+ },
  "trend_blocked": {},
  "vwap_blocked": {},
- "stop_blocked": {},
- "vol_audit": {},
+ "stop_blocked": {
+  "ol": {
+   "AFCONS": 5.78,
+   "CROMPTON": 5.03,
+   "BANKINDIA": 3.4,
+   "CHOLAFIN": 2.8,
+   "TENNIND": 2.66,
+   "RECLTD": 2.0,
+   "SHRIRAMFIN": 1.93,
+   "GODREJPROP": 1.55
+  },
+  "oh": {}
+ },
+ "vol_audit": {
+  "ol": {
+   "MAZDOCK": 5.65,
+   "FLUOROCHEM": 5.27,
+   "AFCONS": 4.74,
+   "CROMPTON": 4.33,
+   "BANKINDIA": 3.78,
+   "GODREJPROP": 3.72,
+   "FORCEMOT": 3.48,
+   "HINDPETRO": 2.89,
+   "GMDCLTD": 2.0,
+   "TENNIND": 1.85,
+   "SHRIRAMFIN": 1.69,
+   "CHOLAFIN": 1.67,
+   "RECLTD": 1.64,
+   "ATGL": 1.62,
+   "BPCL": 1.58
+  },
+  "oh": {}
+ },
  "engine_errors": [],
  "summary": {
-  "open_count": 0,
+  "open_count": 3,
   "closed_count": 281,
-  "trades_today": 0,
+  "trades_today": 3,
   "today_pnl": 0,
   "realized_total": -2027.88,
   "unrealized": 0,
   "wins": 125,
   "losses": 156,
   "win_rate": 44.5,
-  "days": 44
+  "days": 45
  },
- "open": [],
+ "open": [
+  {
+   "id": 288,
+   "date": "2026-12-08",
+   "setup": "ol",
+   "symbol": "MAZDOCK",
+   "side": "BUY",
+   "qty": 2,
+   "entry_time": "09:32:37",
+   "entry_price": 1961.9,
+   "candle_stop": 1940.0,
+   "sl_price": 1920.6,
+   "exit_time": null,
+   "exit_price": null,
+   "reason": null,
+   "pnl": 0.0,
+   "feed": "angel",
+   "rules": "v3-17nov",
+   "vol_ratio": 5.65,
+   "stop_pct": 1.12,
+   "open_px": 1940.0,
+   "ltp": 1961.9,
+   "pnl_pct": 0.0
+  },
+  {
+   "id": 289,
+   "date": "2026-12-08",
+   "setup": "ol",
+   "symbol": "HINDPETRO",
+   "side": "BUY",
+   "qty": 13,
+   "entry_time": "09:32:37",
+   "entry_price": 388.05,
+   "candle_stop": 384.5,
+   "sl_price": 380.65,
+   "exit_time": null,
+   "exit_price": null,
+   "reason": null,
+   "pnl": 0.0,
+   "feed": "angel",
+   "rules": "v3-17nov",
+   "vol_ratio": 2.89,
+   "stop_pct": 0.91,
+   "open_px": 384.5,
+   "ltp": 388.05,
+   "pnl_pct": 0.0
+  },
+  {
+   "id": 290,
+   "date": "2026-12-08",
+   "setup": "ol",
+   "symbol": "GMDCLTD",
+   "side": "BUY",
+   "qty": 10,
+   "entry_time": "09:32:37",
+   "entry_price": 453.85,
+   "candle_stop": 449.0,
+   "sl_price": 444.51,
+   "exit_time": null,
+   "exit_price": null,
+   "reason": null,
+   "pnl": 0.0,
+   "feed": "angel",
+   "rules": "v3-17nov",
+   "vol_ratio": 2.0,
+   "stop_pct": 1.07,
+   "open_px": 449.0,
+   "ltp": 453.85,
+   "pnl_pct": 0.0
+  }
+ ],
  "closed": [
   {
    "id": 286,
@@ -5193,6 +5303,16 @@
    "wins": 1,
    "losses": 1,
    "pnl": -34.44,
+   "cum": -2027.88
+  },
+  {
+   "date": "2026-12-08",
+   "trades": 3,
+   "ol": 3,
+   "oh": 0,
+   "wins": 0,
+   "losses": 0,
+   "pnl": 0,
    "cum": -2027.88
   }
  ]
