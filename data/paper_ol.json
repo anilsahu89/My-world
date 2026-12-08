@@ -1,5 +1,5 @@
 {
- "updated_at": "08 Dec 2026 09:33:36 IST",
+ "updated_at": "08 Dec 2026 09:37:39 IST",
  "feed": "angel",
  "feed_note": "Angel SmartAPI live feed (cloud, no Mac)",
  "status": "RUNNING",
@@ -37,13 +37,13 @@
  "vwap_blocked": {},
  "stop_blocked": {
   "ol": {
-   "AFCONS": 5.78,
-   "CROMPTON": 5.03,
-   "BANKINDIA": 3.4,
-   "CHOLAFIN": 2.8,
-   "TENNIND": 2.66,
-   "RECLTD": 2.0,
-   "SHRIRAMFIN": 1.93,
+   "AFCONS": 5.25,
+   "CROMPTON": 5.02,
+   "BANKINDIA": 3.92,
+   "CHOLAFIN": 2.78,
+   "TENNIND": 2.38,
+   "SHRIRAMFIN": 2.23,
+   "RECLTD": 1.77,
    "GODREJPROP": 1.55
   },
   "oh": {}
@@ -51,18 +51,18 @@
  "vol_audit": {
   "ol": {
    "MAZDOCK": 5.65,
-   "FLUOROCHEM": 5.27,
-   "AFCONS": 4.74,
-   "CROMPTON": 4.33,
-   "BANKINDIA": 3.78,
+   "FLUOROCHEM": 5.6,
+   "AFCONS": 4.85,
+   "CROMPTON": 4.64,
+   "FORCEMOT": 4.2,
+   "BANKINDIA": 4.1,
    "GODREJPROP": 3.72,
-   "FORCEMOT": 3.48,
    "HINDPETRO": 2.89,
+   "TENNIND": 2.02,
    "GMDCLTD": 2.0,
-   "TENNIND": 1.85,
+   "RECLTD": 1.69,
    "SHRIRAMFIN": 1.69,
    "CHOLAFIN": 1.67,
-   "RECLTD": 1.64,
    "ATGL": 1.62,
    "BPCL": 1.58
   },
@@ -75,7 +75,7 @@
   "trades_today": 3,
   "today_pnl": 0,
   "realized_total": -2027.88,
-  "unrealized": 0,
+  "unrealized": -42.35,
   "wins": 125,
   "losses": 156,
   "win_rate": 44.5,
@@ -96,14 +96,14 @@
    "exit_time": null,
    "exit_price": null,
    "reason": null,
-   "pnl": 0.0,
+   "pnl": -23.6,
    "feed": "angel",
    "rules": "v3-17nov",
    "vol_ratio": 5.65,
    "stop_pct": 1.12,
    "open_px": 1940.0,
-   "ltp": 1961.9,
-   "pnl_pct": 0.0
+   "ltp": 1950.1,
+   "pnl_pct": -0.6
   },
   {
    "id": 289,
@@ -119,14 +119,14 @@
    "exit_time": null,
    "exit_price": null,
    "reason": null,
-   "pnl": 0.0,
+   "pnl": -9.75,
    "feed": "angel",
    "rules": "v3-17nov",
    "vol_ratio": 2.89,
    "stop_pct": 0.91,
    "open_px": 384.5,
-   "ltp": 388.05,
-   "pnl_pct": 0.0
+   "ltp": 387.3,
+   "pnl_pct": -0.19
   },
   {
    "id": 290,
@@ -142,14 +142,14 @@
    "exit_time": null,
    "exit_price": null,
    "reason": null,
-   "pnl": 0.0,
+   "pnl": -9.0,
    "feed": "angel",
    "rules": "v3-17nov",
    "vol_ratio": 2.0,
    "stop_pct": 1.07,
    "open_px": 449.0,
-   "ltp": 453.85,
-   "pnl_pct": 0.0
+   "ltp": 452.95,
+   "pnl_pct": -0.2
   }
  ],
  "closed": [
