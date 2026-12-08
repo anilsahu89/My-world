@@ -1,5 +1,5 @@
 {
- "updated_at": "08 Dec 2026 12:21:24 IST",
+ "updated_at": "08 Dec 2026 12:24:49 IST",
  "feed": "angel",
  "feed_note": "Angel SmartAPI live feed (cloud, no Mac)",
  "status": "RUNNING",
@@ -70,15 +70,15 @@
  },
  "engine_errors": [],
  "summary": {
-  "open_count": 6,
-  "closed_count": 281,
+  "open_count": 5,
+  "closed_count": 282,
   "trades_today": 6,
-  "today_pnl": 0,
-  "realized_total": -2027.88,
-  "unrealized": -58.8,
+  "today_pnl": -124.05,
+  "realized_total": -2151.93,
+  "unrealized": -64.9,
   "wins": 125,
-  "losses": 156,
-  "win_rate": 44.5,
+  "losses": 157,
+  "win_rate": 44.3,
   "days": 45
  },
  "open": [
@@ -120,15 +120,15 @@
    "exit_time": null,
    "exit_price": null,
    "reason": null,
-   "pnl": -26.0,
+   "pnl": -26.65,
    "feed": "angel",
    "rules": "v3-17nov",
    "vol_ratio": 2.89,
    "stop_pct": 0.91,
    "open_px": 384.5,
    "mark_1200": 386.35,
-   "ltp": 386.05,
-   "pnl_pct": -0.52
+   "ltp": 386.0,
+   "pnl_pct": -0.53
   },
   {
    "id": 290,
@@ -144,15 +144,15 @@
    "exit_time": null,
    "exit_price": null,
    "reason": null,
-   "pnl": -37.0,
+   "pnl": -36.5,
    "feed": "angel",
    "rules": "v3-17nov",
    "vol_ratio": 2.0,
    "stop_pct": 1.07,
    "open_px": 449.0,
    "mark_1200": 451.3,
-   "ltp": 450.15,
-   "pnl_pct": -0.82
+   "ltp": 450.2,
+   "pnl_pct": -0.8
   },
   {
    "id": 291,
@@ -167,30 +167,11 @@
    "exit_time": null,
    "exit_price": null,
    "reason": null,
-   "pnl": 0.0,
+   "pnl": -0.05,
    "feed": "angel-f3",
    "drive_pct": 8.22,
-   "ltp": 623.8,
-   "pnl_pct": 0.0
-  },
-  {
-   "id": 292,
-   "date": "2026-12-08",
-   "setup": "f3",
-   "symbol": "RRKABEL",
-   "side": "BUY",
-   "qty": 1,
-   "entry_time": "12:20:46",
-   "entry_price": 1785.0,
-   "sl_price": 1660.95,
-   "exit_time": null,
-   "exit_price": null,
-   "reason": null,
-   "pnl": 0.0,
-   "feed": "angel-f3",
-   "drive_pct": 5.73,
-   "ltp": 1785.0,
-   "pnl_pct": 0.0
+   "ltp": 623.75,
+   "pnl_pct": -0.01
   },
   {
    "id": 293,
@@ -205,14 +186,30 @@
    "exit_time": null,
    "exit_price": null,
    "reason": null,
-   "pnl": 0.0,
+   "pnl": -5.9,
    "feed": "angel-f3",
    "drive_pct": 4.65,
-   "ltp": 3958.9,
-   "pnl_pct": 0.0
+   "ltp": 3953.0,
+   "pnl_pct": -0.15
   }
  ],
  "closed": [
+  {
+   "id": 292,
+   "date": "2026-12-08",
+   "setup": "f3",
+   "symbol": "RRKABEL",
+   "side": "BUY",
+   "qty": 1,
+   "entry_time": "12:20:46",
+   "entry_price": 1785.0,
+   "sl_price": 1660.95,
+   "exit_time": "12:24:26",
+   "exit_price": 1660.95,
+   "reason": "SL",
+   "pnl": -124.05,
+   "feed": "angel-f3"
+  },
   {
    "id": 286,
    "date": "2026-12-07",
@@ -5371,9 +5368,9 @@
    "ol": 3,
    "oh": 0,
    "wins": 0,
-   "losses": 0,
-   "pnl": 0,
-   "cum": -2027.88
+   "losses": 1,
+   "pnl": -124.05,
+   "cum": -2151.93
   }
  ]
 }
