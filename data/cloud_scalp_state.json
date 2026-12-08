@@ -55,9 +55,14 @@
    "target_idx": 25985.3,
    "r_multiple": 0.0,
    "lots": 1,
-   "status": "OPEN",
+   "status": "CLOSED",
    "structure": "trend-pullback",
-   "reversal": true
+   "reversal": true,
+   "exit_bar": 0,
+   "exit_reason": "TARGET",
+   "exit_idx": 25985.3,
+   "pnl_pts": 50.7,
+   "pnl": 3802.5
   }
  ],
  "decisions": [
@@ -85,6 +90,11 @@
    "time": "12:45:31",
    "decision": "REVERSAL",
    "detail": "trend flip -> PE @ 26036.0 (half size)"
+  },
+  {
+   "time": "12:48:57",
+   "decision": "EXIT",
+   "detail": "NIFTY ATM PE TARGET @ 25985.3 -> +50.7 pts"
   }
  ],
  "day": "2026-12-08",

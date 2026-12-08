@@ -1,5 +1,5 @@
 {
- "updated_at": "08 Dec 2026 12:45:31 IST",
+ "updated_at": "08 Dec 2026 12:48:57 IST",
  "desk": "NIFTY Scalp Monitor",
  "rule": "First-3 Morning Drive + VWAP Station Bounce (15-min, index ATM options, paper \u00b7 premium = delta approx 0.5 \u00d7 75 \u00d7 2 lots) \u00b7 entry 09:50-14:15 \u00b7 +70pt-class targets (1.5R / 2R) \u00b7 tactical VWAP exit \u00b7 re-entry + once-daily reversal \u00b7 square-off 15:20 \u00b7 2-loss day stop",
  "decisions": [
@@ -27,26 +27,14 @@
    "time": "12:45:31",
    "decision": "REVERSAL",
    "detail": "trend flip -> PE @ 26036.0 (half size)"
-  }
- ],
- "open": [
+  },
   {
-   "id": 23,
-   "setup": "VWAPBOUNCE",
-   "side": "PE",
-   "symbol": "NIFTY ATM PE",
-   "entry_date": "2026-12-08",
-   "entry_bar": 13,
-   "entry_idx": 26036.0,
-   "stop_idx": 26061.35,
-   "target_idx": 25985.3,
-   "r_multiple": 0.0,
-   "lots": 1,
-   "status": "OPEN",
-   "structure": "trend-pullback",
-   "reversal": true
+   "time": "12:48:57",
+   "decision": "EXIT",
+   "detail": "NIFTY ATM PE TARGET @ 25985.3 -> +50.7 pts"
   }
  ],
+ "open": [],
  "closed": [
   {
    "id": 21,
@@ -88,15 +76,36 @@
    "exit_idx": 25952.3,
    "pnl_pts": -109.9,
    "pnl": -8242.5
+  },
+  {
+   "id": 23,
+   "setup": "VWAPBOUNCE",
+   "side": "PE",
+   "symbol": "NIFTY ATM PE",
+   "entry_date": "2026-12-08",
+   "entry_bar": 13,
+   "entry_idx": 26036.0,
+   "stop_idx": 26061.35,
+   "target_idx": 25985.3,
+   "r_multiple": 0.0,
+   "lots": 1,
+   "status": "CLOSED",
+   "structure": "trend-pullback",
+   "reversal": true,
+   "exit_bar": 0,
+   "exit_reason": "TARGET",
+   "exit_idx": 25985.3,
+   "pnl_pts": 50.7,
+   "pnl": 3802.5
   }
  ],
  "summary": {
-  "open": 1,
-  "closed": 2,
-  "wins": 1,
+  "open": 0,
+  "closed": 3,
+  "wins": 2,
   "losses": 1,
-  "win_rate": 50.0,
-  "pnl": 3001.5
+  "win_rate": 66.7,
+  "pnl": 6804.0
  },
  "btc": {
   "rule": "Donchian(24) breakout + 1h EMA50 regime filter \u00b7 15-min Binance BTCUSDT \u00b7 1-year backtest: PF 1.46, 844 trades, +131% net of 0.2% costs \u00b7 both directions \u00b7 chandelier 0.8% / target 2% / stop 0.7% \u00b7 Rs 1L notional per trade",
