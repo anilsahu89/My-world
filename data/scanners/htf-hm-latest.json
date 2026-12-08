@@ -1,20 +1,55 @@
 {
  "date": "2026-12-08",
- "updated_at": "08 Dec 2026 10:20:48 IST",
+ "updated_at": "08 Dec 2026 10:31:19 IST",
  "desk": "Intraday HM",
  "rule": "Intraday HM — HTF bias (weekly+daily) then 1H entry. BUY: weekly&daily BUY → 1H momentum. SELL: weekly&daily SELL → 1H sell-zone. EOD 15:15 · SL 3×1H · 1.5R · RSI86/HM-FLIP. ₹10k · max 5 · max 3/day · NSE-200.",
  "book": {
   "capital": 100000.0,
-  "open": 0,
-  "invested": 0,
+  "open": 1,
+  "invested": 9352.0,
   "realized": -564.18,
   "wins": 13,
   "losses": 25,
   "win_rate": 34.2
  },
- "signals": [],
+ "signals": [
+  {
+   "symbol": "APOLLOHOSP",
+   "side": "BUY",
+   "weekly": "BUY-MOMENTUM",
+   "daily": "BUY",
+   "setup": "IHM-BUY"
+  }
+ ],
  "monthly_watchlist": [],
- "open": [],
+ "open": [
+  {
+   "id": 39,
+   "symbol": "APOLLOHOSP",
+   "side": "BUY",
+   "setup": "IHM-BUY",
+   "signal_date": "2026-12-08",
+   "entry_date": "2026-12-08",
+   "entry_time": "10:30",
+   "entry": 9352.0,
+   "qty": 1,
+   "invested": 9352.0,
+   "rsi_entry": 66.3,
+   "sl": 9240.98,
+   "tgt": 9518.53,
+   "status": "OPEN",
+   "exit_date": "",
+   "exit_time": "",
+   "exit": 0.0,
+   "reason": "",
+   "pnl": 0.0,
+   "htf_weekly": "BUY-MOMENTUM",
+   "htf_daily": "BUY",
+   "notes": "HTF BUY-MOMENTUM/BUY → 1H IHM-BUY",
+   "ltp": 9352.0,
+   "live_pnl": 0.0
+  }
+ ],
  "closed": [
   {
    "id": 1,
@@ -1040,5 +1075,5 @@
    "live_pct": -0.15
   }
  ],
- "entered_this_run": 0
+ "entered_this_run": 1
 }

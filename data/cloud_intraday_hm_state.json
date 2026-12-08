@@ -1,6 +1,6 @@
 {
  "version": 1,
- "next_id": 39,
+ "next_id": 40,
  "trades": [
   {
    "id": 1,
@@ -1024,6 +1024,32 @@
    "ltp": 78.35,
    "live_pnl": -15.24,
    "live_pct": -0.15
+  },
+  {
+   "id": 39,
+   "symbol": "APOLLOHOSP",
+   "side": "BUY",
+   "setup": "IHM-BUY",
+   "signal_date": "2026-12-08",
+   "entry_date": "2026-12-08",
+   "entry_time": "10:30",
+   "entry": 9352.0,
+   "qty": 1,
+   "invested": 9352.0,
+   "rsi_entry": 66.3,
+   "sl": 9240.98,
+   "tgt": 9518.53,
+   "status": "OPEN",
+   "exit_date": "",
+   "exit_time": "",
+   "exit": 0.0,
+   "reason": "",
+   "pnl": 0.0,
+   "htf_weekly": "BUY-MOMENTUM",
+   "htf_daily": "BUY",
+   "notes": "HTF BUY-MOMENTUM/BUY → 1H IHM-BUY",
+   "ltp": 9352.0,
+   "live_pnl": 0.0
   }
  ]
 }
