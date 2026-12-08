@@ -1,9 +1,9 @@
 {
- "updated_at": "08 Dec 2026 15:08:35 IST",
+ "updated_at": "09 Dec 2026 03:23:41 IST",
  "feed": "angel",
  "feed_note": "Angel SmartAPI live feed (cloud, no Mac)",
  "status": "RUNNING",
- "today": "2026-12-08",
+ "today": "2026-12-09",
  "strategy": {
   "rule": "first 5-min candle O=L -> BUY / O=H -> SELL (v3 17 Nov: entries 09:30-09:45 only, RVOL >= 1.5, top-3 per setup, candle stop <= 1.5% away), ₹10,000/stock",
   "sl": "primary: 5-min candle CLOSE below opening low (long) / above opening high (short) | backstop: 0.5% beyond day low/high",
@@ -23,57 +23,17 @@
   "max_stop_pct": 1.5,
   "max_per_setup": 3
  },
- "vol_blocked": {
-  "ol": {
-   "low_vol": 86,
-   "no_vol_data": 0
-  },
-  "oh": {
-   "low_vol": 0,
-   "no_vol_data": 0
-  }
- },
+ "vol_blocked": {},
  "trend_blocked": {},
  "vwap_blocked": {},
- "stop_blocked": {
-  "ol": {
-   "CROMPTON": 3.94,
-   "BANKINDIA": 3.73,
-   "CHOLAFIN": 3.35,
-   "AFCONS": 3.06,
-   "SHRIRAMFIN": 2.77,
-   "TENNIND": 2.48,
-   "RECLTD": 1.84,
-   "GODREJPROP": 1.61
-  },
-  "oh": {}
- },
- "vol_audit": {
-  "ol": {
-   "FORCEMOT": 5.89,
-   "FLUOROCHEM": 5.79,
-   "MAZDOCK": 5.65,
-   "AFCONS": 5.4,
-   "CROMPTON": 4.94,
-   "BANKINDIA": 4.31,
-   "GODREJPROP": 3.72,
-   "HINDPETRO": 2.89,
-   "CHOLAFIN": 2.4,
-   "TENNIND": 2.02,
-   "GMDCLTD": 2.0,
-   "SHRIRAMFIN": 1.99,
-   "RECLTD": 1.69,
-   "ATGL": 1.62,
-   "BPCL": 1.58
-  },
-  "oh": {}
- },
+ "stop_blocked": {},
+ "vol_audit": {},
  "engine_errors": [],
  "summary": {
   "open_count": 0,
   "closed_count": 287,
-  "trades_today": 6,
-  "today_pnl": -330.3,
+  "trades_today": 0,
+  "today_pnl": 0,
   "realized_total": -2358.18,
   "unrealized": 0,
   "wins": 125,
