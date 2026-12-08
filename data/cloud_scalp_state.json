@@ -1,6 +1,6 @@
 {
  "version": 1,
- "next_id": 22,
+ "next_id": 23,
  "trades": [
   {
    "id": 21,
@@ -22,6 +22,21 @@
    "exit_idx": 26126.27,
    "pnl_pts": 149.9,
    "pnl": 11244.0
+  },
+  {
+   "id": 22,
+   "setup": "VWAPBOUNCE",
+   "side": "CE",
+   "symbol": "NIFTY ATM CE",
+   "entry_date": "2026-12-08",
+   "entry_bar": 5,
+   "entry_idx": 26062.2,
+   "stop_idx": 25952.3,
+   "target_idx": 26282.0,
+   "r_multiple": 0.0,
+   "lots": 2,
+   "status": "OPEN",
+   "structure": "trend-pullback"
   }
  ],
  "decisions": [
@@ -34,6 +49,11 @@
    "time": "10:30:48",
    "decision": "EXIT",
    "detail": "NIFTY ATM CE TARGET @ 26126.3 -> +149.9 pts"
+  },
+  {
+   "time": "10:48:15",
+   "decision": "ENTRY",
+   "detail": "VWAP bounce @ 26062.2 SL 25952.3 TGT 26282.0"
   }
  ],
  "day": "2026-12-08",
