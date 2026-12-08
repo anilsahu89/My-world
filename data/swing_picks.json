@@ -1,37 +1,19 @@
 {
- "updated_at": "07 Dec 2026 17:29:12 IST",
+ "updated_at": "08 Dec 2026 17:26:53 IST",
  "rule": "HM Swing (weekly): BUY RSI9>50 red<RSI green>red · SELL RSI9<50 red>RSI green<red · next open · 3w extreme SL · 2R · 15 sessions · max 5PF 1.39 · ShootingStar+VOL SELL PF 1.15 · Engulf-at-low BUY PF 1.13 | entry next open, SL=pattern extreme, target 2R, 10-session stop | max 5 concurrent",
  "note": "Candlestick CS-MARU/PINS/ENGF retired 15 Oct 2026. Same HM lines as HM Positional.Runs in the cloud (GitHub Actions) — no Mac required.",
  "end_date": "2026-12-31",
  "summary": {
-  "open": 5,
-  "pending": 0,
-  "closed": 34,
-  "wins": 10,
+  "open": 4,
+  "pending": 1,
+  "closed": 35,
+  "wins": 11,
   "losses": 24,
-  "win_rate": 29.4,
-  "pnl_inr": -2801.01,
+  "win_rate": 31.4,
+  "pnl_inr": -2496.16,
   "pnl_usd": 0
  },
  "open": [
-  {
-   "id": 47,
-   "signal_date": "2026-11-16",
-   "market": "NSE",
-   "symbol": "ASTERDM",
-   "setup": "HM-BUY",
-   "side": "BUY",
-   "status": "OPEN",
-   "entry_date": "2026-11-17",
-   "qty": 13,
-   "entry": 750.3,
-   "sl": 668.64,
-   "tgt": 913.62,
-   "sessions": 14,
-   "exit": null,
-   "reason": null,
-   "pnl": null
-  },
   {
    "id": 48,
    "signal_date": "2026-11-25",
@@ -45,7 +27,7 @@
    "entry": 1001.4,
    "sl": 906.05,
    "tgt": 1192.1,
-   "sessions": 8,
+   "sessions": 9,
    "exit": null,
    "reason": null,
    "pnl": null
@@ -63,7 +45,7 @@
    "entry": 6933.0,
    "sl": 5970.0,
    "tgt": 8859.0,
-   "sessions": 8,
+   "sessions": 9,
    "exit": null,
    "reason": null,
    "pnl": null
@@ -81,7 +63,7 @@
    "entry": 242.9,
    "sl": 211.69,
    "tgt": 305.32,
-   "sessions": 8,
+   "sessions": 9,
    "exit": null,
    "reason": null,
    "pnl": null
@@ -99,13 +81,32 @@
    "entry": 585.0,
    "sl": 533.37,
    "tgt": 688.26,
-   "sessions": 8,
+   "sessions": 9,
    "exit": null,
    "reason": null,
    "pnl": null
   }
  ],
- "pending": [],
+ "pending": [
+  {
+   "id": 52,
+   "signal_date": "2026-12-08",
+   "market": "NSE",
+   "symbol": "CPPLUS",
+   "setup": "HM-BUY",
+   "side": "BUY",
+   "status": "PENDING",
+   "entry_date": null,
+   "qty": null,
+   "entry": null,
+   "sl": 3971.64,
+   "tgt": null,
+   "sessions": 0,
+   "exit": null,
+   "reason": null,
+   "pnl": null
+  }
+ ],
  "closed": [
   {
    "id": 1,
@@ -718,6 +719,24 @@
    "exit": 2060.0,
    "reason": "TIME15",
    "pnl": -20.0
+  },
+  {
+   "id": 47,
+   "signal_date": "2026-11-16",
+   "market": "NSE",
+   "symbol": "ASTERDM",
+   "setup": "HM-BUY",
+   "side": "BUY",
+   "status": "CLOSED",
+   "entry_date": "2026-11-17",
+   "qty": 13,
+   "entry": 750.3,
+   "sl": 668.64,
+   "tgt": 913.62,
+   "sessions": 15,
+   "exit": 773.75,
+   "reason": "TIME15",
+   "pnl": 304.85
   }
  ]
 }
