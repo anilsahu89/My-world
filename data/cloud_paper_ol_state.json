@@ -1,6 +1,6 @@
 {
  "version": 1,
- "next_id": 291,
+ "next_id": 294,
  "trades": [
   {
    "id": 1,
@@ -5124,10 +5124,64 @@
    "stop_pct": 1.07,
    "open_px": 449.0,
    "mark_1200": 451.3
+  },
+  {
+   "id": 291,
+   "date": "2026-12-08",
+   "setup": "f3",
+   "symbol": "HSCL",
+   "side": "BUY",
+   "qty": 1,
+   "entry_time": "12:20:46",
+   "entry_price": 623.8,
+   "sl_price": 562.32,
+   "exit_time": null,
+   "exit_price": null,
+   "reason": null,
+   "pnl": null,
+   "status": "OPEN",
+   "feed": "angel-f3",
+   "drive_pct": 8.22
+  },
+  {
+   "id": 292,
+   "date": "2026-12-08",
+   "setup": "f3",
+   "symbol": "RRKABEL",
+   "side": "BUY",
+   "qty": 1,
+   "entry_time": "12:20:46",
+   "entry_price": 1785.0,
+   "sl_price": 1660.95,
+   "exit_time": null,
+   "exit_price": null,
+   "reason": null,
+   "pnl": null,
+   "status": "OPEN",
+   "feed": "angel-f3",
+   "drive_pct": 5.73
+  },
+  {
+   "id": 293,
+   "date": "2026-12-08",
+   "setup": "f3",
+   "symbol": "KEI",
+   "side": "BUY",
+   "qty": 1,
+   "entry_time": "12:20:46",
+   "entry_price": 3958.9,
+   "sl_price": 3701.4,
+   "exit_time": null,
+   "exit_price": null,
+   "reason": null,
+   "pnl": null,
+   "status": "OPEN",
+   "feed": "angel-f3",
+   "drive_pct": 4.65
   }
  ],
  "seeded": true,
- "f3_done_date": "2026-12-07",
+ "f3_done_date": "2026-12-08",
  "reentry_watch": [],
  "vol_blocked": {
   "date": "2026-12-08",
