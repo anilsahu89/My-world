@@ -1,5 +1,5 @@
 {
- "updated_at": "08 Dec 2026 12:59:10 IST",
+ "updated_at": "08 Dec 2026 13:02:35 IST",
  "feed": "angel",
  "feed_note": "Angel SmartAPI live feed (cloud, no Mac)",
  "status": "RUNNING",
@@ -75,7 +75,7 @@
   "trades_today": 6,
   "today_pnl": -124.05,
   "realized_total": -2151.93,
-  "unrealized": -104.65,
+  "unrealized": -115.95,
   "wins": 125,
   "losses": 157,
   "win_rate": 44.3,
@@ -96,7 +96,7 @@
    "exit_time": null,
    "exit_price": null,
    "reason": null,
-   "pnl": 0.2,
+   "pnl": -0.2,
    "feed": "angel",
    "rules": "v3-17nov",
    "vol_ratio": 5.65,
@@ -104,8 +104,9 @@
    "open_px": 1940.0,
    "mark_1200": 1966.0,
    "mark_1230": 1965.4,
-   "ltp": 1962.0,
-   "pnl_pct": 0.01
+   "mark_1300": 1961.8,
+   "ltp": 1961.8,
+   "pnl_pct": -0.01
   },
   {
    "id": 289,
@@ -121,7 +122,7 @@
    "exit_time": null,
    "exit_price": null,
    "reason": null,
-   "pnl": -26.65,
+   "pnl": -32.5,
    "feed": "angel",
    "rules": "v3-17nov",
    "vol_ratio": 2.89,
@@ -129,8 +130,9 @@
    "open_px": 384.5,
    "mark_1200": 386.35,
    "mark_1230": 386.35,
-   "ltp": 386.0,
-   "pnl_pct": -0.53
+   "mark_1300": 385.55,
+   "ltp": 385.55,
+   "pnl_pct": -0.64
   },
   {
    "id": 290,
@@ -146,7 +148,7 @@
    "exit_time": null,
    "exit_price": null,
    "reason": null,
-   "pnl": -38.0,
+   "pnl": -42.5,
    "feed": "angel",
    "rules": "v3-17nov",
    "vol_ratio": 2.0,
@@ -154,8 +156,9 @@
    "open_px": 449.0,
    "mark_1200": 451.3,
    "mark_1230": 450.25,
-   "ltp": 450.05,
-   "pnl_pct": -0.84
+   "mark_1300": 449.6,
+   "ltp": 449.6,
+   "pnl_pct": -0.94
   },
   {
    "id": 291,
@@ -170,11 +173,11 @@
    "exit_time": null,
    "exit_price": null,
    "reason": null,
-   "pnl": -11.3,
+   "pnl": -9.75,
    "feed": "angel-f3",
    "drive_pct": 8.22,
-   "ltp": 612.5,
-   "pnl_pct": -1.81
+   "ltp": 614.05,
+   "pnl_pct": -1.56
   },
   {
    "id": 293,
@@ -189,11 +192,11 @@
    "exit_time": null,
    "exit_price": null,
    "reason": null,
-   "pnl": -28.9,
+   "pnl": -31.0,
    "feed": "angel-f3",
    "drive_pct": 4.65,
-   "ltp": 3930.0,
-   "pnl_pct": -0.73
+   "ltp": 3927.9,
+   "pnl_pct": -0.78
   }
  ],
  "closed": [
