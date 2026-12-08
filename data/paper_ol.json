@@ -1,5 +1,5 @@
 {
- "updated_at": "08 Dec 2026 13:02:35 IST",
+ "updated_at": "08 Dec 2026 13:05:59 IST",
  "feed": "angel",
  "feed_note": "Angel SmartAPI live feed (cloud, no Mac)",
  "status": "RUNNING",
@@ -75,7 +75,7 @@
   "trades_today": 6,
   "today_pnl": -124.05,
   "realized_total": -2151.93,
-  "unrealized": -115.95,
+  "unrealized": -110.35,
   "wins": 125,
   "losses": 157,
   "win_rate": 44.3,
@@ -96,7 +96,7 @@
    "exit_time": null,
    "exit_price": null,
    "reason": null,
-   "pnl": -0.2,
+   "pnl": -0.8,
    "feed": "angel",
    "rules": "v3-17nov",
    "vol_ratio": 5.65,
@@ -105,8 +105,8 @@
    "mark_1200": 1966.0,
    "mark_1230": 1965.4,
    "mark_1300": 1961.8,
-   "ltp": 1961.8,
-   "pnl_pct": -0.01
+   "ltp": 1961.5,
+   "pnl_pct": -0.02
   },
   {
    "id": 289,
@@ -122,7 +122,7 @@
    "exit_time": null,
    "exit_price": null,
    "reason": null,
-   "pnl": -32.5,
+   "pnl": -27.3,
    "feed": "angel",
    "rules": "v3-17nov",
    "vol_ratio": 2.89,
@@ -131,8 +131,8 @@
    "mark_1200": 386.35,
    "mark_1230": 386.35,
    "mark_1300": 385.55,
-   "ltp": 385.55,
-   "pnl_pct": -0.64
+   "ltp": 385.95,
+   "pnl_pct": -0.54
   },
   {
    "id": 290,
@@ -148,7 +148,7 @@
    "exit_time": null,
    "exit_price": null,
    "reason": null,
-   "pnl": -42.5,
+   "pnl": -35.0,
    "feed": "angel",
    "rules": "v3-17nov",
    "vol_ratio": 2.0,
@@ -157,8 +157,8 @@
    "mark_1200": 451.3,
    "mark_1230": 450.25,
    "mark_1300": 449.6,
-   "ltp": 449.6,
-   "pnl_pct": -0.94
+   "ltp": 450.35,
+   "pnl_pct": -0.77
   },
   {
    "id": 291,
@@ -173,11 +173,11 @@
    "exit_time": null,
    "exit_price": null,
    "reason": null,
-   "pnl": -9.75,
+   "pnl": -9.35,
    "feed": "angel-f3",
    "drive_pct": 8.22,
-   "ltp": 614.05,
-   "pnl_pct": -1.56
+   "ltp": 614.45,
+   "pnl_pct": -1.5
   },
   {
    "id": 293,
@@ -192,11 +192,11 @@
    "exit_time": null,
    "exit_price": null,
    "reason": null,
-   "pnl": -31.0,
+   "pnl": -37.9,
    "feed": "angel-f3",
    "drive_pct": 4.65,
-   "ltp": 3927.9,
-   "pnl_pct": -0.78
+   "ltp": 3921.0,
+   "pnl_pct": -0.96
   }
  ],
  "closed": [
