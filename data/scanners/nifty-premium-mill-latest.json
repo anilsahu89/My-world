@@ -1,7 +1,7 @@
 {
   "strategy": "nifty-premium-mill",
-  "scanned_at": "2026-12-08 10:20:06 IST",
-  "scan_date": "2026-12-08",
+  "scanned_at": "2026-12-09 10:20:27 IST",
+  "scan_date": "2026-12-09",
   "trades": [
     {
       "entry_date": "2026-10-12",
@@ -744,12 +744,38 @@
       "long_premium": "64.8",
       "net_credit": "22.45",
       "sma": "25469.3",
-      "status": "OPEN",
-      "exit_date": "",
-      "exit_reason": "",
+      "status": "CLOSED",
+      "exit_date": "2026-12-09",
+      "exit_reason": "sl_premium_hit",
       "mark_credit": "22.45",
       "live_pnl": "0.0",
       "mark_date": "2026-12-08",
+      "exit_short_prem": "108.05",
+      "exit_long_prem": "79.6",
+      "pnl": "-450.0",
+      "holding_days": "1",
+      "spot_exit": "25972.9",
+      "notes": ""
+    },
+    {
+      "entry_date": "2026-12-09",
+      "direction": "BULL_PUT",
+      "opt_type": "PE",
+      "short_strike": "25700.0",
+      "long_strike": "25600.0",
+      "expiry": "2026-12-15",
+      "spot_entry": "25972.9",
+      "vix_entry": "14.6",
+      "short_premium": "79.6",
+      "long_premium": "58.1",
+      "net_credit": "21.5",
+      "sma": "25538.2",
+      "status": "OPEN",
+      "exit_date": "",
+      "exit_reason": "",
+      "mark_credit": "21.5",
+      "live_pnl": "0.0",
+      "mark_date": "2026-12-09",
       "exit_short_prem": "",
       "exit_long_prem": "",
       "pnl": "",
@@ -762,7 +788,7 @@
   "status": "new_signal",
   "report": {
     "open_position": "",
-    "net_pnl": "28 trades | WR 71% | Net P&L \u20b911,190"
+    "net_pnl": "29 trades | WR 69% | Net P&L \u20b910,740"
   },
-  "text_report": "==========================================================================================\n  \ud83d\udcca NIFTY PREMIUM MILL UPDATE \u2014 Tue, 08 Dec 2026\n==========================================================================================\n\n  Checking open positions...\n  \u2705 EXIT: BULL_PUT 25450.0/25350.0 \u2192 expiry | P&L \u20b9728\n\n  Checking for new signal...\n  \u2705 SIGNAL: BULL_PUT 25800.0/25700.0 PE | Credit \u20b922.5 | VIX 14.2\n\n  \u2705 ENTERED: BULL_PUT\n     Sell 25800.0 PE @ \u20b987.25\n     Buy  25700.0 PE @ \u20b964.8\n     Net credit: \u20b922.45 | Expiry: 2026-12-15\n\n==========================================================================================\n  \ud83d\udcca NIFTY PREMIUM MILL \u2014 PAPER TRADES\n  Rules: Tuesday entry | VIX 10.0-18.0 | 250OTM | 100pt spread | 50% target\n==========================================================================================\n\n  \ud83d\udfe2 OPEN POSITIONS (1):\n  Entry        Dir          Short    Long Type  Credit Expiry         VIX     Spot\n  -------------------------------------------------------------------------------------\n  2026-12-08   BULL_PUT   25800.0 25700.0 PE   \u20b9  22.4 2026-12-15   14.2  26052.2\n\n  \ud83d\udd34 CLOSED TRADES (28):\n  Entry        Exit         Dir        Reason            Credit       P&L  Hold\n  ---------------------------------------------------------------------------\n  2026-10-12   2026-10-13   BEAR_CALL  expiry           \u20b9   3.8 \u20b9     281    1d \u2705\n  2026-10-13   2026-10-16   BEAR_CALL  sl_strike_hit    \u20b9  29.8 \u20b9   -3458    3d \u274c\n  2026-10-16   2026-10-19   BEAR_CALL  expiry           \u20b9   9.0 \u20b9     675    3d \u2705\n  2026-10-19   2026-10-22   BULL_PUT   sl_strike_hit    \u20b9  20.9 \u20b9   -3548    3d \u274c\n  2026-10-22   2026-10-26   BEAR_CALL  profit_target    \u20b9  23.4 \u20b9    1099    4d \u2705\n  2026-10-26   2026-10-27   BEAR_CALL  expiry           \u20b9  18.4 \u20b9    1384    1d \u2705\n  2026-10-27   2026-10-30   BEAR_CALL  sl_strike_hit    \u20b9  35.7 \u20b9    -821    3d \u274c\n  2026-10-30   2026-11-02   BULL_PUT   profit_target    \u20b9  19.6 \u20b9    1309    3d \u2705\n  2026-11-02   2026-11-03   BULL_PUT   expiry           \u20b9   9.7 \u20b9     728    1d \u2705\n  2026-11-03   2026-11-04   BULL_PUT   profit_target    \u20b9  23.1 \u20b9     892    1d \u2705\n  2026-11-04   2026-11-05   BULL_PUT   profit_target    \u20b9  22.1 \u20b9    1451    1d \u2705\n  2026-11-05   2026-11-06   BULL_PUT   profit_target    \u20b9  16.2 \u20b9     825    1d \u2705\n  2026-11-06   2026-11-10   BULL_PUT   expiry           \u20b9  18.3 \u20b9    1372    4d \u2705\n  2026-11-10   2026-11-11   BULL_PUT   profit_target    \u20b9  30.6 \u20b9    1451    1d \u2705\n  2026-11-11   2026-11-12   BULL_PUT   sl_premium_hit   \u20b9  25.6 \u20b9     -52    1d \u274c\n  2026-11-12   2026-11-13   BULL_PUT   sl_premium_hit   \u20b9  21.9 \u20b9    -536    1d \u274c\n  2026-11-13   2026-11-16   BULL_PUT   profit_target    \u20b9  20.8 \u20b9    1114    3d \u2705\n  2026-11-16   2026-11-17   BULL_PUT   expiry           \u20b9  10.7 \u20b9     802    1d \u2705\n  2026-11-17   2026-11-18   BULL_PUT   sl_premium_hit   \u20b9  21.3 \u20b9   -1009    1d \u274c\n  2026-11-18   2026-11-20   BULL_PUT   profit_target    \u20b9  23.6 \u20b9    1316    2d \u2705\n  2026-11-20   2026-11-23   BULL_PUT   expiry           \u20b9  18.4 \u20b9    1380    3d \u2705\n  2026-11-24   2026-11-25   BULL_PUT   profit_target    \u20b9  28.1 \u20b9    1560    1d \u2705\n  2026-11-25   2026-11-26   BULL_PUT   sl_premium_hit   \u20b9  24.9 \u20b9     -68    1d \u274c\n  2026-11-26   2026-12-01   BULL_PUT   expiry           \u20b9  28.1 \u20b9    2111    5d \u2705\n  2026-12-01   2026-12-02   BULL_PUT   sl_premium_hit   \u20b9  29.6 \u20b9   -1762    1d \u274c\n  2026-12-02   2026-12-04   BULL_PUT   profit_target    \u20b9  29.6 \u20b9    1151    2d \u2705\n  2026-12-04   2026-12-07   BULL_PUT   profit_target    \u20b9  18.2 \u20b9     814    3d \u2705\n  2026-12-07   2026-12-08   BULL_PUT   expiry           \u20b9   9.7 \u20b9     728    1d \u2705\n\n  \ud83d\udcc8 SUMMARY: 28 trades | WR 71% | Net P&L \u20b911,190"
+  "text_report": "==========================================================================================\n  \ud83d\udcca NIFTY PREMIUM MILL UPDATE \u2014 Wed, 09 Dec 2026\n==========================================================================================\n\n  Checking open positions...\n  \u274c EXIT: BULL_PUT 25800.0/25700.0 \u2192 sl_premium_hit | P&L \u20b9-450\n\n  Checking for new signal...\n  \u2705 SIGNAL: BULL_PUT 25700.0/25600.0 PE | Credit \u20b921.5 | VIX 14.6\n\n  \u2705 ENTERED: BULL_PUT\n     Sell 25700.0 PE @ \u20b979.6\n     Buy  25600.0 PE @ \u20b958.1\n     Net credit: \u20b921.5 | Expiry: 2026-12-15\n\n==========================================================================================\n  \ud83d\udcca NIFTY PREMIUM MILL \u2014 PAPER TRADES\n  Rules: Tuesday entry | VIX 10.0-18.0 | 250OTM | 100pt spread | 50% target\n==========================================================================================\n\n  \ud83d\udfe2 OPEN POSITIONS (1):\n  Entry        Dir          Short    Long Type  Credit Expiry         VIX     Spot\n  -------------------------------------------------------------------------------------\n  2026-12-09   BULL_PUT   25700.0 25600.0 PE   \u20b9  21.5 2026-12-15   14.6  25972.9\n\n  \ud83d\udd34 CLOSED TRADES (29):\n  Entry        Exit         Dir        Reason            Credit       P&L  Hold\n  ---------------------------------------------------------------------------\n  2026-10-12   2026-10-13   BEAR_CALL  expiry           \u20b9   3.8 \u20b9     281    1d \u2705\n  2026-10-13   2026-10-16   BEAR_CALL  sl_strike_hit    \u20b9  29.8 \u20b9   -3458    3d \u274c\n  2026-10-16   2026-10-19   BEAR_CALL  expiry           \u20b9   9.0 \u20b9     675    3d \u2705\n  2026-10-19   2026-10-22   BULL_PUT   sl_strike_hit    \u20b9  20.9 \u20b9   -3548    3d \u274c\n  2026-10-22   2026-10-26   BEAR_CALL  profit_target    \u20b9  23.4 \u20b9    1099    4d \u2705\n  2026-10-26   2026-10-27   BEAR_CALL  expiry           \u20b9  18.4 \u20b9    1384    1d \u2705\n  2026-10-27   2026-10-30   BEAR_CALL  sl_strike_hit    \u20b9  35.7 \u20b9    -821    3d \u274c\n  2026-10-30   2026-11-02   BULL_PUT   profit_target    \u20b9  19.6 \u20b9    1309    3d \u2705\n  2026-11-02   2026-11-03   BULL_PUT   expiry           \u20b9   9.7 \u20b9     728    1d \u2705\n  2026-11-03   2026-11-04   BULL_PUT   profit_target    \u20b9  23.1 \u20b9     892    1d \u2705\n  2026-11-04   2026-11-05   BULL_PUT   profit_target    \u20b9  22.1 \u20b9    1451    1d \u2705\n  2026-11-05   2026-11-06   BULL_PUT   profit_target    \u20b9  16.2 \u20b9     825    1d \u2705\n  2026-11-06   2026-11-10   BULL_PUT   expiry           \u20b9  18.3 \u20b9    1372    4d \u2705\n  2026-11-10   2026-11-11   BULL_PUT   profit_target    \u20b9  30.6 \u20b9    1451    1d \u2705\n  2026-11-11   2026-11-12   BULL_PUT   sl_premium_hit   \u20b9  25.6 \u20b9     -52    1d \u274c\n  2026-11-12   2026-11-13   BULL_PUT   sl_premium_hit   \u20b9  21.9 \u20b9    -536    1d \u274c\n  2026-11-13   2026-11-16   BULL_PUT   profit_target    \u20b9  20.8 \u20b9    1114    3d \u2705\n  2026-11-16   2026-11-17   BULL_PUT   expiry           \u20b9  10.7 \u20b9     802    1d \u2705\n  2026-11-17   2026-11-18   BULL_PUT   sl_premium_hit   \u20b9  21.3 \u20b9   -1009    1d \u274c\n  2026-11-18   2026-11-20   BULL_PUT   profit_target    \u20b9  23.6 \u20b9    1316    2d \u2705\n  2026-11-20   2026-11-23   BULL_PUT   expiry           \u20b9  18.4 \u20b9    1380    3d \u2705\n  2026-11-24   2026-11-25   BULL_PUT   profit_target    \u20b9  28.1 \u20b9    1560    1d \u2705\n  2026-11-25   2026-11-26   BULL_PUT   sl_premium_hit   \u20b9  24.9 \u20b9     -68    1d \u274c\n  2026-11-26   2026-12-01   BULL_PUT   expiry           \u20b9  28.1 \u20b9    2111    5d \u2705\n  2026-12-01   2026-12-02   BULL_PUT   sl_premium_hit   \u20b9  29.6 \u20b9   -1762    1d \u274c\n  2026-12-02   2026-12-04   BULL_PUT   profit_target    \u20b9  29.6 \u20b9    1151    2d \u2705\n  2026-12-04   2026-12-07   BULL_PUT   profit_target    \u20b9  18.2 \u20b9     814    3d \u2705\n  2026-12-07   2026-12-08   BULL_PUT   expiry           \u20b9   9.7 \u20b9     728    1d \u2705\n  2026-12-08   2026-12-09   BULL_PUT   sl_premium_hit   \u20b9  22.4 \u20b9    -450    1d \u274c\n\n  \ud83d\udcc8 SUMMARY: 29 trades | WR 69% | Net P&L \u20b910,740"
 }

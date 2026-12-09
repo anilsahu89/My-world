@@ -1,11 +1,11 @@
 {
- "updated_at": "08 Dec 2026 17:26:53 IST",
+ "updated_at": "09 Dec 2026 10:20:29 IST",
  "rule": "HM Swing (weekly): BUY RSI9>50 red<RSI green>red · SELL RSI9<50 red>RSI green<red · next open · 3w extreme SL · 2R · 15 sessions · max 5PF 1.39 · ShootingStar+VOL SELL PF 1.15 · Engulf-at-low BUY PF 1.13 | entry next open, SL=pattern extreme, target 2R, 10-session stop | max 5 concurrent",
  "note": "Candlestick CS-MARU/PINS/ENGF retired 15 Oct 2026. Same HM lines as HM Positional.Runs in the cloud (GitHub Actions) — no Mac required.",
  "end_date": "2026-12-31",
  "summary": {
-  "open": 4,
-  "pending": 1,
+  "open": 5,
+  "pending": 0,
   "closed": 35,
   "wins": 11,
   "losses": 24,
@@ -85,9 +85,7 @@
    "exit": null,
    "reason": null,
    "pnl": null
-  }
- ],
- "pending": [
+  },
   {
    "id": 52,
    "signal_date": "2026-12-08",
@@ -95,18 +93,19 @@
    "symbol": "CPPLUS",
    "setup": "HM-BUY",
    "side": "BUY",
-   "status": "PENDING",
-   "entry_date": null,
-   "qty": null,
-   "entry": null,
+   "status": "OPEN",
+   "entry_date": "2026-12-09",
+   "qty": 2,
+   "entry": 4535.8,
    "sl": 3971.64,
-   "tgt": null,
+   "tgt": 5664.12,
    "sessions": 0,
    "exit": null,
    "reason": null,
    "pnl": null
   }
  ],
+ "pending": [],
  "closed": [
   {
    "id": 1,
