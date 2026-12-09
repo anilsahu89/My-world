@@ -1,6 +1,6 @@
 {
- "date": "2026-12-08",
- "updated_at": "08 Dec 2026 17:27:15 IST",
+ "date": "2026-12-09",
+ "updated_at": "09 Dec 2026 17:27:20 IST",
  "nifty_gate": {
   "hm_buy_state": false,
   "above_sma20": true,
@@ -9,103 +9,157 @@
  "rule": "QM entry families: HM-buy (RSI9>55 V-turn, NIFTY in HM buy state) · 52-week closing high (vol ≥1.5x) · BB Blast squeeze on daily/weekly/monthly (NIFTY > SMA20) · 50-day return must beat NIFTY (RS-50 gate) · NIFTY-500 · ₹5cr turnover · entries capped 2/day by the desk",
  "signals": [
   {
-   "sym": "CPPLUS",
+   "sym": "MOTILALOFS",
    "setup": "QM-BBd",
-   "rsi": 73.9,
-   "note": "BB squeeze rank 14% blast on d bars",
-   "close": 4524.6,
-   "date": "2026-12-08",
-   "rs50": 1.181
+   "rsi": 74.6,
+   "note": "BB squeeze rank 8% blast on d bars",
+   "close": 1279.5,
+   "date": "2026-12-09",
+   "rs50": 1.252
   },
   {
-   "sym": "ATHERENERG",
+   "sym": "FSL",
    "setup": "QM-BBd",
-   "rsi": 70.9,
-   "note": "BB squeeze rank 0% blast on d bars",
-   "close": 2032.9,
-   "date": "2026-12-08",
-   "rs50": 1.356
+   "rsi": 58.8,
+   "note": "BB squeeze rank 20% blast on d bars",
+   "close": 298.05,
+   "date": "2026-12-09",
+   "rs50": 1.137
   },
   {
    "sym": "FORCEMOT",
    "setup": "QM-BBw",
    "rsi": 84.3,
    "note": "BB squeeze rank 12% blast on w bars",
-   "close": 24190.0,
-   "date": "2026-12-08",
-   "rs50": 1.394
+   "close": 24070.0,
+   "date": "2026-12-09",
+   "rs50": 1.404
   },
   {
    "sym": "STARHEALTH",
    "setup": "QM-BBw",
    "rsi": 70.0,
    "note": "BB squeeze rank 3% blast on w bars",
-   "close": 630.3,
-   "date": "2026-12-08",
-   "rs50": 1.148
+   "close": 623.7,
+   "date": "2026-12-09",
+   "rs50": 1.133
   },
   {
-   "sym": "CPPLUS",
+   "sym": "GLENMARK",
    "setup": "QM-HM",
-   "rsi": 73.9,
+   "rsi": 81.0,
+   "note": "RSI9 81 V-turn above rising SMA20",
+   "close": 3058.0,
+   "date": "2026-12-09",
+   "rs50": 1.258
+  },
+  {
+   "sym": "ZENTEC",
+   "setup": "QM-HM",
+   "rsi": 79.5,
+   "note": "RSI9 79 V-turn above rising SMA20",
+   "close": 2016.6,
+   "date": "2026-12-09",
+   "rs50": 1.225
+  },
+  {
+   "sym": "GESHIP",
+   "setup": "QM-HM",
+   "rsi": 77.2,
+   "note": "RSI9 77 V-turn above rising SMA20",
+   "close": 1725.9,
+   "date": "2026-12-09",
+   "rs50": 1.164
+  },
+  {
+   "sym": "IGIL",
+   "setup": "QM-HM",
+   "rsi": 78.7,
+   "note": "RSI9 79 V-turn above rising SMA20",
+   "close": 487.35,
+   "date": "2026-12-09",
+   "rs50": 1.498
+  },
+  {
+   "sym": "WELSPUNLIV",
+   "setup": "QM-HM",
+   "rsi": 67.3,
+   "note": "RSI9 67 V-turn above rising SMA20",
+   "close": 291.9,
+   "date": "2026-12-09",
+   "rs50": 1.313
+  },
+  {
+   "sym": "ITCHOTELS",
+   "setup": "QM-HM",
+   "rsi": 74.3,
    "note": "RSI9 74 V-turn above rising SMA20",
-   "close": 4524.6,
-   "date": "2026-12-08",
-   "rs50": 1.181
+   "close": 199.63,
+   "date": "2026-12-09",
+   "rs50": 1.217
   },
   {
-   "sym": "SIGNATURE",
-   "setup": "QM-HM",
-   "rsi": 75.6,
-   "note": "RSI9 76 V-turn above rising SMA20",
-   "close": 902.45,
-   "date": "2026-12-08",
-   "rs50": 1.174
-  },
-  {
-   "sym": "CPPLUS",
-   "setup": "QM-52W",
-   "rsi": 73.9,
-   "note": "new 52w closing high 4524.6, vol 2.4x",
-   "close": 4524.6,
-   "date": "2026-12-08",
-   "rs50": 1.181
-  },
-  {
-   "sym": "ATHERENERG",
-   "setup": "QM-52W",
-   "rsi": 70.9,
-   "note": "new 52w closing high 2032.9, vol 1.6x",
-   "close": 2032.9,
-   "date": "2026-12-08",
-   "rs50": 1.356
-  },
-  {
-   "sym": "CYIENT",
-   "setup": "QM-52W",
-   "rsi": 94.7,
-   "note": "new 52w closing high 1421.2, vol 1.8x",
-   "close": 1421.2,
-   "date": "2026-12-08",
-   "rs50": 1.325
-  },
-  {
-   "sym": "ASAHIINDIA",
-   "setup": "QM-52W",
-   "rsi": 62.7,
-   "note": "new 52w closing high 1239.7, vol 1.7x",
-   "close": 1239.7,
-   "date": "2026-12-08",
-   "rs50": 1.276
-  },
-  {
-   "sym": "STARHEALTH",
+   "sym": "FLUOROCHEM",
    "setup": "QM-52W",
    "rsi": 87.6,
-   "note": "new 52w closing high 630.3, vol 3.6x",
-   "close": 630.3,
-   "date": "2026-12-08",
-   "rs50": 1.148
+   "note": "new 52w closing high 5579.6, vol 1.9x",
+   "close": 5579.6,
+   "date": "2026-12-09",
+   "rs50": 1.247
+  },
+  {
+   "sym": "ZENTEC",
+   "setup": "QM-52W",
+   "rsi": 79.5,
+   "note": "new 52w closing high 2016.6, vol 9.3x",
+   "close": 2016.6,
+   "date": "2026-12-09",
+   "rs50": 1.225
+  },
+  {
+   "sym": "MOTILALOFS",
+   "setup": "QM-52W",
+   "rsi": 74.6,
+   "note": "new 52w closing high 1279.5, vol 2.2x",
+   "close": 1279.5,
+   "date": "2026-12-09",
+   "rs50": 1.252
+  },
+  {
+   "sym": "COHANCE",
+   "setup": "QM-52W",
+   "rsi": 78.3,
+   "note": "new 52w closing high 572.2, vol 1.6x",
+   "close": 572.15,
+   "date": "2026-12-09",
+   "rs50": 1.26
+  },
+  {
+   "sym": "ETERNAL",
+   "setup": "QM-52W",
+   "rsi": 74.9,
+   "note": "new 52w closing high 402.4, vol 3.3x",
+   "close": 402.35,
+   "date": "2026-12-09",
+   "rs50": 1.199
+  },
+  {
+   "sym": "NYKAA",
+   "setup": "QM-52W",
+   "rsi": 74.1,
+   "note": "new 52w closing high 381.4, vol 2.1x",
+   "close": 381.4,
+   "date": "2026-12-09",
+   "rs50": 1.137
+  },
+  {
+   "sym": "MAHABANK",
+   "setup": "QM-52W",
+   "rsi": 82.3,
+   "note": "new 52w closing high 105.7, vol 2.5x",
+   "close": 105.7,
+   "date": "2026-12-09",
+   "rs50": 1.283
   }
  ]
 }
