@@ -1,5 +1,5 @@
 {
- "updated_at": "09 Dec 2026 09:29:50 IST",
+ "updated_at": "09 Dec 2026 09:35:40 IST",
  "feed": "angel",
  "feed_note": "Angel SmartAPI live feed (cloud, no Mac)",
  "status": "RUNNING",
@@ -23,11 +23,46 @@
   "max_stop_pct": 1.5,
   "max_per_setup": 3
  },
- "vol_blocked": {},
+ "vol_blocked": {
+  "ol": {
+   "low_vol": 39,
+   "no_vol_data": 0
+  },
+  "oh": {
+   "low_vol": 0,
+   "no_vol_data": 0
+  }
+ },
  "trend_blocked": {},
  "vwap_blocked": {},
- "stop_blocked": {},
- "vol_audit": {},
+ "stop_blocked": {
+  "ol": {
+   "SAMMAANCAP": 7.99,
+   "PWL": 3.06,
+   "APOLLOTYRE": 2.81
+  },
+  "oh": {}
+ },
+ "vol_audit": {
+  "ol": {
+   "SAMMAANCAP": 14.6,
+   "PWL": 3.21,
+   "APOLLOTYRE": 2.15,
+   "KARURVYSYA": 1.36,
+   "PETRONET": 1.24,
+   "ABSLAMC": 1.23,
+   "CAMS": 1.21,
+   "NUVAMA": 1.2,
+   "WOCKPHARMA": 1.08,
+   "ENGINERSIN": 1.06,
+   "KFINTECH": 1.02,
+   "LALPATHLAB": 0.94,
+   "SHYAMMETL": 0.89,
+   "BEL": 0.88,
+   "NETWEB": 0.84
+  },
+  "oh": {}
+ },
  "engine_errors": [],
  "summary": {
   "open_count": 0,
