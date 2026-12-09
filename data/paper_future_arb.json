@@ -1,5 +1,5 @@
 {
- "updated_at": "09 Dec 2026 18:47 IST",
+ "updated_at": "09 Dec 2026 19:03 IST",
  "desk": "Future Arbitrage",
  "status": "RUNNING",
  "preset": "r1",
@@ -59,25 +59,19 @@
   "realized": -2502.5,
   "mtm": 0.0,
   "equity": 97497.5,
-  "entered_today": [
-   "Candidate(rank=1, symbol='AMBER', scan_date=datetime.date(2026, 12, 9), spot=6970.0, curr_expiry=datetime.date(2026, 12, 29), next_expiry=datetime.date(2027, 1, 25), curr_future=6889.0, next_future=6865.0, basis=81.0, spread=24.0, basis_spread_ratio=3.375, basis_pct=1.1621233859397417, spread_value=2400.0, lot=100, curr_volume=3392, next_volume=432, days_to_expiry=20)",
-   "Candidate(rank=2, symbol='DIXON', scan_date=datetime.date(2026, 12, 9), spot=12895.0, curr_expiry=datetime.date(2026, 12, 29), next_expiry=datetime.date(2027, 1, 25), curr_future=12704.0, next_future=12630.0, basis=191.0, spread=74.0, basis_spread_ratio=2.581081081081081, basis_pct=1.4811942613416051, spread_value=3700.0, lot=50, curr_volume=19448, next_volume=3233, days_to_expiry=20)"
-  ],
+  "entered_today": [],
   "kill_switch": false
  },
  "shadow": {
   "rule": "R2 shadow (exploratory): basis>=8 & >=0.4% of spot, spread<=0.8x basis, next-vol>=100, 5-21d to expiry \u00b7 same exits as the real book \u00b7 1 lot \u00b7 max 3 open \u00b7 tracked for rule learning only \u2014 not in the pilot equity",
-  "entered_today": [
-   "AMBER",
-   "DIXON"
-  ],
+  "entered_today": [],
   "open": [
    {
     "symbol": "AMBER",
     "entry_date": "2026-12-09",
     "basis": 81.0,
     "spread": 24.0,
-    "last_spread": null,
+    "last_spread": 24.0,
     "dte_exp": "2026-12-29"
    },
    {
@@ -85,7 +79,7 @@
     "entry_date": "2026-12-09",
     "basis": 191.0,
     "spread": 74.0,
-    "last_spread": null,
+    "last_spread": 74.0,
     "dte_exp": "2026-12-29"
    }
   ],
