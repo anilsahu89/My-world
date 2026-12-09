@@ -1,6 +1,6 @@
 {
  "version": 1,
- "next_id": 81,
+ "next_id": 82,
  "trades": [
   {
    "session": "2026-09-04",
@@ -1282,6 +1282,22 @@
    "reason": "SL",
    "pnl": -0.35,
    "status": "CLOSED"
+  },
+  {
+   "id": 81,
+   "session": "2026-12-09",
+   "setup": "ol",
+   "symbol": "BTC",
+   "side": "BUY",
+   "qty": 0.0013,
+   "entry_time": "05:39:37",
+   "entry_price": 47327.77,
+   "sl_price": 47031.21,
+   "exit_time": null,
+   "exit_price": null,
+   "reason": null,
+   "pnl": null,
+   "status": "OPEN"
   }
  ],
  "seeded": true

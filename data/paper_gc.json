@@ -1,8 +1,8 @@
 {
- "updated_at": "09 Dec 2026 05:24:42 IST",
+ "updated_at": "09 Dec 2026 05:39:38 IST",
  "status": "RUNNING",
  "summary": {
-  "open_count": 0,
+  "open_count": 1,
   "closed_count": 80,
   "realized_total": -9.37,
   "unrealized": 0,
@@ -10,7 +10,24 @@
   "losses": 62,
   "win_rate": 22.5
  },
- "open": [],
+ "open": [
+  {
+   "id": 81,
+   "session": "2026-12-09",
+   "setup": "ol",
+   "symbol": "BTC",
+   "side": "BUY",
+   "qty": 0.0013,
+   "entry_time": "05:39:37",
+   "entry_price": 47327.77,
+   "sl_price": 47031.21,
+   "exit_time": null,
+   "exit_price": null,
+   "reason": null,
+   "pnl": -0.0,
+   "ltp": 47327.77
+  }
+ ],
  "closed": [
   {
    "id": 80,
