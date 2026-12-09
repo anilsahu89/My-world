@@ -1,41 +1,41 @@
 {
- "date": "2026-12-08",
- "scanned_at": "15:08:35",
+ "date": "2026-12-09",
+ "scanned_at": "12:23:44",
  "rule": "day's first 3 hourly candles same-side, each closing above the previous HIGH -> BUY | SL = candle-1 low - 0.5% | square-off 15:00 | NIFTY-gated | cutoff 13:30",
  "max_trades": 3,
  "signals": [
   {
-   "symbol": "HSCL",
-   "drive_pct": 8.22,
+   "symbol": "GESHIP",
+   "drive_pct": 3.24,
    "qty": 1,
-   "entry": 623.8,
-   "sl": 562.32,
-   "status": "CLOSED",
-   "exit": 610.25,
-   "reason": "EOD",
-   "pnl": -13.55
+   "entry": 1713.0,
+   "sl": 1632.4,
+   "status": "OPEN",
+   "exit": null,
+   "reason": null,
+   "pnl": null
   },
   {
-   "symbol": "RRKABEL",
-   "drive_pct": 5.73,
-   "qty": 1,
-   "entry": 1785.0,
-   "sl": 1660.95,
-   "status": "CLOSED",
-   "exit": 1660.95,
-   "reason": "SL",
-   "pnl": -124.05
+   "symbol": "NIVABUPA",
+   "drive_pct": 2.57,
+   "qty": 34,
+   "entry": 73.39,
+   "sl": 70.5,
+   "status": "OPEN",
+   "exit": null,
+   "reason": null,
+   "pnl": null
   },
   {
-   "symbol": "KEI",
-   "drive_pct": 4.65,
-   "qty": 1,
-   "entry": 3958.9,
-   "sl": 3701.4,
-   "status": "CLOSED",
-   "exit": 3892.0,
-   "reason": "EOD",
-   "pnl": -66.9
+   "symbol": "ENGINERSIN",
+   "drive_pct": 2.23,
+   "qty": 8,
+   "entry": 313.6,
+   "sl": 301.44,
+   "status": "OPEN",
+   "exit": null,
+   "reason": null,
+   "pnl": null
   }
  ]
 }
