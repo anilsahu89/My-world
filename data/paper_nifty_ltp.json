@@ -1,6 +1,6 @@
 {
- "updated_at": "08 Dec 2026 20:02 IST",
- "bhav_date": "2026-12-08",
+ "updated_at": "09 Dec 2026 18:47 IST",
+ "bhav_date": "2026-12-09",
  "desk": "NIFTY Long-Term Premium",
  "status": "RUNNING",
  "strategy": {
@@ -11,131 +11,131 @@
   "source": "NK Stock Talk session 2026-10-03; rules doc NK_NIFTY_PREMIUM_RULES.md"
  },
  "levels": {
-  "spot": 26029.7,
-  "weekly_20sma": 24124.4,
-  "near_iv": 0.135,
+  "spot": 25992.3,
+  "weekly_20sma": 24125.8,
+  "near_iv": 0.138,
   "bias": "above 20W-SMA (call side)"
  },
  "board": [
   {
    "expiry": "2027-01-25",
-   "strike": 26650.0,
-   "opt": "PE",
-   "dte": 48,
-   "price": 633.15,
-   "vol": 17,
-   "fair": 732.9,
-   "discount": 0.136,
-   "edge_pts": 99.8,
-   "own_iv": 0.107
-  },
-  {
-   "expiry": "2027-01-25",
-   "strike": 27150.0,
-   "opt": "CE",
-   "dte": 48,
-   "price": 169.85,
-   "vol": 68,
-   "fair": 189.7,
-   "discount": 0.104,
-   "edge_pts": 19.8,
-   "own_iv": 0.128
-  },
-  {
-   "expiry": "2027-01-25",
-   "strike": 27250.0,
-   "opt": "CE",
-   "dte": 48,
-   "price": 150.45,
-   "vol": 59,
-   "fair": 167.1,
-   "discount": 0.1,
-   "edge_pts": 16.7,
-   "own_iv": 0.129
-  },
-  {
-   "expiry": "2027-01-25",
-   "strike": 27300.0,
-   "opt": "CE",
-   "dte": 48,
-   "price": 143.3,
-   "vol": 1595,
-   "fair": 156.7,
-   "discount": 0.085,
-   "edge_pts": 13.4,
-   "own_iv": 0.13
-  },
-  {
-   "expiry": "2027-01-25",
-   "strike": 26750.0,
-   "opt": "PE",
-   "dte": 48,
-   "price": 737.4,
-   "vol": 21,
-   "fair": 796.8,
-   "discount": 0.075,
-   "edge_pts": 59.4,
-   "own_iv": 0.118
-  },
-  {
-   "expiry": "2027-01-25",
    "strike": 27200.0,
    "opt": "CE",
-   "dte": 48,
-   "price": 165.0,
-   "vol": 5230,
-   "fair": 178.1,
-   "discount": 0.074,
-   "edge_pts": 13.1,
-   "own_iv": 0.131
+   "dte": 47,
+   "price": 158.75,
+   "vol": 3996,
+   "fair": 173.5,
+   "discount": 0.085,
+   "edge_pts": 14.8,
+   "own_iv": 0.133
   },
   {
    "expiry": "2027-01-25",
    "strike": 27050.0,
    "opt": "CE",
-   "dte": 48,
-   "price": 200.0,
-   "vol": 93,
-   "fair": 214.5,
-   "discount": 0.068,
-   "edge_pts": 14.5,
-   "own_iv": 0.13
+   "dte": 47,
+   "price": 191.25,
+   "vol": 14,
+   "fair": 208.8,
+   "discount": 0.084,
+   "edge_pts": 17.6,
+   "own_iv": 0.133
+  },
+  {
+   "expiry": "2027-01-25",
+   "strike": 27250.0,
+   "opt": "CE",
+   "dte": 47,
+   "price": 149.35,
+   "vol": 36,
+   "fair": 162.9,
+   "discount": 0.083,
+   "edge_pts": 13.5,
+   "own_iv": 0.133
+  },
+  {
+   "expiry": "2027-01-25",
+   "strike": 27150.0,
+   "opt": "CE",
+   "dte": 47,
+   "price": 170.0,
+   "vol": 53,
+   "fair": 184.8,
+   "discount": 0.08,
+   "edge_pts": 14.8,
+   "own_iv": 0.133
   },
   {
    "expiry": "2027-01-25",
    "strike": 27000.0,
    "opt": "CE",
-   "dte": 48,
-   "price": 213.45,
-   "vol": 21327,
-   "fair": 227.8,
-   "discount": 0.063,
+   "dte": 47,
+   "price": 204.95,
+   "vol": 16630,
+   "fair": 221.8,
+   "discount": 0.076,
+   "edge_pts": 16.8,
+   "own_iv": 0.133
+  },
+  {
+   "expiry": "2027-01-25",
+   "strike": 27100.0,
+   "opt": "CE",
+   "dte": 47,
+   "price": 182.15,
+   "vol": 432,
+   "fair": 196.5,
+   "discount": 0.073,
    "edge_pts": 14.4,
-   "own_iv": 0.131
+   "own_iv": 0.134
+  },
+  {
+   "expiry": "2027-01-25",
+   "strike": 26650.0,
+   "opt": "PE",
+   "dte": 47,
+   "price": 710.2,
+   "vol": 7,
+   "fair": 765.6,
+   "discount": 0.072,
+   "edge_pts": 55.4,
+   "own_iv": 0.123
+  },
+  {
+   "expiry": "2027-01-25",
+   "strike": 26450.0,
+   "opt": "PE",
+   "dte": 47,
+   "price": 599.5,
+   "vol": 5,
+   "fair": 644.3,
+   "discount": 0.07,
+   "edge_pts": 44.8,
+   "own_iv": 0.126
+  },
+  {
+   "expiry": "2027-01-25",
+   "strike": 26550.0,
+   "opt": "PE",
+   "dte": 47,
+   "price": 657.8,
+   "vol": 7,
+   "fair": 703.6,
+   "discount": 0.065,
+   "edge_pts": 45.8,
+   "own_iv": 0.126
   },
   {
    "expiry": "2027-01-25",
    "strike": 26950.0,
    "opt": "CE",
-   "dte": 48,
-   "price": 227.6,
-   "vol": 140,
-   "fair": 241.8,
-   "discount": 0.059,
-   "edge_pts": 14.2,
-   "own_iv": 0.131
-  },
-  {
-   "expiry": "2027-01-25",
-   "strike": 26850.0,
-   "opt": "CE",
-   "dte": 48,
-   "price": 255.9,
-   "vol": 137,
-   "fair": 271.6,
-   "discount": 0.058,
-   "edge_pts": 15.7,
-   "own_iv": 0.13
+   "dte": 47,
+   "price": 220.0,
+   "vol": 6,
+   "fair": 235.3,
+   "discount": 0.065,
+   "edge_pts": 15.3,
+   "own_iv": 0.134
   }
  ],
  "blocked": [],
@@ -144,15 +144,15 @@
    "id": 17,
    "side": "call",
    "entry": "2026-12-07",
-   "days": 2,
-   "points": 26.4,
+   "days": 3,
+   "points": 42.3,
    "structure": "calendar",
    "far": {
     "expiry": "2027-01-25",
     "strike": 27150.0,
     "qty": 225,
     "entry": 156.1,
-    "mark": 169.85,
+    "mark": 170.0,
     "exit": null,
     "exit_date": null
    },
@@ -171,7 +171,7 @@
      "strike": 26300.0,
      "qty": 225,
      "entry": 83.9,
-     "mark": 83.9,
+     "mark": 68.25,
      "exit": null,
      "exit_date": null,
      "rolled": true
@@ -332,6 +332,6 @@
   "wins": 9,
   "win_rate": 75.0,
   "realized": 107943.75,
-  "unrealized": 5951.25
+  "unrealized": 9506.25
  }
 }

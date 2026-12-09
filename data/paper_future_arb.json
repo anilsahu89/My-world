@@ -1,5 +1,5 @@
 {
- "updated_at": "08 Dec 2026 20:47 IST",
+ "updated_at": "09 Dec 2026 18:47 IST",
  "desk": "Future Arbitrage",
  "status": "RUNNING",
  "preset": "r1",
@@ -9,55 +9,38 @@
  },
  "situation": [
   {
-   "symbol": "360ONE",
-   "spot": 1249.0,
-   "current": 1237.9,
-   "next": 1237.7,
-   "basis": 11.1,
-   "spread": 0.2,
-   "basis_pct": 0.89,
-   "spread_value": 100,
-   "lot": 500,
-   "vol_curr": 1178,
-   "vol_next": 97,
-   "dte": 21,
+   "symbol": "DIXON",
+   "spot": 12895.0,
+   "current": 12704.0,
+   "next": 12630.0,
+   "basis": 191.0,
+   "spread": 74.0,
+   "basis_pct": 1.48,
+   "spread_value": 3700,
+   "lot": 50,
+   "vol_curr": 19448,
+   "vol_next": 3233,
+   "dte": 20,
    "preset": "R1 relaxed",
-   "preset_pass": false,
-   "verdict": "rejected: basis<1%; nextvol<250 (97)"
+   "preset_pass": true,
+   "verdict": "R1 relaxed pass"
   },
   {
-   "symbol": "LTF",
-   "spot": 268.6,
-   "current": 266.9,
-   "next": 266.5,
-   "basis": 1.7,
-   "spread": 0.4,
-   "basis_pct": 0.63,
-   "spread_value": 900,
-   "lot": 2250,
-   "vol_curr": 3086,
-   "vol_next": 471,
-   "dte": 21,
+   "symbol": "OIL",
+   "spot": 436.0,
+   "current": 434.05,
+   "next": 433.05,
+   "basis": 1.95,
+   "spread": 1.0,
+   "basis_pct": 0.45,
+   "spread_value": 1400,
+   "lot": 1400,
+   "vol_curr": 1046,
+   "vol_next": 214,
+   "dte": 20,
    "preset": "R1 relaxed",
    "preset_pass": false,
-   "verdict": "rejected: basis<10 (1.7); basis<1%"
-  },
-  {
-   "symbol": "VMM",
-   "spot": 88.0,
-   "current": 87.65,
-   "next": 87.41,
-   "basis": 0.35,
-   "spread": 0.24,
-   "basis_pct": 0.4,
-   "spread_value": 1164,
-   "lot": 4850,
-   "vol_curr": 1137,
-   "vol_next": 132,
-   "dte": 21,
-   "preset": "R1 relaxed",
-   "preset_pass": false,
-   "verdict": "rejected: basis<10 (0.3); basis<1%; spread>0.6x-basis"
+   "verdict": "rejected: basis<10 (1.9); basis<1%; nextvol<250 (214)"
   }
  ],
  "open": [],
@@ -76,13 +59,36 @@
   "realized": -2502.5,
   "mtm": 0.0,
   "equity": 97497.5,
-  "entered_today": [],
+  "entered_today": [
+   "Candidate(rank=1, symbol='AMBER', scan_date=datetime.date(2026, 12, 9), spot=6970.0, curr_expiry=datetime.date(2026, 12, 29), next_expiry=datetime.date(2027, 1, 25), curr_future=6889.0, next_future=6865.0, basis=81.0, spread=24.0, basis_spread_ratio=3.375, basis_pct=1.1621233859397417, spread_value=2400.0, lot=100, curr_volume=3392, next_volume=432, days_to_expiry=20)",
+   "Candidate(rank=2, symbol='DIXON', scan_date=datetime.date(2026, 12, 9), spot=12895.0, curr_expiry=datetime.date(2026, 12, 29), next_expiry=datetime.date(2027, 1, 25), curr_future=12704.0, next_future=12630.0, basis=191.0, spread=74.0, basis_spread_ratio=2.581081081081081, basis_pct=1.4811942613416051, spread_value=3700.0, lot=50, curr_volume=19448, next_volume=3233, days_to_expiry=20)"
+  ],
   "kill_switch": false
  },
  "shadow": {
   "rule": "R2 shadow (exploratory): basis>=8 & >=0.4% of spot, spread<=0.8x basis, next-vol>=100, 5-21d to expiry \u00b7 same exits as the real book \u00b7 1 lot \u00b7 max 3 open \u00b7 tracked for rule learning only \u2014 not in the pilot equity",
-  "entered_today": [],
-  "open": [],
+  "entered_today": [
+   "AMBER",
+   "DIXON"
+  ],
+  "open": [
+   {
+    "symbol": "AMBER",
+    "entry_date": "2026-12-09",
+    "basis": 81.0,
+    "spread": 24.0,
+    "last_spread": null,
+    "dte_exp": "2026-12-29"
+   },
+   {
+    "symbol": "DIXON",
+    "entry_date": "2026-12-09",
+    "basis": 191.0,
+    "spread": 74.0,
+    "last_spread": null,
+    "dte_exp": "2026-12-29"
+   }
+  ],
   "closed": [
    {
     "symbol": "DIXON",
@@ -149,7 +155,7 @@
    }
   ],
   "summary": {
-   "open": 0,
+   "open": 2,
    "closed": 7,
    "wins": 4,
    "losses": 3,
@@ -157,5 +163,5 @@
    "pnl": -4990.0
   }
  },
- "bhav_date": "2026-12-08"
+ "bhav_date": "2026-12-09"
 }
