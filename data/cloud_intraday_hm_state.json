@@ -1,6 +1,6 @@
 {
  "version": 1,
- "next_id": 45,
+ "next_id": 46,
  "trades": [
   {
    "id": 1,
@@ -1186,6 +1186,32 @@
    "ltp": 389.3,
    "live_pnl": 63.75,
    "live_pct": 0.66
+  },
+  {
+   "id": 45,
+   "symbol": "SHRIRAMFIN",
+   "side": "SELL",
+   "setup": "IHM-SELL",
+   "signal_date": "2026-12-10",
+   "entry_date": "2026-12-10",
+   "entry_time": "10:20",
+   "entry": 910.85,
+   "qty": 10,
+   "invested": 9108.5,
+   "rsi_entry": 48.6,
+   "sl": 921.59,
+   "tgt": 894.74,
+   "status": "OPEN",
+   "exit_date": "",
+   "exit_time": "",
+   "exit": 0.0,
+   "reason": "",
+   "pnl": 0.0,
+   "htf_weekly": "SELL-MOMENTUM",
+   "htf_daily": "SELL-MOMENTUM",
+   "notes": "HTF SELL-MOMENTUM/SELL-MOMENTUM → 1H IHM-SELL",
+   "ltp": 910.85,
+   "live_pnl": 0.0
   }
  ]
 }

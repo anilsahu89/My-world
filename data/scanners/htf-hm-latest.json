@@ -1,20 +1,55 @@
 {
- "date": "2026-12-09",
- "updated_at": "09 Dec 2026 17:27:22 IST",
+ "date": "2026-12-10",
+ "updated_at": "10 Dec 2026 10:21:13 IST",
  "desk": "Intraday HM",
  "rule": "Intraday HM — HTF bias (weekly+daily) then 1H entry. BUY: weekly&daily BUY → 1H momentum. SELL: weekly&daily SELL → 1H sell-zone. EOD 15:15 · SL 3×1H · 1.5R · RSI86/HM-FLIP. ₹10k · max 5 · max 3/day · NSE-200.",
  "book": {
   "capital": 100000.0,
-  "open": 0,
-  "invested": 0,
+  "open": 1,
+  "invested": 9108.5,
   "realized": -459.31,
   "wins": 17,
   "losses": 27,
   "win_rate": 38.6
  },
- "signals": [],
+ "signals": [
+  {
+   "symbol": "SHRIRAMFIN",
+   "side": "SELL",
+   "weekly": "SELL-MOMENTUM",
+   "daily": "SELL-MOMENTUM",
+   "setup": "IHM-SELL"
+  }
+ ],
  "monthly_watchlist": [],
- "open": [],
+ "open": [
+  {
+   "id": 45,
+   "symbol": "SHRIRAMFIN",
+   "side": "SELL",
+   "setup": "IHM-SELL",
+   "signal_date": "2026-12-10",
+   "entry_date": "2026-12-10",
+   "entry_time": "10:20",
+   "entry": 910.85,
+   "qty": 10,
+   "invested": 9108.5,
+   "rsi_entry": 48.6,
+   "sl": 921.59,
+   "tgt": 894.74,
+   "status": "OPEN",
+   "exit_date": "",
+   "exit_time": "",
+   "exit": 0.0,
+   "reason": "",
+   "pnl": 0.0,
+   "htf_weekly": "SELL-MOMENTUM",
+   "htf_daily": "SELL-MOMENTUM",
+   "notes": "HTF SELL-MOMENTUM/SELL-MOMENTUM → 1H IHM-SELL",
+   "ltp": 910.85,
+   "live_pnl": 0.0
+  }
+ ],
  "closed": [
   {
    "id": 1,
@@ -1202,5 +1237,5 @@
    "live_pct": 0.66
   }
  ],
- "entered_this_run": 0
+ "entered_this_run": 1
 }
