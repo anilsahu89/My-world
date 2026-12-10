@@ -1,5 +1,5 @@
 {
- "updated_at": "10 Dec 2026 09:29:47 IST",
+ "updated_at": "10 Dec 2026 09:33:55 IST",
  "feed": "angel",
  "feed_note": "Angel SmartAPI live feed (cloud, no Mac)",
  "status": "RUNNING",
@@ -23,25 +23,85 @@
   "max_stop_pct": 1.5,
   "max_per_setup": 3
  },
- "vol_blocked": {},
+ "vol_blocked": {
+  "ol": {
+   "low_vol": 43,
+   "no_vol_data": 0
+  },
+  "oh": {
+   "low_vol": 0,
+   "no_vol_data": 0
+  }
+ },
  "trend_blocked": {},
  "vwap_blocked": {},
- "stop_blocked": {},
- "vol_audit": {},
+ "stop_blocked": {
+  "ol": {
+   "MMTC": 4.56,
+   "SYRMA": 3.6,
+   "GRASIM": 3.08,
+   "NCC": 1.59
+  },
+  "oh": {}
+ },
+ "vol_audit": {
+  "ol": {
+   "MMTC": 16.84,
+   "SYRMA": 5.81,
+   "CPPLUS": 4.61,
+   "NCC": 2.62,
+   "GRASIM": 2.4,
+   "JUBLPHARMA": 2.37,
+   "MOTHERSON": 2.25,
+   "ABB": 1.52,
+   "BEL": 1.4,
+   "RKFORGE": 1.34,
+   "TENNIND": 1.31,
+   "APOLLOTYRE": 1.29,
+   "JAINREC": 1.17,
+   "KIRLOSENG": 1.1,
+   "EXIDEIND": 1.0
+  },
+  "oh": {}
+ },
  "engine_errors": [],
  "summary": {
-  "open_count": 0,
+  "open_count": 1,
   "closed_count": 290,
-  "trades_today": 0,
+  "trades_today": 1,
   "today_pnl": 0,
   "realized_total": -2299.32,
   "unrealized": 0,
   "wins": 128,
   "losses": 162,
   "win_rate": 44.1,
-  "days": 46
+  "days": 47
  },
- "open": [],
+ "open": [
+  {
+   "id": 297,
+   "date": "2026-12-10",
+   "setup": "ol",
+   "symbol": "MOTHERSON",
+   "side": "BUY",
+   "qty": 35,
+   "entry_time": "09:33:10",
+   "entry_price": 171.74,
+   "candle_stop": 170.64,
+   "sl_price": 168.93,
+   "exit_time": null,
+   "exit_price": null,
+   "reason": null,
+   "pnl": 0.0,
+   "feed": "angel",
+   "rules": "v3-17nov",
+   "vol_ratio": 2.25,
+   "stop_pct": 0.64,
+   "open_px": 170.72,
+   "ltp": 171.74,
+   "pnl_pct": 0.0
+  }
+ ],
  "closed": [
   {
    "id": 294,
@@ -5381,6 +5441,16 @@
    "wins": 3,
    "losses": 0,
    "pnl": 58.86,
+   "cum": -2299.32
+  },
+  {
+   "date": "2026-12-10",
+   "trades": 1,
+   "ol": 1,
+   "oh": 0,
+   "wins": 0,
+   "losses": 0,
+   "pnl": 0,
    "cum": -2299.32
   }
  ]
