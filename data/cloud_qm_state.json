@@ -1,6 +1,6 @@
 {
  "version": 1,
- "next_id": 35,
+ "next_id": 36,
  "trades": [
   {
    "id": 17,
@@ -40,11 +40,11 @@
    "booked": 0.0,
    "avg_count": 0,
    "trail": false,
-   "sessions": 28,
+   "sessions": 29,
    "exit": null,
    "reason": null,
    "pnl": null,
-   "mark": 1909.0,
+   "mark": 1882.800048828125,
    "note": "BB squeeze rank 5% blast on w bars"
   },
   {
@@ -62,11 +62,11 @@
    "booked": 0.0,
    "avg_count": 0,
    "trail": false,
-   "sessions": 27,
+   "sessions": 28,
    "exit": null,
    "reason": null,
    "pnl": null,
-   "mark": 1766.699951171875,
+   "mark": 1738.800048828125,
    "note": "BB squeeze rank 6% blast on d bars"
   },
   {
@@ -107,11 +107,11 @@
    "booked": 0.0,
    "avg_count": 0,
    "trail": false,
-   "sessions": 26,
+   "sessions": 27,
    "exit": null,
    "reason": null,
    "pnl": null,
-   "mark": 376.29998779296875,
+   "mark": 374.0,
    "note": "BB squeeze rank 0% blast on d bars"
   },
   {
@@ -143,7 +143,7 @@
    "symbol": "ZYDUSLIFE",
    "setup": "QM-BBw",
    "side": "BUY",
-   "status": "OPEN",
+   "status": "CLOSED",
    "ref_close": 1188.1,
    "entry_date": "2026-11-05",
    "qty": 4.0,
@@ -152,12 +152,13 @@
    "booked": 0.0,
    "avg_count": 0,
    "trail": false,
-   "sessions": 25,
-   "exit": null,
-   "reason": null,
-   "pnl": null,
-   "mark": 1230.0,
-   "note": "BB squeeze rank 11% blast on w bars"
+   "sessions": 26,
+   "exit": 1249.0,
+   "reason": "RSI86",
+   "pnl": 181.6,
+   "mark": 1249.0,
+   "note": "BB squeeze rank 11% blast on w bars",
+   "exit_date": "2026-12-10"
   },
   {
    "id": 24,
@@ -243,11 +244,11 @@
    "booked": 0.0,
    "avg_count": 0,
    "trail": false,
-   "sessions": 21,
+   "sessions": 22,
    "exit": null,
    "reason": null,
    "pnl": null,
-   "mark": 1444.0,
+   "mark": 1417.0,
    "note": "RSI9 84 V-turn above rising SMA20"
   },
   {
@@ -334,11 +335,11 @@
    "booked": 0.0,
    "avg_count": 0,
    "trail": false,
-   "sessions": 19,
+   "sessions": 20,
    "exit": null,
    "reason": null,
    "pnl": null,
-   "mark": 1900.0,
+   "mark": 1865.300048828125,
    "note": "BB squeeze rank 15% blast on w bars"
   },
   {
@@ -379,11 +380,11 @@
    "booked": 0.0,
    "avg_count": 0,
    "trail": false,
-   "sessions": 17,
+   "sessions": 18,
    "exit": null,
    "reason": null,
    "pnl": null,
-   "mark": 3295.0,
+   "mark": 3245.699951171875,
    "note": "RSI9 76 V-turn above rising SMA20"
   },
   {
@@ -401,14 +402,36 @@
    "booked": 0.0,
    "avg_count": 0,
    "trail": false,
-   "sessions": 4,
+   "sessions": 5,
    "exit": null,
    "reason": null,
    "pnl": null,
-   "mark": 257.8800048828125,
+   "mark": 256.6700134277344,
    "note": "BB squeeze rank 10% blast on d bars"
+  },
+  {
+   "id": 35,
+   "signal_date": "2026-12-10",
+   "symbol": "FORCEMOT",
+   "setup": "QM-BBw",
+   "side": "BUY",
+   "status": "PENDING",
+   "ref_close": 24215.0,
+   "entry_date": null,
+   "qty": null,
+   "entry": null,
+   "invested": null,
+   "booked": 0.0,
+   "avg_count": 0,
+   "trail": false,
+   "sessions": 0,
+   "exit": null,
+   "reason": null,
+   "pnl": null,
+   "mark": null,
+   "note": "BB squeeze rank 12% blast on w bars"
   }
  ],
- "done_date": "2026-12-09",
+ "done_date": "2026-12-10",
  "circuit_breaker": false
 }
