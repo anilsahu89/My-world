@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "updated_at": "10 Dec 2026 11:31:08 IST",
+ "updated_at": "10 Dec 2026 12:02:28 IST",
  "desk": "Intraday HM",
  "rule": "Intraday HM — HTF bias (weekly+daily) then 1H entry. BUY: weekly&daily BUY → 1H momentum. SELL: weekly&daily SELL → 1H sell-zone. EOD 15:15 · SL 3×1H · 1.5R · RSI86/HM-FLIP. ₹10k · max 5 · max 3/day · NSE-200.",
  "book": {
@@ -60,9 +60,9 @@
    "htf_weekly": "SELL-MOMENTUM",
    "htf_daily": "SELL-MOMENTUM",
    "notes": "HTF SELL-MOMENTUM/SELL-MOMENTUM → 1H IHM-SELL",
-   "ltp": 908.6,
-   "live_pnl": 22.5,
-   "live_pct": 0.25
+   "ltp": 905.25,
+   "live_pnl": 56.0,
+   "live_pct": 0.61
   },
   {
    "id": 46,
@@ -87,9 +87,9 @@
    "htf_weekly": "SELL-MOMENTUM",
    "htf_daily": "SELL-MOMENTUM",
    "notes": "HTF SELL-MOMENTUM/SELL-MOMENTUM → 1H IHM-SELL",
-   "ltp": 542.4,
-   "live_pnl": 17.1,
-   "live_pct": 0.17
+   "ltp": 541.95,
+   "live_pnl": 25.2,
+   "live_pct": 0.26
   },
   {
    "id": 47,
@@ -114,9 +114,9 @@
    "htf_weekly": "BUY-MOMENTUM",
    "htf_daily": "BUY-MOMENTUM",
    "notes": "HTF BUY-MOMENTUM/BUY-MOMENTUM → 1H IHM-BUY",
-   "ltp": 1912.6,
-   "live_pnl": 36.5,
-   "live_pct": 0.38
+   "ltp": 1908.5,
+   "live_pnl": 16.0,
+   "live_pct": 0.17
   }
  ],
  "closed": [
