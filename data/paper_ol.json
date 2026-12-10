@@ -1,5 +1,5 @@
 {
- "updated_at": "10 Dec 2026 09:46:53 IST",
+ "updated_at": "10 Dec 2026 10:19:50 IST",
  "feed": "angel",
  "feed_note": "Angel SmartAPI live feed (cloud, no Mac)",
  "status": "RUNNING",
@@ -69,15 +69,15 @@
  },
  "engine_errors": [],
  "summary": {
-  "open_count": 2,
-  "closed_count": 290,
+  "open_count": 1,
+  "closed_count": 291,
   "trades_today": 2,
-  "today_pnl": 0,
-  "realized_total": -2299.32,
-  "unrealized": -1.85,
+  "today_pnl": -36.85,
+  "realized_total": -2336.17,
+  "unrealized": -2.8,
   "wins": 128,
-  "losses": 162,
-  "win_rate": 44.1,
+  "losses": 163,
+  "win_rate": 44.0,
   "days": 47
  },
  "open": [
@@ -95,15 +95,17 @@
    "exit_time": null,
    "exit_price": null,
    "reason": null,
-   "pnl": -15.05,
+   "pnl": -2.8,
    "feed": "angel",
    "rules": "v3-17nov",
    "vol_ratio": 2.25,
    "stop_pct": 0.64,
    "open_px": 170.72,
-   "ltp": 171.31,
-   "pnl_pct": -0.25
-  },
+   "ltp": 171.66,
+   "pnl_pct": -0.05
+  }
+ ],
+ "closed": [
   {
    "id": 298,
    "date": "2026-12-10",
@@ -115,20 +117,16 @@
    "entry_price": 124.63,
    "candle_stop": 124.07,
    "sl_price": 122.83,
-   "exit_time": null,
-   "exit_price": null,
-   "reason": null,
-   "pnl": 13.2,
+   "exit_time": "10:00:00",
+   "exit_price": 123.96,
+   "reason": "CANDLE-CLOSE",
+   "pnl": -36.85,
    "feed": "angel",
    "rules": "v3-17nov",
    "vol_ratio": 2.88,
    "stop_pct": 0.45,
-   "open_px": 124.07,
-   "ltp": 124.87,
-   "pnl_pct": 0.19
-  }
- ],
- "closed": [
+   "open_px": 124.07
+  },
   {
    "id": 294,
    "date": "2026-12-09",
@@ -5475,9 +5473,9 @@
    "ol": 2,
    "oh": 0,
    "wins": 0,
-   "losses": 0,
-   "pnl": 0,
-   "cum": -2299.32
+   "losses": 1,
+   "pnl": -36.85,
+   "cum": -2336.17
   }
  ]
 }
