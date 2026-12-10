@@ -1,16 +1,16 @@
 {
  "date": "2026-12-10",
- "updated_at": "10 Dec 2026 12:30:02 IST",
+ "updated_at": "10 Dec 2026 13:00:39 IST",
  "desk": "Intraday HM",
  "rule": "Intraday HM — HTF bias (weekly+daily) then 1H entry. BUY: weekly&daily BUY → 1H momentum. SELL: weekly&daily SELL → 1H sell-zone. EOD 15:15 · SL 3×1H · 1.5R · RSI86/HM-FLIP. ₹10k · max 5 · max 3/day · NSE-200.",
  "book": {
   "capital": 100000.0,
-  "open": 3,
-  "invested": 28415.3,
-  "realized": -459.31,
+  "open": 2,
+  "invested": 18888.8,
+  "realized": -520.89,
   "wins": 17,
-  "losses": 27,
-  "win_rate": 38.6
+  "losses": 28,
+  "win_rate": 37.8
  },
  "signals": [
   {
@@ -26,13 +26,6 @@
    "weekly": "SELL-MOMENTUM",
    "daily": "SELL-MOMENTUM",
    "setup": "IHM-SELL"
-  },
-  {
-   "symbol": "AUROPHARMA",
-   "side": "BUY",
-   "weekly": "BUY-MOMENTUM",
-   "daily": "BUY-MOMENTUM",
-   "setup": "IHM-BUY"
   }
  ],
  "monthly_watchlist": [],
@@ -60,9 +53,9 @@
    "htf_weekly": "SELL-MOMENTUM",
    "htf_daily": "SELL-MOMENTUM",
    "notes": "HTF SELL-MOMENTUM/SELL-MOMENTUM → 1H IHM-SELL",
-   "ltp": 904.0,
-   "live_pnl": 68.5,
-   "live_pct": 0.75
+   "ltp": 900.3,
+   "live_pnl": 105.5,
+   "live_pct": 1.16
   },
   {
    "id": 46,
@@ -87,36 +80,9 @@
    "htf_weekly": "SELL-MOMENTUM",
    "htf_daily": "SELL-MOMENTUM",
    "notes": "HTF SELL-MOMENTUM/SELL-MOMENTUM → 1H IHM-SELL",
-   "ltp": 541.6,
-   "live_pnl": 31.5,
-   "live_pct": 0.32
-  },
-  {
-   "id": 47,
-   "symbol": "AUROPHARMA",
-   "side": "BUY",
-   "setup": "IHM-BUY",
-   "signal_date": "2026-12-10",
-   "entry_date": "2026-12-10",
-   "entry_time": "10:31",
-   "entry": 1905.3,
-   "qty": 5,
-   "invested": 9526.5,
-   "rsi_entry": 60.3,
-   "sl": 1884.22,
-   "tgt": 1936.91,
-   "status": "OPEN",
-   "exit_date": "",
-   "exit_time": "",
-   "exit": 0.0,
-   "reason": "",
-   "pnl": 0.0,
-   "htf_weekly": "BUY-MOMENTUM",
-   "htf_daily": "BUY-MOMENTUM",
-   "notes": "HTF BUY-MOMENTUM/BUY-MOMENTUM → 1H IHM-BUY",
-   "ltp": 1903.8,
-   "live_pnl": -7.5,
-   "live_pct": -0.08
+   "ltp": 541.3,
+   "live_pnl": 36.9,
+   "live_pct": 0.38
   }
  ],
  "closed": [
@@ -1304,6 +1270,33 @@
    "ltp": 389.3,
    "live_pnl": 63.75,
    "live_pct": 0.66
+  },
+  {
+   "id": 47,
+   "symbol": "AUROPHARMA",
+   "side": "BUY",
+   "setup": "IHM-BUY",
+   "signal_date": "2026-12-10",
+   "entry_date": "2026-12-10",
+   "entry_time": "10:31",
+   "entry": 1905.3,
+   "qty": 5,
+   "invested": 9526.5,
+   "rsi_entry": 60.3,
+   "sl": 1884.22,
+   "tgt": 1936.91,
+   "status": "CLOSED",
+   "exit_date": "2026-12-10",
+   "exit_time": "13:00",
+   "exit": 1898.7,
+   "reason": "HM-FLIP",
+   "pnl": -61.58,
+   "htf_weekly": "BUY-MOMENTUM",
+   "htf_daily": "BUY-MOMENTUM",
+   "notes": "HTF BUY-MOMENTUM/BUY-MOMENTUM → 1H IHM-BUY",
+   "ltp": 1898.7,
+   "live_pnl": -33.0,
+   "live_pct": -0.35
   }
  ],
  "entered_this_run": 0
