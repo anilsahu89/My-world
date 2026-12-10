@@ -1,5 +1,5 @@
 {
- "updated_at": "10 Dec 2026 09:37:41 IST",
+ "updated_at": "10 Dec 2026 09:41:47 IST",
  "feed": "angel",
  "feed_note": "Angel SmartAPI live feed (cloud, no Mac)",
  "status": "RUNNING",
@@ -37,12 +37,12 @@
  "vwap_blocked": {},
  "stop_blocked": {
   "ol": {
-   "MMTC": 4.7,
-   "SYRMA": 3.6,
-   "GRASIM": 2.84,
+   "MMTC": 3.91,
+   "SYRMA": 3.57,
+   "GRASIM": 2.68,
+   "TENNIND": 2.37,
    "RKFORGE": 2.18,
-   "TENNIND": 2.04,
-   "BEL": 1.96,
+   "BEL": 1.88,
    "NCC": 1.59
   },
   "oh": {}
@@ -56,8 +56,8 @@
    "GRASIM": 2.4,
    "JUBLPHARMA": 2.37,
    "MOTHERSON": 2.25,
+   "BEL": 1.68,
    "TENNIND": 1.66,
-   "BEL": 1.53,
    "ABB": 1.52,
    "RKFORGE": 1.52,
    "APOLLOTYRE": 1.29,
@@ -74,7 +74,7 @@
   "trades_today": 2,
   "today_pnl": 0,
   "realized_total": -2299.32,
-  "unrealized": 12.95,
+  "unrealized": 7.9,
   "wins": 128,
   "losses": 162,
   "win_rate": 44.1,
@@ -95,14 +95,14 @@
    "exit_time": null,
    "exit_price": null,
    "reason": null,
-   "pnl": 12.95,
+   "pnl": -11.9,
    "feed": "angel",
    "rules": "v3-17nov",
    "vol_ratio": 2.25,
    "stop_pct": 0.64,
    "open_px": 170.72,
-   "ltp": 172.11,
-   "pnl_pct": 0.22
+   "ltp": 171.4,
+   "pnl_pct": -0.2
   },
   {
    "id": 298,
@@ -118,14 +118,14 @@
    "exit_time": null,
    "exit_price": null,
    "reason": null,
-   "pnl": 0.0,
+   "pnl": 19.8,
    "feed": "angel",
    "rules": "v3-17nov",
    "vol_ratio": 2.88,
    "stop_pct": 0.45,
    "open_px": 124.07,
-   "ltp": 124.63,
-   "pnl_pct": 0.0
+   "ltp": 124.99,
+   "pnl_pct": 0.29
   }
  ],
  "closed": [
