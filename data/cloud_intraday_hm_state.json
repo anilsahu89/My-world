@@ -1,6 +1,6 @@
 {
  "version": 1,
- "next_id": 50,
+ "next_id": 51,
  "trades": [
   {
    "id": 1,
@@ -1291,8 +1291,9 @@
    "htf_weekly": "SELL-MOMENTUM",
    "htf_daily": "SELL-MOMENTUM",
    "notes": "HTF SELL-MOMENTUM/SELL-MOMENTUM → 1H IHM-SELL",
-   "ltp": 1315.3,
-   "live_pnl": 0.0
+   "ltp": 1318.7,
+   "live_pnl": -23.8,
+   "live_pct": -0.26
   },
   {
    "id": 49,
@@ -1317,7 +1318,34 @@
    "htf_weekly": "BUY-MOMENTUM",
    "htf_daily": "BUY-MOMENTUM",
    "notes": "HTF BUY-MOMENTUM/BUY-MOMENTUM → 1H IHM-BUY",
-   "ltp": 2736.6,
+   "ltp": 2739.0,
+   "live_pnl": 7.2,
+   "live_pct": 0.09
+  },
+  {
+   "id": 50,
+   "symbol": "HINDPETRO",
+   "side": "BUY",
+   "setup": "IHM-BUY",
+   "signal_date": "2026-12-11",
+   "entry_date": "2026-12-11",
+   "entry_time": "11:01",
+   "entry": 390.35,
+   "qty": 25,
+   "invested": 9758.75,
+   "rsi_entry": 64.5,
+   "sl": 384.88,
+   "tgt": 398.56,
+   "status": "OPEN",
+   "exit_date": "",
+   "exit_time": "",
+   "exit": 0.0,
+   "reason": "",
+   "pnl": 0.0,
+   "htf_weekly": "BUY-MOMENTUM",
+   "htf_daily": "BUY-MOMENTUM",
+   "notes": "HTF BUY-MOMENTUM/BUY-MOMENTUM → 1H IHM-BUY",
+   "ltp": 390.35,
    "live_pnl": 0.0
   }
  ]
