@@ -1,5 +1,5 @@
 {
- "updated_at": "11 Dec 2026 09:43:16 IST",
+ "updated_at": "11 Dec 2026 09:45:18 IST",
  "feed": "angel",
  "feed_note": "Angel SmartAPI live feed (cloud, no Mac)",
  "status": "RUNNING",
@@ -37,22 +37,22 @@
  "vwap_blocked": {},
  "stop_blocked": {
   "ol": {
-   "KEC": 2.81,
+   "KEC": 2.26,
    "HINDPETRO": 1.83
   },
   "oh": {}
  },
  "vol_audit": {
   "ol": {
-   "CARBORUNIV": 51.16,
-   "KEC": 9.99,
+   "CARBORUNIV": 51.45,
+   "KEC": 10.19,
    "CHENNPETRO": 6.26,
+   "CRAFTSMAN": 4.89,
    "HINDPETRO": 4.56,
-   "CRAFTSMAN": 3.91,
    "BAYERCROP": 3.23,
    "BAJAJHFL": 1.03,
    "GMRAIRPORT": 0.93,
-   "GLENMARK": 0.85,
+   "GLENMARK": 0.9,
    "URBANCO": 0.83,
    "LEMONTREE": 0.58,
    "DOMS": 0.57,
@@ -69,7 +69,7 @@
   "trades_today": 2,
   "today_pnl": 0,
   "realized_total": -2378.52,
-  "unrealized": -40.0,
+  "unrealized": -68.8,
   "wins": 128,
   "losses": 164,
   "win_rate": 43.8,
@@ -90,14 +90,14 @@
    "exit_time": null,
    "exit_price": null,
    "reason": null,
-   "pnl": -28.0,
+   "pnl": -48.8,
    "feed": "angel",
    "rules": "v3-17nov",
    "vol_ratio": 6.26,
    "stop_pct": 0.98,
    "open_px": 1198.0,
-   "ltp": 1202.8,
-   "pnl_pct": -0.58
+   "ltp": 1197.6,
+   "pnl_pct": -1.01
   },
   {
    "id": 300,
@@ -113,14 +113,14 @@
    "exit_time": null,
    "exit_price": null,
    "reason": null,
-   "pnl": -12.0,
+   "pnl": -20.0,
    "feed": "angel",
    "rules": "v3-17nov",
    "vol_ratio": 4.41,
    "stop_pct": 1.49,
    "open_px": 386.2,
-   "ltp": 390.85,
-   "pnl_pct": -0.31
+   "ltp": 390.05,
+   "pnl_pct": -0.51
   }
  ],
  "closed": [
