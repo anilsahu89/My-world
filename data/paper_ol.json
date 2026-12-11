@@ -1,5 +1,5 @@
 {
- "updated_at": "11 Dec 2026 09:45:18 IST",
+ "updated_at": "11 Dec 2026 10:14:23 IST",
  "feed": "angel",
  "feed_note": "Angel SmartAPI live feed (cloud, no Mac)",
  "status": "RUNNING",
@@ -64,41 +64,18 @@
  },
  "engine_errors": [],
  "summary": {
-  "open_count": 2,
-  "closed_count": 292,
+  "open_count": 1,
+  "closed_count": 293,
   "trades_today": 2,
-  "today_pnl": 0,
-  "realized_total": -2378.52,
-  "unrealized": -68.8,
+  "today_pnl": -95.12,
+  "realized_total": -2473.64,
+  "unrealized": -31.0,
   "wins": 128,
-  "losses": 164,
-  "win_rate": 43.8,
+  "losses": 165,
+  "win_rate": 43.7,
   "days": 48
  },
  "open": [
-  {
-   "id": 299,
-   "date": "2026-12-11",
-   "setup": "ol",
-   "symbol": "CHENNPETRO",
-   "side": "BUY",
-   "qty": 4,
-   "entry_time": "09:31:19",
-   "entry_price": 1209.8,
-   "candle_stop": 1198.0,
-   "sl_price": 1186.02,
-   "exit_time": null,
-   "exit_price": null,
-   "reason": null,
-   "pnl": -48.8,
-   "feed": "angel",
-   "rules": "v3-17nov",
-   "vol_ratio": 6.26,
-   "stop_pct": 0.98,
-   "open_px": 1198.0,
-   "ltp": 1197.6,
-   "pnl_pct": -1.01
-  },
   {
    "id": 300,
    "date": "2026-12-11",
@@ -113,17 +90,38 @@
    "exit_time": null,
    "exit_price": null,
    "reason": null,
-   "pnl": -20.0,
+   "pnl": -31.0,
    "feed": "angel",
    "rules": "v3-17nov",
    "vol_ratio": 4.41,
    "stop_pct": 1.49,
    "open_px": 386.2,
-   "ltp": 390.05,
-   "pnl_pct": -0.51
+   "ltp": 388.95,
+   "pnl_pct": -0.79
   }
  ],
  "closed": [
+  {
+   "id": 299,
+   "date": "2026-12-11",
+   "setup": "ol",
+   "symbol": "CHENNPETRO",
+   "side": "BUY",
+   "qty": 4,
+   "entry_time": "09:31:19",
+   "entry_price": 1209.8,
+   "candle_stop": 1198.0,
+   "sl_price": 1186.02,
+   "exit_time": "10:13:39",
+   "exit_price": 1186.02,
+   "reason": "SL",
+   "pnl": -95.12,
+   "feed": "angel",
+   "rules": "v3-17nov",
+   "vol_ratio": 6.26,
+   "stop_pct": 0.98,
+   "open_px": 1198.0
+  },
   {
    "id": 298,
    "date": "2026-12-10",
@@ -5522,9 +5520,9 @@
    "ol": 2,
    "oh": 0,
    "wins": 0,
-   "losses": 0,
-   "pnl": 0,
-   "cum": -2378.52
+   "losses": 1,
+   "pnl": -95.12,
+   "cum": -2473.64
   }
  ]
 }
