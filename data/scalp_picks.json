@@ -1,5 +1,5 @@
 {
- "updated_at": "11 Dec 2026 14:48:50 IST",
+ "updated_at": "11 Dec 2026 14:52:19 IST",
  "desk": "NIFTY Scalp Monitor",
  "rule": "First-3 Morning Drive + VWAP Station Bounce (15-min, index ATM options, paper \u00b7 premium = delta approx 0.5 \u00d7 75 \u00d7 2 lots) \u00b7 entry 09:50-14:15 \u00b7 +70pt-class targets (1.5R / 2R) \u00b7 tactical VWAP exit \u00b7 re-entry + once-daily reversal \u00b7 square-off 15:20 \u00b7 2-loss day stop",
  "decisions": [
@@ -22,6 +22,16 @@
    "time": "14:48:50",
    "decision": "EXIT",
    "detail": "NIFTY ATM CE TIME-NO1R @ 25906.5 -> +87.5 pts"
+  },
+  {
+   "time": "14:52:18",
+   "decision": "REVERSAL",
+   "detail": "trend flip -> PE @ 25671.1 (half size)"
+  },
+  {
+   "time": "14:52:18",
+   "decision": "EXIT",
+   "detail": "NIFTY ATM PE SL @ 25690.7 -> -19.6 pts"
   }
  ],
  "open": [],
@@ -66,15 +76,36 @@
    "exit_idx": 25906.5,
    "pnl_pts": 87.5,
    "pnl": 6562.5
+  },
+  {
+   "id": 27,
+   "setup": "VWAPBOUNCE",
+   "side": "PE",
+   "symbol": "NIFTY ATM PE",
+   "entry_date": "2026-12-11",
+   "entry_bar": 6,
+   "entry_idx": 25671.1,
+   "stop_idx": 25690.65,
+   "target_idx": 25632.0,
+   "r_multiple": 0.0,
+   "lots": 1,
+   "status": "CLOSED",
+   "structure": "trend-pullback",
+   "reversal": true,
+   "exit_bar": 7,
+   "exit_reason": "SL",
+   "exit_idx": 25690.65,
+   "pnl_pts": -19.6,
+   "pnl": -1466.25
   }
  ],
  "summary": {
   "open": 0,
-  "closed": 2,
+  "closed": 3,
   "wins": 2,
-  "losses": 0,
-  "win_rate": 100.0,
-  "pnl": 18948.75
+  "losses": 1,
+  "win_rate": 66.7,
+  "pnl": 17482.5
  },
  "btc": {
   "rule": "Donchian(24) breakout + 1h EMA50 regime filter \u00b7 15-min Binance BTCUSDT \u00b7 1-year backtest: PF 1.46, 844 trades, +131% net of 0.2% costs \u00b7 both directions \u00b7 chandelier 0.8% / target 2% / stop 0.7% \u00b7 Rs 1L notional per trade",
