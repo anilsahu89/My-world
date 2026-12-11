@@ -1,9 +1,9 @@
 {
- "updated_at": "11 Dec 2026 15:06:18 IST",
+ "updated_at": "12 Dec 2026 03:24:29 IST",
  "feed": "angel",
  "feed_note": "Angel SmartAPI live feed (cloud, no Mac)",
  "status": "RUNNING",
- "today": "2026-12-11",
+ "today": "2026-12-12",
  "strategy": {
   "rule": "first 5-min candle O=L -> BUY / O=H -> SELL (v3 17 Nov: entries 09:30-09:45 only, RVOL >= 1.5, top-3 per setup, candle stop <= 1.5% away), ₹10,000/stock",
   "sl": "primary: 5-min candle CLOSE below opening low (long) / above opening high (short) | backstop: 0.5% beyond day low/high",
@@ -23,51 +23,17 @@
   "max_stop_pct": 1.5,
   "max_per_setup": 3
  },
- "vol_blocked": {
-  "ol": {
-   "low_vol": 24,
-   "no_vol_data": 0
-  },
-  "oh": {
-   "low_vol": 0,
-   "no_vol_data": 0
-  }
- },
+ "vol_blocked": {},
  "trend_blocked": {},
  "vwap_blocked": {},
- "stop_blocked": {
-  "ol": {
-   "KEC": 2.26,
-   "HINDPETRO": 1.83
-  },
-  "oh": {}
- },
- "vol_audit": {
-  "ol": {
-   "CARBORUNIV": 51.45,
-   "KEC": 10.19,
-   "CHENNPETRO": 6.26,
-   "CRAFTSMAN": 4.89,
-   "HINDPETRO": 4.56,
-   "BAYERCROP": 3.23,
-   "BAJAJHFL": 1.03,
-   "GMRAIRPORT": 0.93,
-   "GLENMARK": 0.9,
-   "URBANCO": 0.83,
-   "LEMONTREE": 0.58,
-   "DOMS": 0.57,
-   "IKS": 0.55,
-   "PPLPHARMA": 0.55,
-   "BANKBARODA": 0.42
-  },
-  "oh": {}
- },
+ "stop_blocked": {},
+ "vol_audit": {},
  "engine_errors": [],
  "summary": {
   "open_count": 0,
   "closed_count": 297,
-  "trades_today": 5,
-  "today_pnl": -158.32,
+  "trades_today": 0,
+  "today_pnl": 0,
   "realized_total": -2536.84,
   "unrealized": 0,
   "wins": 130,
