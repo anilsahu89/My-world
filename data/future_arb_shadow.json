@@ -1,43 +1,6 @@
 {
  "version": 1,
- "open": [
-  {
-   "symbol": "AMBER",
-   "entry_date": "2026-12-09",
-   "spot": 6970.0,
-   "curr_expiry": "2026-12-29",
-   "next_expiry": "2027-01-25",
-   "entry_curr": 6889.0,
-   "entry_next": 6865.0,
-   "basis": 81.0,
-   "spread": 24.0,
-   "lot": 100,
-   "preset": "R2 shadow",
-   "last_spot": 6780.0,
-   "last_curr": 6776.0,
-   "last_next": 6754.0,
-   "last_spread": 22.0,
-   "last_date": "2026-12-10"
-  },
-  {
-   "symbol": "DIXON",
-   "entry_date": "2026-12-09",
-   "spot": 12895.0,
-   "curr_expiry": "2026-12-29",
-   "next_expiry": "2027-01-25",
-   "entry_curr": 12704.0,
-   "entry_next": 12630.0,
-   "basis": 191.0,
-   "spread": 74.0,
-   "lot": 50,
-   "preset": "R2 shadow",
-   "last_spot": 12550.0,
-   "last_curr": 12458.0,
-   "last_next": 12382.0,
-   "last_spread": 76.0,
-   "last_date": "2026-12-10"
-  }
- ],
+ "open": [],
  "closed": [
   {
    "symbol": "DIXON",
@@ -101,6 +64,24 @@
    "pnl": -6375.0,
    "basis_at_entry": 13.6,
    "spread_at_entry": 2.4
+  },
+  {
+   "symbol": "AMBER",
+   "entry_date": "2026-12-09",
+   "exit_date": "2026-12-11",
+   "reason": "convergence",
+   "pnl": 150.0,
+   "basis_at_entry": 81.0,
+   "spread_at_entry": 24.0
+  },
+  {
+   "symbol": "DIXON",
+   "entry_date": "2026-12-09",
+   "exit_date": "2026-12-11",
+   "reason": "convergence",
+   "pnl": 0.0,
+   "basis_at_entry": 191.0,
+   "spread_at_entry": 74.0
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
- "updated_at": "10 Dec 2026 18:47 IST",
- "bhav_date": "2026-12-10",
+ "updated_at": "11 Dec 2026 18:49 IST",
+ "bhav_date": "2026-12-11",
  "desk": "NIFTY Long-Term Premium",
  "status": "RUNNING",
  "strategy": {
@@ -11,56 +11,16 @@
   "source": "NK Stock Talk session 2026-10-03; rules doc NK_NIFTY_PREMIUM_RULES.md"
  },
  "levels": {
-  "spot": 25768.0,
-  "weekly_20sma": 24113.7,
-  "near_iv": 0.133,
+  "spot": 25951.8,
+  "weekly_20sma": 24123.8,
+  "near_iv": 0.128,
   "bias": "above 20W-SMA (call side)"
  },
- "board": [
-  {
-   "expiry": "2027-01-25",
-   "strike": 26450.0,
-   "opt": "PE",
-   "dte": 46,
-   "price": 599.0,
-   "vol": 10,
-   "fair": 756.9,
-   "discount": 0.209,
-   "edge_pts": 157.9,
-   "own_iv": 0.085
-  }
+ "board": [],
+ "blocked": [
+  "no discount >= 5% (best 1% of 2 scanned)"
  ],
- "blocked": [],
- "open": [
-  {
-   "id": 18,
-   "side": "put",
-   "entry": "2026-12-10",
-   "days": 1,
-   "points": 0.0,
-   "structure": "calendar",
-   "far": {
-    "expiry": "2027-01-25",
-    "strike": 26450.0,
-    "qty": 225,
-    "entry": 599.0,
-    "mark": 599.0,
-    "exit": null,
-    "exit_date": null
-   },
-   "shorts": [
-    {
-     "expiry": "2026-12-15",
-     "strike": 25500.0,
-     "qty": 225,
-     "entry": 60.05,
-     "mark": 60.05,
-     "exit": null,
-     "exit_date": null
-    }
-   ]
-  }
- ],
+ "open": [],
  "trades": [
   {
    "id": 2,
@@ -209,22 +169,22 @@
    "id": 18,
    "side": "put",
    "entry": "2026-12-10",
-   "exit": null,
-   "reason": null,
-   "points": null,
-   "pnl": null,
+   "exit": "2026-12-11",
+   "reason": "TARGET",
+   "points": 73.5,
+   "pnl": 16548.75,
    "structure": "calendar",
    "discount_at_entry": 0.209
   }
  ],
  "summary": {
   "trades": 14,
-  "closed": 13,
-  "open": 1,
+  "closed": 14,
+  "open": 0,
   "this_month": 3,
-  "wins": 10,
-  "win_rate": 76.9,
-  "realized": 117821.25,
-  "unrealized": 0.0
+  "wins": 11,
+  "win_rate": 78.6,
+  "realized": 134370.0,
+  "unrealized": 0
  }
 }
