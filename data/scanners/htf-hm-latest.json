@@ -1,16 +1,16 @@
 {
  "date": "2026-12-11",
- "updated_at": "11 Dec 2026 11:30:28 IST",
+ "updated_at": "11 Dec 2026 12:02:22 IST",
  "desk": "Intraday HM",
  "rule": "Intraday HM — HTF bias (weekly+daily) then 1H entry. BUY: weekly&daily BUY → 1H momentum. SELL: weekly&daily SELL → 1H sell-zone. EOD 15:15 · SL 3×1H · 1.5R · RSI86/HM-FLIP. ₹10k · max 5 · max 3/day · NSE-200.",
  "book": {
   "capital": 100000.0,
-  "open": 3,
-  "invested": 27175.65,
-  "realized": -423.86,
+  "open": 2,
+  "invested": 18965.85,
+  "realized": -500.54,
   "wins": 19,
-  "losses": 28,
-  "win_rate": 40.4
+  "losses": 29,
+  "win_rate": 39.6
  },
  "signals": [
   {
@@ -19,13 +19,6 @@
    "weekly": "SELL-MOMENTUM",
    "daily": "SELL-MOMENTUM",
    "setup": "IHM-SELL"
-  },
-  {
-   "symbol": "LAURUSLABS",
-   "side": "BUY",
-   "weekly": "BUY-MOMENTUM",
-   "daily": "BUY-MOMENTUM",
-   "setup": "IHM-BUY"
   },
   {
    "symbol": "HINDPETRO",
@@ -60,36 +53,9 @@
    "htf_weekly": "SELL-MOMENTUM",
    "htf_daily": "SELL-MOMENTUM",
    "notes": "HTF SELL-MOMENTUM/SELL-MOMENTUM → 1H IHM-SELL",
-   "ltp": 1312.2,
-   "live_pnl": 21.7,
-   "live_pct": 0.24
-  },
-  {
-   "id": 49,
-   "symbol": "LAURUSLABS",
-   "side": "BUY",
-   "setup": "IHM-BUY",
-   "signal_date": "2026-12-11",
-   "entry_date": "2026-12-11",
-   "entry_time": "10:33",
-   "entry": 2736.6,
-   "qty": 3,
-   "invested": 8209.8,
-   "rsi_entry": 58.4,
-   "sl": 2719.25,
-   "tgt": 2762.62,
-   "status": "OPEN",
-   "exit_date": "",
-   "exit_time": "",
-   "exit": 0.0,
-   "reason": "",
-   "pnl": 0.0,
-   "htf_weekly": "BUY-MOMENTUM",
-   "htf_daily": "BUY-MOMENTUM",
-   "notes": "HTF BUY-MOMENTUM/BUY-MOMENTUM → 1H IHM-BUY",
-   "ltp": 2735.6,
-   "live_pnl": -3.0,
-   "live_pct": -0.04
+   "ltp": 1314.1,
+   "live_pnl": 8.4,
+   "live_pct": 0.09
   },
   {
    "id": 50,
@@ -114,9 +80,9 @@
    "htf_weekly": "BUY-MOMENTUM",
    "htf_daily": "BUY-MOMENTUM",
    "notes": "HTF BUY-MOMENTUM/BUY-MOMENTUM → 1H IHM-BUY",
-   "ltp": 389.95,
-   "live_pnl": -10.0,
-   "live_pct": -0.1
+   "ltp": 388.65,
+   "live_pnl": -42.5,
+   "live_pct": -0.44
   }
  ],
  "closed": [
@@ -1385,6 +1351,33 @@
    "ltp": 1898.7,
    "live_pnl": -33.0,
    "live_pct": -0.35
+  },
+  {
+   "id": 49,
+   "symbol": "LAURUSLABS",
+   "side": "BUY",
+   "setup": "IHM-BUY",
+   "signal_date": "2026-12-11",
+   "entry_date": "2026-12-11",
+   "entry_time": "10:33",
+   "entry": 2736.6,
+   "qty": 3,
+   "invested": 8209.8,
+   "rsi_entry": 58.4,
+   "sl": 2719.25,
+   "tgt": 2762.62,
+   "status": "CLOSED",
+   "exit_date": "2026-12-11",
+   "exit_time": "12:02",
+   "exit": 2719.25,
+   "reason": "SL",
+   "pnl": -76.68,
+   "htf_weekly": "BUY-MOMENTUM",
+   "htf_daily": "BUY-MOMENTUM",
+   "notes": "HTF BUY-MOMENTUM/BUY-MOMENTUM → 1H IHM-BUY",
+   "ltp": 2714.2,
+   "live_pnl": -67.2,
+   "live_pct": -0.82
   }
  ],
  "entered_this_run": 0
