@@ -1,5 +1,5 @@
 {
- "updated_at": "11 Dec 2026 13:27:54 IST",
+ "updated_at": "11 Dec 2026 13:31:25 IST",
  "desk": "NIFTY Scalp Monitor",
  "rule": "First-3 Morning Drive + VWAP Station Bounce (15-min, index ATM options, paper \u00b7 premium = delta approx 0.5 \u00d7 75 \u00d7 2 lots) \u00b7 entry 09:50-14:15 \u00b7 +70pt-class targets (1.5R / 2R) \u00b7 tactical VWAP exit \u00b7 re-entry + once-daily reversal \u00b7 square-off 15:20 \u00b7 2-loss day stop",
  "decisions": [
@@ -38,13 +38,16 @@
  },
  "btc": {
   "rule": "Donchian(24) breakout + 1h EMA50 regime filter \u00b7 15-min Binance BTCUSDT \u00b7 1-year backtest: PF 1.46, 844 trades, +131% net of 0.2% costs \u00b7 both directions \u00b7 chandelier 0.8% / target 2% / stop 0.7% \u00b7 Rs 1L notional per trade",
-  "position": null,
+  "position": {
+   "side": "SHORT",
+   "entry": 46257.21,
+   "entry_ts": "2026-12-11 13:15:00+05:30",
+   "qty_btc": 0.02402,
+   "notional_inr": 100000.0,
+   "status": "OPEN",
+   "opened": "2026-12-11 13:31:25.308176+05:30"
+  },
   "decisions": [
-   {
-    "time": "04 Dec 12:48",
-    "decision": "ENTRY",
-    "detail": "SHORT @ 50969 (notional \u20b91L \u2248 0.0218 BTC)"
-   },
    {
     "time": "04 Dec 14:15",
     "decision": "EXIT",
@@ -239,6 +242,11 @@
     "time": "11 Dec 12:16",
     "decision": "EXIT",
     "detail": "CHANDELIER @ 46885 -> -1.12% (\u20b9-1,123)"
+   },
+   {
+    "time": "11 Dec 13:31",
+    "decision": "ENTRY",
+    "detail": "SHORT @ 46257 (notional \u20b91L \u2248 0.02402 BTC)"
    }
   ],
   "closed": [
@@ -524,7 +532,7 @@
    }
   ],
   "summary": {
-   "open": 0,
+   "open": 1,
    "closed": 60,
    "wins": 16,
    "losses": 44,
