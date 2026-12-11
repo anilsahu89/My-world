@@ -1,7 +1,41 @@
 {
- "date": "2026-12-10",
- "scanned_at": "15:07:28",
+ "date": "2026-12-11",
+ "scanned_at": "12:23:56",
  "rule": "day's first 3 hourly candles same-side, each closing above the previous HIGH -> BUY | SL = candle-1 low - 0.5% | square-off 15:00 | NIFTY-gated | cutoff 13:30",
  "max_trades": 3,
- "signals": []
+ "signals": [
+  {
+   "symbol": "SWIGGY",
+   "drive_pct": 6.11,
+   "qty": 3,
+   "entry": 216.24,
+   "sl": 191.04,
+   "status": "OPEN",
+   "exit": null,
+   "reason": null,
+   "pnl": null
+  },
+  {
+   "symbol": "JUBLPHARMA",
+   "drive_pct": 5.77,
+   "qty": 1,
+   "entry": 1129.6,
+   "sl": 1051.22,
+   "status": "OPEN",
+   "exit": null,
+   "reason": null,
+   "pnl": null
+  },
+  {
+   "symbol": "DATAPATTNS",
+   "drive_pct": 2.13,
+   "qty": 1,
+   "entry": 4746.0,
+   "sl": 4517.3,
+   "status": "OPEN",
+   "exit": null,
+   "reason": null,
+   "pnl": null
+  }
+ ]
 }
