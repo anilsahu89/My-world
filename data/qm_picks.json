@@ -1,6 +1,6 @@
 {
- "date": "2026-12-10",
- "updated_at": "10 Dec 2026 17:28:23 IST",
+ "date": "2026-12-11",
+ "updated_at": "11 Dec 2026 17:29:42 IST",
  "nifty_gate": {
   "hm_buy_state": false,
   "above_sma20": true,
@@ -9,58 +9,58 @@
  "rule": "QM entry families: HM-buy (RSI9>55 V-turn, NIFTY in HM buy state) · 52-week closing high (vol ≥1.5x) · BB Blast squeeze on daily/weekly/monthly (NIFTY > SMA20) · 50-day return must beat NIFTY (RS-50 gate) · NIFTY-500 · ₹5cr turnover · entries capped 2/day by the desk",
  "signals": [
   {
-   "sym": "FORCEMOT",
-   "setup": "QM-BBw",
-   "rsi": 84.3,
-   "note": "BB squeeze rank 12% blast on w bars",
-   "close": 24215.0,
-   "date": "2026-12-10",
-   "rs50": 1.393
+   "sym": "INDIGO",
+   "setup": "QM-BBd",
+   "rsi": 65.6,
+   "note": "BB squeeze rank 0% blast on d bars",
+   "close": 5820.0,
+   "date": "2026-12-11",
+   "rs50": 1.194
   },
   {
-   "sym": "LAURUSLABS",
+   "sym": "JKTYRE",
+   "setup": "QM-BBd",
+   "rsi": 66.5,
+   "note": "BB squeeze rank 9% blast on d bars",
+   "close": 386.55,
+   "date": "2026-12-11",
+   "rs50": 1.144
+  },
+  {
+   "sym": "GLENMARK",
    "setup": "QM-HM",
-   "rsi": 75.9,
+   "rsi": 76.2,
    "note": "RSI9 76 V-turn above rising SMA20",
-   "close": 2740.0,
-   "date": "2026-12-10",
-   "rs50": 1.365
+   "close": 3019.6,
+   "date": "2026-12-11",
+   "rs50": 1.298
   },
   {
-   "sym": "RKFORGE",
-   "setup": "QM-HM",
-   "rsi": 73.7,
-   "note": "RSI9 74 V-turn above rising SMA20",
-   "close": 825.4,
-   "date": "2026-12-10",
-   "rs50": 1.172
-  },
-  {
-   "sym": "ZENTEC",
-   "setup": "QM-52W",
-   "rsi": 79.4,
-   "note": "new 52w closing high 2040.2, vol 2.1x",
-   "close": 2040.2,
-   "date": "2026-12-10",
-   "rs50": 1.213
-  },
-  {
-   "sym": "THELEELA",
-   "setup": "QM-52W",
-   "rsi": 69.1,
-   "note": "new 52w closing high 729.2, vol 1.6x",
-   "close": 729.15,
-   "date": "2026-12-10",
-   "rs50": 1.335
-  },
-  {
-   "sym": "GAIL",
+   "sym": "CRAFTSMAN",
    "setup": "QM-52W",
    "rsi": 83.6,
-   "note": "new 52w closing high 201.4, vol 1.5x",
-   "close": 201.38,
-   "date": "2026-12-10",
-   "rs50": 1.166
+   "note": "new 52w closing high 13606.0, vol 4.6x",
+   "close": 13606.0,
+   "date": "2026-12-11",
+   "rs50": 1.292
+  },
+  {
+   "sym": "INDIGO",
+   "setup": "QM-52W",
+   "rsi": 65.6,
+   "note": "new 52w closing high 5820.0, vol 1.6x",
+   "close": 5820.0,
+   "date": "2026-12-11",
+   "rs50": 1.194
+  },
+  {
+   "sym": "NH",
+   "setup": "QM-52W",
+   "rsi": 79.0,
+   "note": "new 52w closing high 2103.4, vol 2.0x",
+   "close": 2103.4,
+   "date": "2026-12-11",
+   "rs50": 1.156
   }
  ]
 }

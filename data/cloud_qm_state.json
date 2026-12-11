@@ -1,6 +1,6 @@
 {
  "version": 1,
- "next_id": 36,
+ "next_id": 37,
  "trades": [
   {
    "id": 17,
@@ -40,11 +40,11 @@
    "booked": 0.0,
    "avg_count": 0,
    "trail": false,
-   "sessions": 29,
+   "sessions": 30,
    "exit": null,
    "reason": null,
    "pnl": null,
-   "mark": 1882.800048828125,
+   "mark": 1872.5999755859375,
    "note": "BB squeeze rank 5% blast on w bars"
   },
   {
@@ -62,11 +62,11 @@
    "booked": 0.0,
    "avg_count": 0,
    "trail": false,
-   "sessions": 28,
+   "sessions": 29,
    "exit": null,
    "reason": null,
    "pnl": null,
-   "mark": 1738.800048828125,
+   "mark": 1734.4000244140625,
    "note": "BB squeeze rank 6% blast on d bars"
   },
   {
@@ -107,11 +107,11 @@
    "booked": 0.0,
    "avg_count": 0,
    "trail": false,
-   "sessions": 27,
+   "sessions": 28,
    "exit": null,
    "reason": null,
    "pnl": null,
-   "mark": 374.0,
+   "mark": 375.0,
    "note": "BB squeeze rank 0% blast on d bars"
   },
   {
@@ -244,11 +244,11 @@
    "booked": 0.0,
    "avg_count": 0,
    "trail": false,
-   "sessions": 22,
+   "sessions": 23,
    "exit": null,
    "reason": null,
    "pnl": null,
-   "mark": 1417.0,
+   "mark": 1367.800048828125,
    "note": "RSI9 84 V-turn above rising SMA20"
   },
   {
@@ -335,11 +335,11 @@
    "booked": 0.0,
    "avg_count": 0,
    "trail": false,
-   "sessions": 20,
+   "sessions": 21,
    "exit": null,
    "reason": null,
    "pnl": null,
-   "mark": 1865.300048828125,
+   "mark": 1901.199951171875,
    "note": "BB squeeze rank 15% blast on w bars"
   },
   {
@@ -380,11 +380,11 @@
    "booked": 0.0,
    "avg_count": 0,
    "trail": false,
-   "sessions": 18,
+   "sessions": 19,
    "exit": null,
    "reason": null,
    "pnl": null,
-   "mark": 3245.699951171875,
+   "mark": 3225.0,
    "note": "RSI9 76 V-turn above rising SMA20"
   },
   {
@@ -402,11 +402,11 @@
    "booked": 0.0,
    "avg_count": 0,
    "trail": false,
-   "sessions": 5,
+   "sessions": 6,
    "exit": null,
    "reason": null,
    "pnl": null,
-   "mark": 256.6700134277344,
+   "mark": 259.82000732421875,
    "note": "BB squeeze rank 10% blast on d bars"
   },
   {
@@ -415,7 +415,7 @@
    "symbol": "FORCEMOT",
    "setup": "QM-BBw",
    "side": "BUY",
-   "status": "PENDING",
+   "status": "SKIP",
    "ref_close": 24215.0,
    "entry_date": null,
    "qty": null,
@@ -430,8 +430,30 @@
    "pnl": null,
    "mark": null,
    "note": "BB squeeze rank 12% blast on w bars"
+  },
+  {
+   "id": 36,
+   "signal_date": "2026-12-11",
+   "symbol": "INDIGO",
+   "setup": "QM-BBd",
+   "side": "BUY",
+   "status": "PENDING",
+   "ref_close": 5820.0,
+   "entry_date": null,
+   "qty": null,
+   "entry": null,
+   "invested": null,
+   "booked": 0.0,
+   "avg_count": 0,
+   "trail": false,
+   "sessions": 0,
+   "exit": null,
+   "reason": null,
+   "pnl": null,
+   "mark": null,
+   "note": "BB squeeze rank 0% blast on d bars"
   }
  ],
- "done_date": "2026-12-10",
+ "done_date": "2026-12-11",
  "circuit_breaker": false
 }
