@@ -1,56 +1,20 @@
 {
  "date": "2026-12-11",
- "updated_at": "11 Dec 2026 15:02:51 IST",
+ "updated_at": "11 Dec 2026 17:29:44 IST",
  "desk": "Intraday HM",
  "rule": "Intraday HM — HTF bias (weekly+daily) then 1H entry. BUY: weekly&daily BUY → 1H momentum. SELL: weekly&daily SELL → 1H sell-zone. EOD 15:15 · SL 3×1H · 1.5R · RSI86/HM-FLIP. ₹10k · max 5 · max 3/day · NSE-200.",
  "book": {
   "capital": 100000.0,
-  "open": 1,
-  "invested": 9758.75,
-  "realized": -576.46,
-  "wins": 19,
+  "open": 0,
+  "invested": 0,
+  "realized": -519.49,
+  "wins": 20,
   "losses": 30,
-  "win_rate": 38.8
+  "win_rate": 40.0
  },
- "signals": [
-  {
-   "symbol": "HINDPETRO",
-   "side": "BUY",
-   "weekly": "BUY-MOMENTUM",
-   "daily": "BUY-MOMENTUM",
-   "setup": "IHM-BUY"
-  }
- ],
+ "signals": [],
  "monthly_watchlist": [],
- "open": [
-  {
-   "id": 50,
-   "symbol": "HINDPETRO",
-   "side": "BUY",
-   "setup": "IHM-BUY",
-   "signal_date": "2026-12-11",
-   "entry_date": "2026-12-11",
-   "entry_time": "11:01",
-   "entry": 390.35,
-   "qty": 25,
-   "invested": 9758.75,
-   "rsi_entry": 64.5,
-   "sl": 384.88,
-   "tgt": 398.56,
-   "status": "OPEN",
-   "exit_date": "",
-   "exit_time": "",
-   "exit": 0.0,
-   "reason": "",
-   "pnl": 0.0,
-   "htf_weekly": "BUY-MOMENTUM",
-   "htf_daily": "BUY-MOMENTUM",
-   "notes": "HTF BUY-MOMENTUM/BUY-MOMENTUM → 1H IHM-BUY",
-   "ltp": 392.2,
-   "live_pnl": 46.25,
-   "live_pct": 0.47
-  }
- ],
+ "open": [],
  "closed": [
   {
    "id": 1,
@@ -1371,6 +1335,33 @@
    "ltp": 2714.2,
    "live_pnl": -67.2,
    "live_pct": -0.82
+  },
+  {
+   "id": 50,
+   "symbol": "HINDPETRO",
+   "side": "BUY",
+   "setup": "IHM-BUY",
+   "signal_date": "2026-12-11",
+   "entry_date": "2026-12-11",
+   "entry_time": "11:01",
+   "entry": 390.35,
+   "qty": 25,
+   "invested": 9758.75,
+   "rsi_entry": 64.5,
+   "sl": 384.88,
+   "tgt": 398.56,
+   "status": "CLOSED",
+   "exit_date": "2026-12-11",
+   "exit_time": "17:29",
+   "exit": 393.8,
+   "reason": "EOD",
+   "pnl": 56.97,
+   "htf_weekly": "BUY-MOMENTUM",
+   "htf_daily": "BUY-MOMENTUM",
+   "notes": "HTF BUY-MOMENTUM/BUY-MOMENTUM → 1H IHM-BUY",
+   "ltp": 393.8,
+   "live_pnl": 86.25,
+   "live_pct": 0.88
   }
  ],
  "entered_this_run": 0
