@@ -1,6 +1,6 @@
 {
   "strategy": "hm-btc-gold",
-  "scanned_at": "2026-12-12 09:09:51 IST",
+  "scanned_at": "2026-12-12 09:23:48 IST",
   "status": "success",
   "signals": 0,
   "open": [
@@ -1037,14 +1037,14 @@
         "GOLD",
         "weekly",
         "2026-12-11 00:00",
-        38.2,
+        37.8,
         39.0,
-        37.4,
-        -0.9,
-        4.59,
+        37.2,
+        -1.2,
+        4.48,
         ""
       ]
     ]
   },
-  "text_report": "HM BTC/GOLD desk \u2014 Sat 12 Dec 2026 09:09\n\nBTC  1h      2026-12-12 02:00  RSI  63.6 red  51.3 green  63.7 gap   12.4 ang   2.82  (state, not fresh) \u26a0\nBTC  daily   2026-12-10 00:00  RSI  32.3 red  25.2 green  33.7 gap    7.1 ang   1.77  (state, not fresh) \u26a0\nBTC  weekly  2026-12-04 00:00  RSI  17.5 red  48.1 green  21.8 gap  -30.5 ang  -5.48  (state, not fresh)\nGOLD weekly  2026-12-11 00:00  RSI  38.2 red  39.0 green  37.4 gap   -0.9 ang   4.59   \u26a0\n\n  BTC (1h): fast line touched RSI after separation \u2014 exhaustion warning\n  BTC (daily): fast line touched RSI after separation \u2014 exhaustion warning\n  GOLD (weekly): fast line touched RSI after separation \u2014 exhaustion warning\n\nOpen paper positions: 1\n  2026-10-09 00:00 GOLD weekly  GAP-ANGLE-SELL          SHORT @ 4216.3 (25,000)"
+  "text_report": "HM BTC/GOLD desk \u2014 Sat 12 Dec 2026 09:23\n\nBTC  1h      2026-12-12 02:00  RSI  63.6 red  51.3 green  63.7 gap   12.4 ang   2.82  (state, not fresh) \u26a0\nBTC  daily   2026-12-10 00:00  RSI  32.3 red  25.2 green  33.7 gap    7.1 ang   1.77  (state, not fresh) \u26a0\nBTC  weekly  2026-12-04 00:00  RSI  17.5 red  48.1 green  21.8 gap  -30.5 ang  -5.48  (state, not fresh)\nGOLD weekly  2026-12-11 00:00  RSI  37.8 red  39.0 green  37.2 gap   -1.2 ang   4.48   \u26a0\n\n  BTC (1h): fast line touched RSI after separation \u2014 exhaustion warning\n  BTC (daily): fast line touched RSI after separation \u2014 exhaustion warning\n  GOLD (weekly): fast line touched RSI after separation \u2014 exhaustion warning\n\nOpen paper positions: 1\n  2026-10-09 00:00 GOLD weekly  GAP-ANGLE-SELL          SHORT @ 4216.3 (25,000)"
 }
