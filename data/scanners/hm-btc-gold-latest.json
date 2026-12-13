@@ -1,6 +1,6 @@
 {
   "strategy": "hm-btc-gold",
-  "scanned_at": "2026-12-13 10:46:31 IST",
+  "scanned_at": "2026-12-13 11:01:31 IST",
   "status": "success",
   "signals": 1,
   "open": [
@@ -1028,10 +1028,10 @@
         "1h",
         "2026-12-13 04:00",
         63.7,
-        59.8,
+        59.7,
         60.8,
-        3.9,
-        2.88,
+        4.0,
+        2.87,
         "GAP-ANGLE-BUY"
       ],
       [
@@ -1069,5 +1069,5 @@
       ]
     ]
   },
-  "text_report": "HM BTC/GOLD desk \u2014 Sun 13 Dec 2026 10:46\n\nBTC  1h      2026-12-13 04:00  RSI  63.7 red  59.8 green  60.8 gap    3.9 ang   2.88  GAP-ANGLE-BUY\nBTC  daily   2026-12-11 00:00  RSI  32.5 red  25.9 green  33.6 gap    6.6 ang    1.9  \nBTC  weekly  2026-12-11 00:00  RSI  20.9 red  45.4 green  20.8 gap  -24.5 ang  -1.13  (state, not fresh) \u26a0\nGOLD weekly  2026-12-11 00:00  RSI  37.8 red  39.0 green  37.2 gap   -1.2 ang   4.48   \u26a0\n\n  BTC (weekly): fast line touched RSI after separation \u2014 exhaustion warning\n  GOLD (weekly): fast line touched RSI after separation \u2014 exhaustion warning\n\nOpen paper positions: 2\n  2026-10-09 00:00 GOLD weekly  GAP-ANGLE-SELL          SHORT @ 4216.3 (25,000)\n  2026-12-13 04:00 BTC  1h      GAP-ANGLE-BUY           LONG  @ 48091.92 (25,000)"
+  "text_report": "HM BTC/GOLD desk \u2014 Sun 13 Dec 2026 11:01\n\nBTC  1h      2026-12-13 04:00  RSI  63.7 red  59.7 green  60.8 gap    4.0 ang   2.87  GAP-ANGLE-BUY\nBTC  daily   2026-12-11 00:00  RSI  32.5 red  25.9 green  33.6 gap    6.6 ang    1.9  \nBTC  weekly  2026-12-11 00:00  RSI  20.9 red  45.4 green  20.8 gap  -24.5 ang  -1.13  (state, not fresh) \u26a0\nGOLD weekly  2026-12-11 00:00  RSI  37.8 red  39.0 green  37.2 gap   -1.2 ang   4.48   \u26a0\n\n  BTC (weekly): fast line touched RSI after separation \u2014 exhaustion warning\n  GOLD (weekly): fast line touched RSI after separation \u2014 exhaustion warning\n\nOpen paper positions: 2\n  2026-10-09 00:00 GOLD weekly  GAP-ANGLE-SELL          SHORT @ 4216.3 (25,000)\n  2026-12-13 04:00 BTC  1h      GAP-ANGLE-BUY           LONG  @ 48091.92 (25,000)"
 }
