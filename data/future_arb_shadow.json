@@ -1,6 +1,20 @@
 {
  "version": 1,
- "open": [],
+ "open": [
+  {
+   "symbol": "LODHA",
+   "entry_date": "2026-12-14",
+   "spot": 1259.2,
+   "curr_expiry": "2026-12-29",
+   "next_expiry": "2027-01-25",
+   "entry_curr": 1242.8,
+   "entry_next": 1239.1,
+   "basis": 16.4,
+   "spread": 3.7,
+   "lot": 625,
+   "preset": "R2 shadow"
+  }
+ ],
  "closed": [
   {
    "symbol": "DIXON",
