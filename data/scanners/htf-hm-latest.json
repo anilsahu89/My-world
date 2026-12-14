@@ -1,25 +1,18 @@
 {
  "date": "2026-12-14",
- "updated_at": "14 Dec 2026 11:02:25 IST",
+ "updated_at": "14 Dec 2026 11:30:24 IST",
  "desk": "Intraday HM",
  "rule": "Intraday HM — HTF bias (weekly+daily) then 1H entry. BUY: weekly&daily BUY → 1H momentum. SELL: weekly&daily SELL → 1H sell-zone. EOD 15:15 · SL 3×1H · 1.5R · RSI86/HM-FLIP. ₹10k · max 5 · max 3/day · NSE-200.",
  "book": {
   "capital": 100000.0,
-  "open": 3,
-  "invested": 27341.07,
-  "realized": -519.49,
+  "open": 2,
+  "invested": 17367.71,
+  "realized": -611.36,
   "wins": 20,
-  "losses": 30,
-  "win_rate": 40.0
+  "losses": 31,
+  "win_rate": 39.2
  },
  "signals": [
-  {
-   "symbol": "MOTHERSON",
-   "side": "BUY",
-   "weekly": "BUY-MOMENTUM",
-   "daily": "BUY-MOMENTUM",
-   "setup": "IHM-BUY"
-  },
   {
    "symbol": "POLYCAB",
    "side": "SELL",
@@ -37,33 +30,6 @@
  ],
  "monthly_watchlist": [],
  "open": [
-  {
-   "id": 51,
-   "symbol": "MOTHERSON",
-   "side": "BUY",
-   "setup": "IHM-BUY",
-   "signal_date": "2026-12-14",
-   "entry_date": "2026-12-14",
-   "entry_time": "10:20",
-   "entry": 169.04,
-   "qty": 59,
-   "invested": 9973.36,
-   "rsi_entry": 56.8,
-   "sl": 167.86,
-   "tgt": 170.8,
-   "status": "OPEN",
-   "exit_date": "",
-   "exit_time": "",
-   "exit": 0.0,
-   "reason": "",
-   "pnl": 0.0,
-   "htf_weekly": "BUY-MOMENTUM",
-   "htf_daily": "BUY-MOMENTUM",
-   "notes": "HTF BUY-MOMENTUM/BUY-MOMENTUM → 1H IHM-BUY",
-   "ltp": 168.47,
-   "live_pnl": -33.63,
-   "live_pct": -0.34
-  },
   {
    "id": 52,
    "symbol": "POLYCAB",
@@ -87,9 +53,9 @@
    "htf_weekly": "SELL-MOMENTUM",
    "htf_daily": "SELL",
    "notes": "HTF SELL-MOMENTUM/SELL → 1H IHM-SELL",
-   "ltp": 7369.5,
-   "live_pnl": 2.0,
-   "live_pct": 0.03
+   "ltp": 7397.0,
+   "live_pnl": -25.5,
+   "live_pct": -0.35
   },
   {
    "id": 53,
@@ -114,9 +80,9 @@
    "htf_weekly": "SELL-MOMENTUM",
    "htf_daily": "SELL-MOMENTUM",
    "notes": "HTF SELL-MOMENTUM/SELL-MOMENTUM → 1H IHM-SELL",
-   "ltp": 11.6,
-   "live_pnl": 8.61,
-   "live_pct": 0.09
+   "ltp": 11.58,
+   "live_pnl": 25.83,
+   "live_pct": 0.26
   }
  ],
  "closed": [
@@ -1466,6 +1432,33 @@
    "ltp": 393.8,
    "live_pnl": 86.25,
    "live_pct": 0.88
+  },
+  {
+   "id": 51,
+   "symbol": "MOTHERSON",
+   "side": "BUY",
+   "setup": "IHM-BUY",
+   "signal_date": "2026-12-14",
+   "entry_date": "2026-12-14",
+   "entry_time": "10:20",
+   "entry": 169.04,
+   "qty": 59,
+   "invested": 9973.36,
+   "rsi_entry": 56.8,
+   "sl": 167.86,
+   "tgt": 170.8,
+   "status": "CLOSED",
+   "exit_date": "2026-12-14",
+   "exit_time": "11:30",
+   "exit": 167.99,
+   "reason": "HM-FLIP",
+   "pnl": -91.87,
+   "htf_weekly": "BUY-MOMENTUM",
+   "htf_daily": "BUY-MOMENTUM",
+   "notes": "HTF BUY-MOMENTUM/BUY-MOMENTUM → 1H IHM-BUY",
+   "ltp": 167.99,
+   "live_pnl": -61.95,
+   "live_pct": -0.62
   }
  ],
  "entered_this_run": 0

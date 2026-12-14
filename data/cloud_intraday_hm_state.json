@@ -1363,18 +1363,18 @@
    "rsi_entry": 56.8,
    "sl": 167.86,
    "tgt": 170.8,
-   "status": "OPEN",
-   "exit_date": "",
-   "exit_time": "",
-   "exit": 0.0,
-   "reason": "",
-   "pnl": 0.0,
+   "status": "CLOSED",
+   "exit_date": "2026-12-14",
+   "exit_time": "11:30",
+   "exit": 167.99,
+   "reason": "HM-FLIP",
+   "pnl": -91.87,
    "htf_weekly": "BUY-MOMENTUM",
    "htf_daily": "BUY-MOMENTUM",
    "notes": "HTF BUY-MOMENTUM/BUY-MOMENTUM → 1H IHM-BUY",
-   "ltp": 168.47,
-   "live_pnl": -33.63,
-   "live_pct": -0.34
+   "ltp": 167.99,
+   "live_pnl": -61.95,
+   "live_pct": -0.62
   },
   {
    "id": 52,
@@ -1399,9 +1399,9 @@
    "htf_weekly": "SELL-MOMENTUM",
    "htf_daily": "SELL",
    "notes": "HTF SELL-MOMENTUM/SELL → 1H IHM-SELL",
-   "ltp": 7369.5,
-   "live_pnl": 2.0,
-   "live_pct": 0.03
+   "ltp": 7397.0,
+   "live_pnl": -25.5,
+   "live_pct": -0.35
   },
   {
    "id": 53,
@@ -1426,9 +1426,9 @@
    "htf_weekly": "SELL-MOMENTUM",
    "htf_daily": "SELL-MOMENTUM",
    "notes": "HTF SELL-MOMENTUM/SELL-MOMENTUM → 1H IHM-SELL",
-   "ltp": 11.6,
-   "live_pnl": 8.61,
-   "live_pct": 0.09
+   "ltp": 11.58,
+   "live_pnl": 25.83,
+   "live_pct": 0.26
   }
  ]
 }
