@@ -1,6 +1,6 @@
 {
  "version": 1,
- "next_id": 86,
+ "next_id": 87,
  "trades": [
   {
    "session": "2026-09-04",
@@ -1362,6 +1362,22 @@
    "reason": "EOD",
    "pnl": -0.11,
    "status": "CLOSED"
+  },
+  {
+   "id": 86,
+   "session": "2026-12-13",
+   "setup": "ol",
+   "symbol": "GOLD",
+   "side": "BUY",
+   "qty": 0.016,
+   "entry_time": "05:33:28",
+   "entry_price": 3758.8,
+   "sl_price": 3731.25,
+   "exit_time": null,
+   "exit_price": null,
+   "reason": null,
+   "pnl": null,
+   "status": "OPEN"
   }
  ],
  "seeded": true

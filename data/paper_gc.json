@@ -1,8 +1,8 @@
 {
- "updated_at": "14 Dec 2026 05:18:30 IST",
+ "updated_at": "14 Dec 2026 05:33:29 IST",
  "status": "RUNNING",
  "summary": {
-  "open_count": 0,
+  "open_count": 1,
   "closed_count": 85,
   "realized_total": -5.91,
   "unrealized": 0,
@@ -10,7 +10,24 @@
   "losses": 65,
   "win_rate": 23.5
  },
- "open": [],
+ "open": [
+  {
+   "id": 86,
+   "session": "2026-12-13",
+   "setup": "ol",
+   "symbol": "GOLD",
+   "side": "BUY",
+   "qty": 0.016,
+   "entry_time": "05:33:28",
+   "entry_price": 3758.8,
+   "sl_price": 3731.25,
+   "exit_time": null,
+   "exit_price": null,
+   "reason": null,
+   "pnl": 0.0,
+   "ltp": 3758.8
+  }
+ ],
  "closed": [
   {
    "id": 85,
