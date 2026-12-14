@@ -1,6 +1,6 @@
 {
- "date": "2026-12-11",
- "updated_at": "11 Dec 2026 17:29:42 IST",
+ "date": "2026-12-14",
+ "updated_at": "14 Dec 2026 17:27:37 IST",
  "nifty_gate": {
   "hm_buy_state": false,
   "above_sma20": true,
@@ -9,58 +9,130 @@
  "rule": "QM entry families: HM-buy (RSI9>55 V-turn, NIFTY in HM buy state) · 52-week closing high (vol ≥1.5x) · BB Blast squeeze on daily/weekly/monthly (NIFTY > SMA20) · 50-day return must beat NIFTY (RS-50 gate) · NIFTY-500 · ₹5cr turnover · entries capped 2/day by the desk",
  "signals": [
   {
-   "sym": "INDIGO",
+   "sym": "COROMANDEL",
    "setup": "QM-BBd",
-   "rsi": 65.6,
-   "note": "BB squeeze rank 0% blast on d bars",
-   "close": 5820.0,
-   "date": "2026-12-11",
-   "rs50": 1.194
+   "rsi": 68.8,
+   "note": "BB squeeze rank 6% blast on d bars",
+   "close": 2049.5,
+   "date": "2026-12-14",
+   "rs50": 1.143
   },
   {
-   "sym": "JKTYRE",
-   "setup": "QM-BBd",
-   "rsi": 66.5,
-   "note": "BB squeeze rank 9% blast on d bars",
-   "close": 386.55,
-   "date": "2026-12-11",
-   "rs50": 1.144
+   "sym": "KPRMILL",
+   "setup": "QM-BBw",
+   "rsi": 75.8,
+   "note": "BB squeeze rank 9% blast on w bars",
+   "close": 1249.0,
+   "date": "2026-12-14",
+   "rs50": 1.155
   },
   {
-   "sym": "GLENMARK",
+   "sym": "BOSCHLTD",
    "setup": "QM-HM",
-   "rsi": 76.2,
-   "note": "RSI9 76 V-turn above rising SMA20",
-   "close": 3019.6,
-   "date": "2026-12-11",
-   "rs50": 1.298
+   "rsi": 90.2,
+   "note": "RSI9 90 V-turn above rising SMA20",
+   "close": 57700.0,
+   "date": "2026-12-14",
+   "rs50": 1.263
   },
   {
-   "sym": "CRAFTSMAN",
-   "setup": "QM-52W",
-   "rsi": 83.6,
-   "note": "new 52w closing high 13606.0, vol 4.6x",
-   "close": 13606.0,
-   "date": "2026-12-11",
-   "rs50": 1.292
+   "sym": "DIVISLAB",
+   "setup": "QM-HM",
+   "rsi": 79.7,
+   "note": "RSI9 80 V-turn above rising SMA20",
+   "close": 12895.0,
+   "date": "2026-12-14",
+   "rs50": 1.367
   },
   {
-   "sym": "INDIGO",
-   "setup": "QM-52W",
-   "rsi": 65.6,
-   "note": "new 52w closing high 5820.0, vol 1.6x",
-   "close": 5820.0,
-   "date": "2026-12-11",
-   "rs50": 1.194
+   "sym": "PERSISTENT",
+   "setup": "QM-HM",
+   "rsi": 56.7,
+   "note": "RSI9 57 V-turn above rising SMA20",
+   "close": 6375.0,
+   "date": "2026-12-14",
+   "rs50": 1.235
   },
   {
-   "sym": "NH",
+   "sym": "ACUTAAS",
+   "setup": "QM-HM",
+   "rsi": 67.7,
+   "note": "RSI9 68 V-turn above rising SMA20",
+   "close": 4282.0,
+   "date": "2026-12-14",
+   "rs50": 1.296
+  },
+  {
+   "sym": "LAURUSLABS",
+   "setup": "QM-HM",
+   "rsi": 82.2,
+   "note": "RSI9 82 V-turn above rising SMA20",
+   "close": 2775.0,
+   "date": "2026-12-14",
+   "rs50": 1.402
+  },
+  {
+   "sym": "COROMANDEL",
+   "setup": "QM-HM",
+   "rsi": 68.8,
+   "note": "RSI9 69 V-turn above rising SMA20",
+   "close": 2049.5,
+   "date": "2026-12-14",
+   "rs50": 1.143
+  },
+  {
+   "sym": "CYIENT",
+   "setup": "QM-HM",
+   "rsi": 82.1,
+   "note": "RSI9 82 V-turn above rising SMA20",
+   "close": 1477.6,
+   "date": "2026-12-14",
+   "rs50": 1.4
+  },
+  {
+   "sym": "STARHEALTH",
+   "setup": "QM-HM",
+   "rsi": 70.9,
+   "note": "RSI9 71 V-turn above rising SMA20",
+   "close": 614.65,
+   "date": "2026-12-14",
+   "rs50": 1.142
+  },
+  {
+   "sym": "URBANCO",
+   "setup": "QM-HM",
+   "rsi": 67.6,
+   "note": "RSI9 68 V-turn above rising SMA20",
+   "close": 193.96,
+   "date": "2026-12-14",
+   "rs50": 1.185
+  },
+  {
+   "sym": "BOSCHLTD",
    "setup": "QM-52W",
-   "rsi": 79.0,
-   "note": "new 52w closing high 2103.4, vol 2.0x",
-   "close": 2103.4,
-   "date": "2026-12-11",
-   "rs50": 1.156
+   "rsi": 90.2,
+   "note": "new 52w closing high 57700.0, vol 1.6x",
+   "close": 57700.0,
+   "date": "2026-12-14",
+   "rs50": 1.263
+  },
+  {
+   "sym": "MINDACORP",
+   "setup": "QM-52W",
+   "rsi": 74.4,
+   "note": "new 52w closing high 780.6, vol 11.5x",
+   "close": 780.6,
+   "date": "2026-12-14",
+   "rs50": 1.16
+  },
+  {
+   "sym": "ANGELONE",
+   "setup": "QM-52W",
+   "rsi": 70.6,
+   "note": "new 52w closing high 406.0, vol 1.9x",
+   "close": 406.0,
+   "date": "2026-12-14",
+   "rs50": 1.484
   }
  ]
 }
