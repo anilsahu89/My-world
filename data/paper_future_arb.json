@@ -1,5 +1,5 @@
 {
- "updated_at": "14 Dec 2026 19:17 IST",
+ "updated_at": "14 Dec 2026 19:32 IST",
  "desk": "Future Arbitrage",
  "status": "RUNNING",
  "preset": "r1",
@@ -110,23 +110,19 @@
   "realized": -2502.5,
   "mtm": 0.0,
   "equity": 97497.5,
-  "entered_today": [
-   "Candidate(rank=1, symbol='LODHA', scan_date=datetime.date(2026, 12, 14), spot=1259.2, curr_expiry=datetime.date(2026, 12, 29), next_expiry=datetime.date(2027, 1, 25), curr_future=1242.8, next_future=1239.1, basis=16.40000000000009, spread=3.7000000000000455, basis_spread_ratio=4.432432432432402, basis_pct=1.3024142312579488, spread_value=2312.500000000028, lot=625, curr_volume=3415, next_volume=371, days_to_expiry=15)"
-  ],
+  "entered_today": [],
   "kill_switch": false
  },
  "shadow": {
   "rule": "R2 shadow (exploratory): basis>=8 & >=0.4% of spot, spread<=0.8x basis, next-vol>=100, 5-21d to expiry \u00b7 same exits as the real book \u00b7 1 lot \u00b7 max 3 open \u00b7 tracked for rule learning only \u2014 not in the pilot equity",
-  "entered_today": [
-   "LODHA"
-  ],
+  "entered_today": [],
   "open": [
    {
     "symbol": "LODHA",
     "entry_date": "2026-12-14",
     "basis": 16.4,
     "spread": 3.7,
-    "last_spread": null,
+    "last_spread": 3.7,
     "dte_exp": "2026-12-29"
    }
   ],
