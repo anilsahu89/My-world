@@ -1,5 +1,5 @@
 {
- "updated_at": "14 Dec 2026 09:27:24 IST",
+ "updated_at": "14 Dec 2026 09:31:26 IST",
  "feed": "angel",
  "feed_note": "Angel SmartAPI live feed (cloud, no Mac)",
  "status": "RUNNING",
@@ -23,11 +23,42 @@
   "max_stop_pct": 1.5,
   "max_per_setup": 3
  },
- "vol_blocked": {},
+ "vol_blocked": {
+  "ol": {
+   "low_vol": 0,
+   "no_vol_data": 0
+  },
+  "oh": {
+   "low_vol": 25,
+   "no_vol_data": 0
+  }
+ },
  "trend_blocked": {},
- "vwap_blocked": {},
+ "vwap_blocked": {
+  "ol": 0,
+  "oh": 7
+ },
  "stop_blocked": {},
- "vol_audit": {},
+ "vol_audit": {
+  "ol": {},
+  "oh": {
+   "UNIONBANK": 3.17,
+   "SHYAMMETL": 2.35,
+   "IPCALAB": 1.92,
+   "BANKINDIA": 1.79,
+   "JSWINFRA": 1.73,
+   "JKTYRE": 1.58,
+   "INDIANB": 1.57,
+   "CHENNPETRO": 1.56,
+   "WELCORP": 1.51,
+   "UPL": 1.12,
+   "RBLBANK": 1.06,
+   "PNBHOUSING": 0.95,
+   "TRENT": 0.94,
+   "IDBI": 0.93,
+   "TITAN": 0.89
+  }
+ },
  "engine_errors": [],
  "summary": {
   "open_count": 0,
