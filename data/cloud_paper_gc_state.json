@@ -1373,11 +1373,11 @@
    "entry_time": "05:33:28",
    "entry_price": 3758.8,
    "sl_price": 3731.25,
-   "exit_time": null,
-   "exit_price": null,
-   "reason": null,
-   "pnl": null,
-   "status": "OPEN"
+   "exit_time": "07:48:40",
+   "exit_price": 3731.25,
+   "reason": "SL",
+   "pnl": -0.44,
+   "status": "CLOSED"
   },
   {
    "id": 87,
