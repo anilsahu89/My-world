@@ -1,12 +1,12 @@
 {
  "date": "2026-12-14",
- "updated_at": "14 Dec 2026 10:21:28 IST",
+ "updated_at": "14 Dec 2026 10:31:45 IST",
  "desk": "Intraday HM",
  "rule": "Intraday HM — HTF bias (weekly+daily) then 1H entry. BUY: weekly&daily BUY → 1H momentum. SELL: weekly&daily SELL → 1H sell-zone. EOD 15:15 · SL 3×1H · 1.5R · RSI86/HM-FLIP. ₹10k · max 5 · max 3/day · NSE-200.",
  "book": {
   "capital": 100000.0,
-  "open": 1,
-  "invested": 9973.36,
+  "open": 3,
+  "invested": 27341.07,
   "realized": -519.49,
   "wins": 20,
   "losses": 30,
@@ -19,6 +19,20 @@
    "weekly": "BUY-MOMENTUM",
    "daily": "BUY-MOMENTUM",
    "setup": "IHM-BUY"
+  },
+  {
+   "symbol": "POLYCAB",
+   "side": "SELL",
+   "weekly": "SELL-MOMENTUM",
+   "daily": "SELL",
+   "setup": "IHM-SELL"
+  },
+  {
+   "symbol": "IDEA",
+   "side": "SELL",
+   "weekly": "SELL-MOMENTUM",
+   "daily": "SELL-MOMENTUM",
+   "setup": "IHM-SELL"
   }
  ],
  "monthly_watchlist": [],
@@ -46,7 +60,60 @@
    "htf_weekly": "BUY-MOMENTUM",
    "htf_daily": "BUY-MOMENTUM",
    "notes": "HTF BUY-MOMENTUM/BUY-MOMENTUM → 1H IHM-BUY",
-   "ltp": 169.04,
+   "ltp": 168.39,
+   "live_pnl": -38.35,
+   "live_pct": -0.38
+  },
+  {
+   "id": 52,
+   "symbol": "POLYCAB",
+   "side": "SELL",
+   "setup": "IHM-SELL",
+   "signal_date": "2026-12-14",
+   "entry_date": "2026-12-14",
+   "entry_time": "10:30",
+   "entry": 7371.5,
+   "qty": 1,
+   "invested": 7371.5,
+   "rsi_entry": 39.7,
+   "sl": 7479.93,
+   "tgt": 7208.85,
+   "status": "OPEN",
+   "exit_date": "",
+   "exit_time": "",
+   "exit": 0.0,
+   "reason": "",
+   "pnl": 0.0,
+   "htf_weekly": "SELL-MOMENTUM",
+   "htf_daily": "SELL",
+   "notes": "HTF SELL-MOMENTUM/SELL → 1H IHM-SELL",
+   "ltp": 7371.5,
+   "live_pnl": 0.0
+  },
+  {
+   "id": 53,
+   "symbol": "IDEA",
+   "side": "SELL",
+   "setup": "IHM-SELL",
+   "signal_date": "2026-12-14",
+   "entry_date": "2026-12-14",
+   "entry_time": "10:30",
+   "entry": 11.61,
+   "qty": 861,
+   "invested": 9996.21,
+   "rsi_entry": 34.2,
+   "sl": 11.86,
+   "tgt": 11.23,
+   "status": "OPEN",
+   "exit_date": "",
+   "exit_time": "",
+   "exit": 0.0,
+   "reason": "",
+   "pnl": 0.0,
+   "htf_weekly": "SELL-MOMENTUM",
+   "htf_daily": "SELL-MOMENTUM",
+   "notes": "HTF SELL-MOMENTUM/SELL-MOMENTUM → 1H IHM-SELL",
+   "ltp": 11.61,
    "live_pnl": 0.0
   }
  ],
@@ -1399,5 +1466,5 @@
    "live_pct": 0.88
   }
  ],
- "entered_this_run": 1
+ "entered_this_run": 2
 }
