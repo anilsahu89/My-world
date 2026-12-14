@@ -1,6 +1,6 @@
 {
  "version": 1,
- "next_id": 87,
+ "next_id": 88,
  "trades": [
   {
    "session": "2026-09-04",
@@ -1373,6 +1373,22 @@
    "entry_time": "05:33:28",
    "entry_price": 3758.8,
    "sl_price": 3731.25,
+   "exit_time": null,
+   "exit_price": null,
+   "reason": null,
+   "pnl": null,
+   "status": "OPEN"
+  },
+  {
+   "id": 87,
+   "session": "2026-12-14",
+   "setup": "ol",
+   "symbol": "BTC",
+   "side": "BUY",
+   "qty": 0.0013,
+   "entry_time": "05:48:27",
+   "entry_price": 47789.79,
+   "sl_price": 47305.57,
    "exit_time": null,
    "exit_price": null,
    "reason": null,
