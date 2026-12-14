@@ -1,6 +1,6 @@
 {
   "strategy": "hm-btc-gold",
-  "scanned_at": "2026-12-15 03:34:36 IST",
+  "scanned_at": "2026-12-15 03:49:42 IST",
   "status": "success",
   "signals": 1,
   "open": [
@@ -1086,11 +1086,11 @@
         "BTC",
         "1h",
         "2026-12-14 21:00",
-        32.3,
-        35.7,
-        34.9,
-        -3.4,
-        -2.29,
+        32.4,
+        36.0,
+        35.0,
+        -3.5,
+        -2.32,
         "GAP-ANGLE-SELL"
       ],
       [
@@ -1128,5 +1128,5 @@
       ]
     ]
   },
-  "text_report": "HM BTC/GOLD desk \u2014 Tue 15 Dec 2026 03:34\n\nBTC  1h      2026-12-14 21:00  RSI  32.3 red  35.7 green  34.9 gap   -3.4 ang  -2.29  GAP-ANGLE-SELL\nBTC  daily   2026-12-13 00:00  RSI  35.2 red  27.6 green  34.8 gap    7.6 ang   0.98  \nBTC  weekly  2026-12-11 00:00  RSI  20.9 red  45.4 green  20.8 gap  -24.5 ang  -1.13  (state, not fresh) \u26a0\nGOLD weekly  2026-12-11 00:00  RSI  37.8 red  39.0 green  37.2 gap   -1.2 ang   4.48   \u26a0\n\n  BTC (weekly): fast line touched RSI after separation \u2014 exhaustion warning\n  GOLD (weekly): fast line touched RSI after separation \u2014 exhaustion warning\n\nOpen paper positions: 3\n  2026-10-09 00:00 GOLD weekly  GAP-ANGLE-SELL          SHORT @ 4216.3 (25,000)\n  2026-12-14 20:00 BTC  1h      NEW-LOW-TRICK-SHORT     SHORT @ 46469.78 (25,000)\n  2026-12-14 21:00 BTC  1h      GAP-ANGLE-SELL          SHORT @ 46353.53 (25,000)"
+  "text_report": "HM BTC/GOLD desk \u2014 Tue 15 Dec 2026 03:49\n\nBTC  1h      2026-12-14 21:00  RSI  32.4 red  36.0 green  35.0 gap   -3.5 ang  -2.32  GAP-ANGLE-SELL\nBTC  daily   2026-12-13 00:00  RSI  35.2 red  27.6 green  34.8 gap    7.6 ang   0.98  \nBTC  weekly  2026-12-11 00:00  RSI  20.9 red  45.4 green  20.8 gap  -24.5 ang  -1.13  (state, not fresh) \u26a0\nGOLD weekly  2026-12-11 00:00  RSI  37.8 red  39.0 green  37.2 gap   -1.2 ang   4.48   \u26a0\n\n  BTC (weekly): fast line touched RSI after separation \u2014 exhaustion warning\n  GOLD (weekly): fast line touched RSI after separation \u2014 exhaustion warning\n\nOpen paper positions: 3\n  2026-10-09 00:00 GOLD weekly  GAP-ANGLE-SELL          SHORT @ 4216.3 (25,000)\n  2026-12-14 20:00 BTC  1h      NEW-LOW-TRICK-SHORT     SHORT @ 46469.78 (25,000)\n  2026-12-14 21:00 BTC  1h      GAP-ANGLE-SELL          SHORT @ 46353.53 (25,000)"
 }
