@@ -1,6 +1,6 @@
 {
   "strategy": "hm-btc-gold",
-  "scanned_at": "2026-12-15 09:00:16 IST",
+  "scanned_at": "2026-12-16 03:04:49 IST",
   "status": "success",
   "signals": 0,
   "open": [
@@ -12,28 +12,6 @@
       "entry_date": "2026-10-09 00:00",
       "entry_price": 4216.3,
       "stop_ref": 4216.3,
-      "lots": 1.0,
-      "capital": 25000.0
-    },
-    {
-      "asset": "BTC",
-      "frame": "1h",
-      "setup": "NEW-LOW-TRICK-SHORT",
-      "side": "SHORT \u00b7 new-low",
-      "entry_date": "2026-12-14 20:00",
-      "entry_price": 46469.78,
-      "stop_ref": 46469.78,
-      "lots": 1.0,
-      "capital": 25000.0
-    },
-    {
-      "asset": "BTC",
-      "frame": "1h",
-      "setup": "GAP-ANGLE-SELL",
-      "side": "SELL",
-      "entry_date": "2026-12-14 21:00",
-      "entry_price": 46353.53,
-      "stop_ref": 46353.53,
       "lots": 1.0,
       "capital": 25000.0
     }
@@ -1059,14 +1037,38 @@
       "exit_price": 47650.26,
       "exit_reason": "INVALIDATED",
       "pnl_inr": 67.44
+    },
+    {
+      "asset": "BTC",
+      "frame": "1h",
+      "setup": "NEW-LOW-TRICK-SHORT",
+      "side": "SHORT \u00b7 new-low",
+      "entry_date": "2026-12-14 20:00",
+      "entry_price": 46469.78,
+      "exit_date": "2026-12-15 20:00",
+      "exit_price": 45371.0,
+      "exit_reason": "INVALIDATED",
+      "pnl_inr": 516.13
+    },
+    {
+      "asset": "BTC",
+      "frame": "1h",
+      "setup": "GAP-ANGLE-SELL",
+      "side": "SELL",
+      "entry_date": "2026-12-14 21:00",
+      "entry_price": 46353.53,
+      "exit_date": "2026-12-15 20:00",
+      "exit_price": 45371.0,
+      "exit_reason": "TREND-END",
+      "pnl_inr": 454.91
     }
   ],
   "book": {
-    "open": 3,
+    "open": 1,
     "open_pnl_inr": 0.0,
-    "realized_pnl_inr": -2293.95,
-    "net_pnl_inr": -2293.95,
-    "wins": 19,
+    "realized_pnl_inr": -1322.91,
+    "net_pnl_inr": -1322.91,
+    "wins": 21,
     "losses": 66
   },
   "table": {
@@ -1085,23 +1087,23 @@
       [
         "BTC",
         "1h",
-        "2026-12-15 02:00",
-        26.1,
-        32.6,
-        28.5,
-        -6.5,
-        -2.38,
-        "GAP-ANGLE-SELL"
+        "2026-12-15 20:00",
+        52.9,
+        44.7,
+        53.0,
+        8.2,
+        2.97,
+        "GAP-ANGLE-BUY"
       ],
       [
         "BTC",
         "daily",
-        "2026-12-13 00:00",
-        35.2,
-        27.6,
-        34.8,
-        7.6,
-        0.98,
+        "2026-12-14 00:00",
+        30.7,
+        28.0,
+        33.0,
+        2.8,
+        -0.59,
         ""
       ],
       [
@@ -1128,5 +1130,5 @@
       ]
     ]
   },
-  "text_report": "HM BTC/GOLD desk \u2014 Tue 15 Dec 2026 09:00\n\nBTC  1h      2026-12-15 02:00  RSI  26.1 red  32.6 green  28.5 gap   -6.5 ang  -2.38  (state, not fresh)\nBTC  daily   2026-12-13 00:00  RSI  35.2 red  27.6 green  34.8 gap    7.6 ang   0.98  \nBTC  weekly  2026-12-11 00:00  RSI  20.9 red  45.4 green  20.8 gap  -24.5 ang  -1.13  (state, not fresh) \u26a0\nGOLD weekly  2026-12-11 00:00  RSI  37.8 red  39.0 green  37.2 gap   -1.2 ang   4.48   \u26a0\n\n  BTC (weekly): fast line touched RSI after separation \u2014 exhaustion warning\n  GOLD (weekly): fast line touched RSI after separation \u2014 exhaustion warning\n\nOpen paper positions: 3\n  2026-10-09 00:00 GOLD weekly  GAP-ANGLE-SELL          SHORT @ 4216.3 (25,000)\n  2026-12-14 20:00 BTC  1h      NEW-LOW-TRICK-SHORT     SHORT @ 46469.78 (25,000)\n  2026-12-14 21:00 BTC  1h      GAP-ANGLE-SELL          SHORT @ 46353.53 (25,000)"
+  "text_report": "HM BTC/GOLD desk \u2014 Wed 16 Dec 2026 03:04\n\nBTC  1h      2026-12-15 20:00  RSI  52.9 red  44.7 green  53.0 gap    8.2 ang   2.97  (state, not fresh)\nBTC  daily   2026-12-14 00:00  RSI  30.7 red  28.0 green  33.0 gap    2.8 ang  -0.59  \nBTC  weekly  2026-12-11 00:00  RSI  20.9 red  45.4 green  20.8 gap  -24.5 ang  -1.13  (state, not fresh) \u26a0\nGOLD weekly  2026-12-11 00:00  RSI  37.8 red  39.0 green  37.2 gap   -1.2 ang   4.48   \u26a0\n\n  BTC (weekly): fast line touched RSI after separation \u2014 exhaustion warning\n  GOLD (weekly): fast line touched RSI after separation \u2014 exhaustion warning\n\nOpen paper positions: 1\n  2026-10-09 00:00 GOLD weekly  GAP-ANGLE-SELL          SHORT @ 4216.3 (25,000)"
 }
