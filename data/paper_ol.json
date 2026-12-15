@@ -1,5 +1,5 @@
 {
- "updated_at": "15 Dec 2026 09:25:58 IST",
+ "updated_at": "15 Dec 2026 09:32:11 IST",
  "feed": "angel",
  "feed_note": "Angel SmartAPI live feed (cloud, no Mac)",
  "status": "RUNNING",
@@ -23,11 +23,42 @@
   "max_stop_pct": 1.5,
   "max_per_setup": 3
  },
- "vol_blocked": {},
+ "vol_blocked": {
+  "ol": {
+   "low_vol": 0,
+   "no_vol_data": 0
+  },
+  "oh": {
+   "low_vol": 55,
+   "no_vol_data": 0
+  }
+ },
  "trend_blocked": {},
- "vwap_blocked": {},
+ "vwap_blocked": {
+  "ol": 0,
+  "oh": 1
+ },
  "stop_blocked": {},
- "vol_audit": {},
+ "vol_audit": {
+  "ol": {},
+  "oh": {
+   "GAIL": 3.79,
+   "MAPMYINDIA": 2.65,
+   "ENDURANCE": 2.65,
+   "SUPREMEIND": 1.91,
+   "SHREECEM": 1.91,
+   "RITES": 1.88,
+   "MEDANTA": 1.79,
+   "AFFLE": 1.28,
+   "KOTAKBANK": 1.25,
+   "INFY": 1.08,
+   "BSOFT": 1.04,
+   "IOC": 0.96,
+   "ZENSARTECH": 0.88,
+   "CGCL": 0.87,
+   "CYIENT": 0.87
+  }
+ },
  "engine_errors": [],
  "summary": {
   "open_count": 0,
