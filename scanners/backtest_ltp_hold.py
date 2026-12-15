@@ -1,0 +1,160 @@
+#!/usr/bin/env python3
+"""Replay the Long-Term Premium desk (v2 rules) over past NSE bhavcopies with
+different time-stops (hold lengths).
+
+It drives the LIVE engine (cloud_nifty_ltp.run_day) day by day, so entries,
+the hedge wing, the Rs 40 premium floor, rolls, stops, monthly caps and the
+net-of-cost model are exactly what the paper desk runs - only TIME_STOP_DAYS
+changes between variants.  1 lot = 65 qty.
+
+    python scanners/backtest_ltp_hold.py [--start 2026-09-15] [--end 2026-12-15]
+                                         [--holds 4,6,7,8]
+
+Writes data/backtest_ltp_hold.json and data/backtest_ltp_hold.md.
+Caveats (also written into the report): end-of-day prices only (no intraday
+gaps/stops), slippage is an assumption, few trades => wide error bars.
+"""
+from __future__ import annotations
+
+import argparse
+import importlib.util
+import json
+import sys
+import tempfile
+import time
+from datetime import date, datetime, timedelta
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+OUT_JSON = HERE.parent / "data" / "backtest_ltp_hold.json"
+OUT_MD = HERE.parent / "data" / "backtest_ltp_hold.md"
+
+
+def load_engine():
+    spec = importlib.util.spec_from_file_location("ltp", HERE / "cloud_nifty_ltp.py")
+    m = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(m)
+    return m
+
+
+def trading_days(start: date, end: date):
+    d = start
+    while d <= end:
+        if d.weekday() < 5:
+            yield d
+        d += timedelta(days=1)
+
+
+def run_variant(ltp, days, chains, hold: int, tmp: Path):
+    ltp.TIME_STOP_DAYS = hold
+    ltp.STATE_FILE = tmp / f"state_{hold}.json"
+    ltp.SNAPSHOT_FILE = tmp / f"snap_{hold}.json"
+    for f in (ltp.STATE_FILE, ltp.SNAPSHOT_FILE):
+        if f.exists():
+            f.unlink()
+    cur = {"d": None}
+    ltp._now_ist = lambda: datetime(cur["d"].year, cur["d"].month, cur["d"].day, 19, 0)
+    ltp.weekly_20sma = lambda: (None, None)      # bias is display-only, not a trade rule
+    ltp._notify = lambda *a, **k: None
+    ltp.load_bhav = lambda d: chains.get(d, {})
+    for d in days:
+        if d not in chains:
+            continue
+        cur["d"] = d
+        ltp.run_day()
+    return json.loads(ltp.STATE_FILE.read_text())
+
+
+def describe(ltp, state, hold):
+    trades = state["trades"]
+    closed = [t for t in trades if t["status"] == "CLOSED"]
+    rows = []
+    for t in closed:
+        rows.append({
+            "id": t["id"], "side": t["side"], "structure": t.get("structure"),
+            "entry": t["entry_date"], "exit": t["exit_date"],
+            "reason": t["exit_reason"], "sessions_held": t.get("days_seen"),
+            "far": f'{t["far"]["expiry"]} {t["far"]["strike"]:.0f}',
+            "discount": round(t.get("discount_at_entry", 0), 3),
+            "rolls": max(0, len(t["shorts"]) - 1),
+            "points": t.get("points"), "gross": t["pnl"],
+            "costs": ltp.est_costs(t), "net": ltp.net_pnl(t)})
+    opens = [t for t in trades if t["status"] == "OPEN"]
+    open_rows = [{"id": t["id"], "side": t["side"], "entry": t["entry_date"],
+                  "sessions_held": t.get("days_seen"),
+                  "unrealized_points": round(ltp._trade_points(t), 1),
+                  "unrealized_gross": round(ltp._trade_points(t) * t["far"]["qty"], 0)}
+                 for t in opens]
+    s = ltp._summ(closed)
+    reasons = {}
+    for r in rows:
+        reasons[r["reason"]] = reasons.get(r["reason"], 0) + 1
+    s.update(hold=hold, avg_net=round(s["realized"] / len(rows), 0) if rows else 0,
+             avg_points=round(sum(r["points"] for r in rows) / len(rows), 1) if rows else 0,
+             avg_sessions=round(sum(r["sessions_held"] or 0 for r in rows) / len(rows), 1) if rows else 0,
+             exit_reasons=reasons)
+    return {"summary": s, "trades": rows, "open_at_end": open_rows}
+
+
+def write_report(res, meta):
+    L = ["# LTP v2 hold-length backtest", "",
+         f"Window {meta['start']} → {meta['end']} · {meta['days_with_data']} sessions with data "
+         f"({len(meta['missing'])} missing) · 1 lot = 65 qty · net of estimated costs", "",
+         "| Hold (sessions) | Trades | Win % | Gross ₹ | Costs ₹ | **Net ₹** | Net/trade ₹ | PF | Worst ₹ | Max DD ₹ | Avg pts | Exits |",
+         "|---|---|---|---|---|---|---|---|---|---|---|---|"]
+    for h, r in res.items():
+        s = r["summary"]
+        L.append(f"| {h} | {s['closed']} | {s['win_rate']} | {s['realized_gross']:,.0f} | {s['costs']:,.0f} | "
+                 f"**{s['realized']:,.0f}** | {s['avg_net']:,.0f} | {s['profit_factor']} | {s['worst']:,.0f} | "
+                 f"{s['max_drawdown']:,.0f} | {s['avg_points']} | {s['exit_reasons']} |")
+    L += ["", "Per-variant trades are in data/backtest_ltp_hold.json.", "",
+          "Caveats: end-of-day prices only; slippage/costs are the engine's assumptions; "
+          "small sample; the 4-session row is the live v2 setting.", ""]
+    if meta["missing"]:
+        L.append("Missing bhavcopy dates: " + ", ".join(meta["missing"]))
+    OUT_MD.write_text("\n".join(L) + "\n")
+
+
+def main(argv=None, ltp=None, chain_fn=None):
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--start", default="2026-09-15")
+    ap.add_argument("--end", default=date.today().isoformat())
+    ap.add_argument("--holds", default="4,6,7,8")
+    a = ap.parse_args(argv)
+    ltp = ltp or load_engine()
+    start, end = date.fromisoformat(a.start), date.fromisoformat(a.end)
+    days = list(trading_days(start, end))
+    chains, missing = {}, []
+    fetch = chain_fn or ltp.load_bhav
+    for d in days:
+        c = {}
+        for attempt in range(3):
+            c = fetch(d)
+            if c:
+                break
+            time.sleep(1.5)
+        if c:
+            chains[d] = c
+        else:
+            missing.append(d.isoformat())
+    print(f"chains loaded: {len(chains)}/{len(days)}; missing (holidays/blocked): {missing}", flush=True)
+    if len(chains) < 20:
+        print("too few sessions loaded - aborting", flush=True)
+        return 2
+    tmp = Path(tempfile.mkdtemp())
+    res = {}
+    for h in [int(x) for x in a.holds.split(",")]:
+        st = run_variant(ltp, days, chains, h, tmp)
+        res[h] = describe(ltp, st, h)
+        s = res[h]["summary"]
+        print(f"hold {h}: trades {s['closed']} win {s['win_rate']}% net {s['realized']:,.0f} PF {s['profit_factor']}", flush=True)
+    meta = {"start": a.start, "end": a.end, "days_with_data": len(chains), "missing": missing,
+            "lot": ltp.LOT_SIZE, "lots": ltp.LOTS, "generated": datetime.now().isoformat(timespec="seconds")}
+    OUT_JSON.write_text(json.dumps({"meta": meta, "variants": {str(k): v for k, v in res.items()}}, indent=1) + "\n")
+    write_report(res, meta)
+    print(OUT_MD.read_text(), flush=True)
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

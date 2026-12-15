@@ -1,0 +1,50 @@
+name: Backtest LTP hold length
+
+on:
+  workflow_dispatch:
+    inputs:
+      start:
+        description: "Start date (YYYY-MM-DD)"
+        required: false
+        default: "2026-09-15"
+      holds:
+        description: "Time-stops to compare (sessions)"
+        required: false
+        default: "4,6,7,8"
+  push:
+    paths:
+      - ".github/workflows/backtest-ltp-hold.yml"
+
+concurrency:
+  group: backtest-ltp-hold
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  backtest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      TZ: Asia/Kolkata
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Run backtest on NSE bhavcopies
+        run: |
+          python scanners/backtest_ltp_hold.py \
+            --start "${{ inputs.start || '2026-09-15' }}" \
+            --holds "${{ inputs.holds || '4,6,7,8' }}"
+      - name: Commit results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/backtest_ltp_hold.json data/backtest_ltp_hold.md
+          git commit -m "backtest: LTP v2 hold-length results" || exit 0
+          for i in 1 2 3 4 5; do
+            git pull --rebase origin main && git push origin main && break
+            sleep 6
+          done
