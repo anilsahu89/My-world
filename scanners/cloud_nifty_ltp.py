@@ -38,6 +38,15 @@ Discount detector:
   * board >= 12%, trade signal >= 20% (his example was ~40%), premium >= Rs 100,
     moneyness calls 0.90-1.15S / puts 0.85-1.10S, volume >= 5
 
+v2 RULES (15 Dec 2026, after the ledger audit - see trade-reviews): 65-qty lot
+(NSE cut Nifty to 65), 1 lot default; every short weekly is HEDGED with a long
+wing 200 pts further out (same expiry) so the short side has a hard cap; short
+premium floor Rs 40 and net credit floor Rs 25; no short is carried into its
+expiry day (closed/rolled the session before); monthly realized-loss limit
+blocks new entries; every trade is reported NET of estimated brokerage, STT
+(0.15% of sell premium), exchange/GST/stamp and slippage; a ledger-gap check
+flags any missing trade id (trades must never be deleted - v1 history kept).
+
 State:  data/cloud_nifty_ltp_state.json   (done_date, trades, month caps)
 Output: data/paper_nifty_ltp.json         (board + book, portal-shaped)
 Runs:   piggybacked on gc ticks, weekdays, first tick >= 18:45 IST (bhavcopy).
@@ -84,7 +93,22 @@ FAR_MONEYNESS_MAX = 1.05  # far strike within 5% of spot (replay: every
                           # disaster had the far leg 10-13% OTM — a delta-poor
                           # long leg cannot hedge the shorts through a gap)
 MAX_TRADES_MONTH = 10
-QTY = 225                 # 3 lots x 75
+LOT_SIZE = 65             # NSE Nifty lot since 30 Dec 2025 (was 75)
+LOTS = 1                  # v2: 1 lot until the book has 50+ trades (v1 was 3 x 75 = 225)
+QTY = LOT_SIZE * LOTS
+WING_WIDTH = 200.0        # v2: long wing this many pts beyond the short, same expiry
+MIN_SHORT_PREMIUM = 40.0  # v2: Rs - below this the short earns nothing for its gap risk
+MIN_NET_CREDIT = 25.0     # v2: short minus wing, pts
+MIN_SHORT_DTE = 2         # v2: never sell a weekly that expires tomorrow/today
+MONTH_LOSS_LIMIT = -12000.0   # v2: realized NET Rs in a calendar month -> no new entries
+# cost model (paper P&L is reported net of these)
+BROKERAGE = 20.0          # per executed order
+EXCH_FEE = 0.0003553      # NSE options turnover charge on premium
+STT_SELL = 0.0015         # 0.15% of premium on the sell side (from 1 Apr 2026)
+GST = 0.18
+STAMP_BUY = 0.00003
+SLIP_FAR = 4.0            # pts per order on the far option (wide, thin book)
+SLIP_NEAR = 1.0           # pts per order on short/wing weeklies
 R_FREE = 0.065
 IST_WEEKEND = (5, 6)
 
@@ -307,25 +331,37 @@ def discount_board(opts: dict, day, spot, iv):
 # ------------------------------------------------------------- desk core ----
 
 def _near_leg(opts, day, spot, side):
-    """Nearest-weekly short strike per the video rules: call just above spot,
-    put just below. Returns (expiry, strike, price) or None."""
-    expiries = sorted({k[0] for k in opts if 1 <= _dte(k[0], day) <= 8})
+    """Nearest-weekly hedged short per v2 rules. Short call just above spot
+    (put just below), stepping toward ATM only to reach the premium floor;
+    long wing WING_WIDTH further out, same expiry. Returns
+    (expiry, short_k, short_px, wing_k, wing_px) or None."""
+    t = "CE" if side == "call" else "PE"
+    expiries = sorted({k[0] for k in opts if MIN_SHORT_DTE <= _dte(k[0], day) <= 8})
     for exp in expiries:
-        t = "CE" if side == "call" else "PE"
         strikes = sorted({k[1] for k in opts
-                          if k[0] == exp and k[2] == t
-                          and opts[k]["vol"] >= 50})
+                          if k[0] == exp and k[2] == t and opts[k]["vol"] >= 50})
         if not strikes:
             continue
         if side == "call":
-            k = min((s for s in strikes if s >= spot * 1.01), default=None)
+            far_side = [x for x in strikes if x >= spot * 1.01]
+            near_side = sorted((x for x in strikes if spot * 1.003 <= x < spot * 1.01),
+                               reverse=True)
+            order = ([min(far_side)] if far_side else []) + near_side
         else:
-            k = max((s for s in strikes if s <= spot * 0.99), default=None)
-        if k is None:
-            continue
-        row = opts.get((exp, k, t))
-        if row and row["close"] >= 1.0:
-            return exp, k, row["close"]
+            far_side = [x for x in strikes if x <= spot * 0.99]
+            near_side = sorted(x for x in strikes if spot * 0.99 < x <= spot * 0.997)
+            order = ([max(far_side)] if far_side else []) + near_side
+        for k in order:
+            row = opts.get((exp, k, t))
+            if not row or row["close"] < MIN_SHORT_PREMIUM:
+                continue
+            wk = k + WING_WIDTH if side == "call" else k - WING_WIDTH
+            wrow = opts.get((exp, wk, t))
+            if not wrow or wrow["vol"] < 10 or wrow["close"] <= 0:
+                continue
+            if row["close"] - wrow["close"] < MIN_NET_CREDIT:
+                continue
+            return exp, k, row["close"], wk, wrow["close"]
     return None
 
 
@@ -349,7 +385,10 @@ def _trade_points(tr) -> float:
     for s in tr["shorts"]:
         ref = s["exit"] if s.get("exit") is not None else s.get("mark", s["entry"])
         pnl += (s["entry"] - ref) * s["qty"]
-    return pnl / QTY
+    for w in tr.get("wings", []):
+        ref = w["exit"] if w.get("exit") is not None else w.get("mark", w["entry"])
+        pnl += (ref - w["entry"]) * w["qty"]
+    return pnl / far["qty"]          # per-trade qty: v1 trades are 225, v2 are 65
 
 
 def _mark(tr, opts, day):
@@ -358,11 +397,40 @@ def _mark(tr, opts, day):
     key = (far["expiry"], far["strike"], "CE" if tr["side"] == "call" else "PE")
     if key in opts:
         far["mark"] = opts[key]["close"]
-    for s in tr["shorts"]:
+    for s in tr["shorts"] + tr.get("wings", []):
         if s.get("exit") is None:
             k2 = (s["expiry"], s["strike"], "CE" if tr["side"] == "call" else "PE")
             if k2 in opts:
                 s["mark"] = opts[k2]["close"]
+
+
+def _leg_cost(entry, exit_, qty, long_leg, slip):
+    """Estimated frictions for one closed leg (entry + exit orders)."""
+    if exit_ is None:
+        return 0.0
+    buy, sell = (entry, exit_) if long_leg else (exit_, entry)
+    orders = 2 if exit_ > 1 else 1            # a leg that expires ~0 has no exit order
+    turnover = (buy + sell) * qty
+    brk = BROKERAGE * orders
+    exch = EXCH_FEE * turnover
+    return (brk + exch + STT_SELL * sell * qty + GST * (brk + exch)
+            + STAMP_BUY * buy * qty + slip * qty * orders)
+
+
+def est_costs(tr) -> float:
+    """Brokerage + exchange + STT + GST + stamp + slippage for a closed trade.
+    Estimated the same way for v1 and v2 trades so the book is comparable."""
+    far = tr["far"]
+    c = _leg_cost(far["entry"], far.get("exit"), far["qty"], True, SLIP_FAR)
+    for s in tr["shorts"]:
+        c += _leg_cost(s["entry"], s.get("exit"), s["qty"], False, SLIP_NEAR)
+    for w in tr.get("wings", []):
+        c += _leg_cost(w["entry"], w.get("exit"), w["qty"], True, SLIP_NEAR)
+    return round(c, 2)
+
+
+def net_pnl(tr) -> float:
+    return round((tr.get("pnl") or 0) - est_costs(tr), 2)
 
 
 def _close_trade(state, tr, reason, day_iso, spot):
@@ -376,9 +444,16 @@ def _close_trade(state, tr, reason, day_iso, spot):
             s["exit"] = s.get("mark", s["entry"])
             s["exit_date"] = day_iso
         pnl += (s["entry"] - s["exit"]) * s["qty"]
+    for w in tr.get("wings", []):
+        if w.get("exit") is None:
+            w["exit"] = w.get("mark", w["entry"])
+            w["exit_date"] = day_iso
+        pnl += (w["exit"] - w["entry"]) * w["qty"]
     tr.update(status="CLOSED", exit_date=day_iso, exit_reason=reason,
-              exit_spot=spot, pnl=round(pnl, 2),
-              points=round(pnl / QTY, 1))
+              exit_spot=spot, pnl=round(pnl, 2),          # GROSS, as always
+              points=round(pnl / far["qty"], 1))
+    tr["costs"] = est_costs(tr)
+    tr["pnl_net"] = round(pnl - tr["costs"], 2)
     _notify(state, tr, reason)
 
 
@@ -398,14 +473,24 @@ def _notify(state, tr, event):
             if tr.get("shorts"):
                 s0 = tr["shorts"][0]
                 msg += (f"SELL {s0['qty']}×{len(tr['shorts'])} {s0['expiry']} {s0['strike']} @ ₹{s0['entry']:.1f}\n")
+            if tr.get("wings"):
+                w0 = tr["wings"][0]
+                msg += (f"BUY wing {w0['qty']} {w0['expiry']} {w0['strike']} @ ₹{w0['entry']:.1f}\n")
             msg += f"target +{TARGET_PTS:.0f} pts · time-stop {TIME_STOP_DAYS}d · trade #{tr['id']}"
             telegram_notify.notify(msg)
         else:
             telegram_notify.notify(
                 f"{emoji} CLOSE · NIFTY LTP {side} ({event})\n"
-                f"P&L ₹{tr['pnl']:+,.0f} ({tr['points']:+.0f} pts) · trade #{tr['id']}")
+                f"P&L ₹{tr['pnl']:+,.0f} gross / ₹{tr.get('pnl_net', tr['pnl']):+,.0f} net "
+                f"({tr['points']:+.0f} pts) · trade #{tr['id']}")
     except Exception:
         pass
+
+
+def ledger_gaps(state) -> list:
+    """Trade ids 1..next_id-1 that are absent from the ledger (deleted trades)."""
+    have = {t["id"] for t in state["trades"]}
+    return sorted(set(range(1, state.get("next_id", 1))) - have)
 
 
 def publish_blocked(now, state, reason: str) -> None:
@@ -481,11 +566,14 @@ def run_day() -> dict:
         _mark(tr, opts, day)
         pts = _trade_points(tr)
         # shorts that expired today: realize at today's mark
-        for s in tr["shorts"]:
-            if s.get("exit") is None and s["expiry"] <= bhav_date:
+        # v2: never carry a short (or its wing) into its expiry day - close and
+        # roll when expiry is today or tomorrow
+        for s in tr["shorts"] + tr.get("wings", []):
+            if s.get("exit") is None and _dte(s["expiry"], day) <= 1:
                 s["exit"] = s.get("mark", s["entry"])
                 s["exit_date"] = bhav_date
-        live_short = tr["shorts"][-1] if tr.get("shorts") else None
+        live_short = next((s for s in reversed(tr.get("shorts", []))
+                           if s.get("exit") is None), None)
         if tr["days_seen"] >= TIME_STOP_DAYS:
             _close_trade(state, tr, "TIME", bhav_date, spot)
         elif pts >= TARGET_PTS:
@@ -504,11 +592,14 @@ def run_day() -> dict:
             if rolled and spot:
                 leg = _near_leg(opts, day, spot, tr["side"])
                 if leg:
-                    exp, k, px = leg
-                    qty = QTY * SHORT_MULT
+                    exp, k, px, wk, wpx = leg
+                    qty = tr["far"]["qty"] * SHORT_MULT
                     tr["shorts"].append(dict(
                         expiry=exp, strike=k, qty=qty, entry=px,
                         mark=px, exit=None, exit_date=None, rolled=True))
+                    tr.setdefault("wings", []).append(dict(
+                        expiry=exp, strike=wk, qty=qty, entry=wpx,
+                        mark=wpx, exit=None, exit_date=None, rolled=True))
 
     # ---- new entry? (max 1 open, max 4/month; side follows the DISCOUNT —
     # video: both a put spread AND a call ratio were taken the same day in a
@@ -524,8 +615,14 @@ def run_day() -> dict:
         blocked.append("entries paused by owner 6 Nov (28.6% WR, -63k) — gate review pending")
     elif open_trade(trades) is None:
         month = bhav_date[:7]
+        month_net = sum(net_pnl(t) for t in trades
+                        if t.get("status") == "CLOSED"
+                        and str(t.get("exit_date", ""))[:7] == month)
         if _month_count(trades, month) >= MAX_TRADES_MONTH:
             blocked.append(f"month cap ({MAX_TRADES_MONTH}/month)")
+        elif month_net <= MONTH_LOSS_LIMIT:
+            blocked.append(f"monthly loss limit hit (net Rs {month_net:,.0f} <= "
+                           f"Rs {MONTH_LOSS_LIMIT:,.0f}) - no new entries this month")
         elif not spot or not iv:
             blocked.append("spot/IV unavailable")
         else:
@@ -551,25 +648,32 @@ def run_day() -> dict:
                 structure = "far-only" if trending else "calendar"
                 leg = _near_leg(opts, day, spot, want) if structure == "calendar" else None
                 if structure == "calendar" and not leg:
-                    blocked.append("no liquid near-weekly short strike")
+                    blocked.append(f"no hedged weekly short with premium >= Rs "
+                                   f"{MIN_SHORT_PREMIUM:.0f} and net credit >= {MIN_NET_CREDIT:.0f}")
                 else:
                     tr = dict(
                         id=state.get("next_id", 1), side=want,
                         entry_date=bhav_date, days_seen=1, status="OPEN",
                         spot_entry=spot, iv_near_entry=round(iv, 3),
                         discount_at_entry=best["discount"],
-                        structure=structure,
+                        structure=structure, rules="v2", lot_size=LOT_SIZE,
                         far=dict(expiry=best["expiry"], strike=best["strike"],
                                  qty=QTY, entry=best["price"], mark=best["price"],
                                  exit=None, exit_date=None),
                         shorts=([dict(expiry=leg[0], strike=leg[1], qty=QTY * SHORT_MULT,
                                       entry=leg[2], mark=leg[2], exit=None,
                                       exit_date=None)] if leg else []),
+                        wings=([dict(expiry=leg[0], strike=leg[3], qty=QTY,
+                                     entry=leg[4], mark=leg[4], exit=None,
+                                     exit_date=None)] if leg else []),
                         pnl=None, points=None, exit_reason=None)
                     trades.append(tr)
                     state["next_id"] = tr["id"] + 1
                     _notify(state, tr, "OPEN")
 
+    gaps = ledger_gaps(state)
+    if gaps:
+        blocked.append(f"LEDGER GAP: trade ids {gaps} missing - trades must never be deleted")
     state["done_date"] = bhav_date
     write_json(STATE_FILE, state)
     snap = snapshot(state, board, spot, iv, wk_spot, wk20, bias, blocked, bhav_date)
@@ -577,13 +681,35 @@ def run_day() -> dict:
     return snap
 
 
+def _summ(closed):
+    """Win rate / P&L for a set of closed trades, NET of estimated costs."""
+    net = [net_pnl(t) for t in closed]
+    gross = [t.get("pnl") or 0 for t in closed]
+    w = [x for x in net if x > 0]
+    l = [x for x in net if x <= 0]
+    eq = peak = dd = 0.0
+    for x in net:
+        eq += x
+        peak = max(peak, eq)
+        dd = min(dd, eq - peak)
+    return {"closed": len(closed), "wins": len(w),
+            "win_rate": round(100 * len(w) / len(closed), 1) if closed else 0,
+            "realized": round(sum(net), 2),
+            "realized_gross": round(sum(gross), 2),
+            "costs": round(sum(est_costs(t) for t in closed), 2),
+            "profit_factor": round(sum(w) / -sum(l), 2) if l and sum(l) else None,
+            "worst": round(min(net), 2) if net else 0,
+            "max_drawdown": round(dd, 2)}
+
+
 def snapshot(state, board, spot, iv, wk_spot, wk20, bias, blocked, bhav_date):
     trades = state["trades"]
     closed = [t for t in trades if t["status"] == "CLOSED"]
     opens = [t for t in trades if t["status"] == "OPEN"]
-    wins = [t for t in closed if (t.get("pnl") or 0) > 0]
-    realized = round(sum(t.get("pnl") or 0 for t in closed), 2)
-    unreal = round(sum(_trade_points(t) * QTY for t in opens), 2)
+    allsum = _summ(closed)
+    wins = allsum["wins"]
+    realized = allsum["realized"]
+    unreal = round(sum(_trade_points(t) * t["far"]["qty"] for t in opens), 2)
     month = bhav_date[:7]
     return {
         "updated_at": _now_ist().strftime("%d %b %Y %H:%M IST"),
@@ -595,15 +721,16 @@ def snapshot(state, board, spot, iv, wk_spot, wk20, bias, blocked, bhav_date):
                      "(fair value from near-month IV), SELL nearer-weekly premium against it — "
                      "buyer at discount + seller at price. Discounted CALL -> 1:2 ratio "
                      "(profits if market falls OR rises; only fast momentum hurts). "
-                     "Discounted PUT -> spread. Shorts 1:1 (defined risk). "
+                     "Discounted PUT -> spread. Shorts 1:1 and (v2, 15 Dec) HEDGED with a +200-pt long wing, premium >= Rs40, never carried into expiry day. "
                      "S4 regime switch (7 Nov replay): when the NIFTY spot 3-day return "
                      "> +1.5% (trending rally) the desk enters the FAR LEG ONLY — the "
                      "Nov 2-6 -75k came from call calendars re-entered daily into a rally. "
-                     "3 lots (225 qty) per Rs 5L model book."),
+                     "v2: 1 lot of 65 (v1 history: 3 x 75). P&L shown NET of estimated costs."),
             "exits": (f"target +{TARGET_PTS:.0f} pts · time-stop {TIME_STOP_DAYS} trading days · "
                       f"momentum exit on close through the short strike +/-{MOMENTUM_BUFFER:.0f} pt buffer · "
                       "expired shorts rolled to the next weekly (keep selling)"),
-            "caps": f"max {MAX_TRADES_MONTH} trades/month · 1 open structure · signal: discount >= {TRADE_DISCOUNT:.0%}",
+            "caps": (f"max {MAX_TRADES_MONTH} trades/month · 1 open structure · signal: discount >= {TRADE_DISCOUNT:.0%}"
+                     f" · month net-loss limit Rs {-MONTH_LOSS_LIMIT:,.0f}"),
             "cadence": "EOD bhavcopy marks (intraday fills approximated by closes)",
             "source": "NK Stock Talk session 2026-10-03; rules doc NK_NIFTY_PREMIUM_RULES.md",
         },
@@ -617,19 +744,39 @@ def snapshot(state, board, spot, iv, wk_spot, wk20, bias, blocked, bhav_date):
         "open": [{"id": t["id"], "side": t["side"], "entry": t["entry_date"],
                   "days": t["days_seen"], "points": round(_trade_points(t), 1),
                   "structure": t.get("structure", "calendar"),
-                  "far": t["far"], "shorts": t["shorts"]} for t in opens],
+                  "far": t["far"], "shorts": t["shorts"],
+                  "wings": t.get("wings", []), "rules": t.get("rules", "v1")}
+                 for t in opens],
         "trades": [{"id": t["id"], "side": t["side"], "entry": t["entry_date"],
                     "exit": t.get("exit_date"), "reason": t.get("exit_reason"),
-                    "points": t.get("points"), "pnl": t.get("pnl"),
+                    "points": t.get("points"),
+                    "pnl": net_pnl(t) if t["status"] == "CLOSED" else None,
+                    "pnl_gross": t.get("pnl"),
+                    "costs": est_costs(t) if t["status"] == "CLOSED" else None,
+                    "rules": t.get("rules", "v1"),
+                    "qty": t["far"]["qty"],
                     "structure": t.get("structure", "calendar"),
                     "discount_at_entry": t.get("discount_at_entry")}
                    for t in trades[-30:]],
         "summary": {"trades": len(trades), "closed": len(closed),
                     "open": len(opens),
                     "this_month": _month_count(trades, month),
-                    "wins": len(wins),
-                    "win_rate": round(100 * len(wins) / len(closed), 1) if closed else 0,
-                    "realized": realized, "unrealized": unreal},
+                    "wins": wins,
+                    "win_rate": allsum["win_rate"],
+                    "realized": realized, "unrealized": unreal,
+                    "realized_gross": allsum["realized_gross"],
+                    "costs": allsum["costs"],
+                    "profit_factor": allsum["profit_factor"],
+                    "worst": allsum["worst"],
+                    "max_drawdown": allsum["max_drawdown"],
+                    "basis": "NET of estimated brokerage, STT, fees, slippage; "
+                             "all trades ever taken (none deleted)"},
+        "summary_v1": _summ([t for t in closed if t.get("rules", "v1") == "v1"]),
+        "summary_v2": _summ([t for t in closed if t.get("rules") == "v2"]),
+        "ledger_gaps": ledger_gaps(state),
+        "cost_model": {"lot_size": LOT_SIZE, "lots": LOTS, "slip_far_pts": SLIP_FAR,
+                       "slip_near_pts": SLIP_NEAR, "stt_sell": STT_SELL,
+                       "brokerage_per_order": BROKERAGE},
     }
 
 
