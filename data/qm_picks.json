@@ -1,6 +1,6 @@
 {
- "date": "2026-12-14",
- "updated_at": "14 Dec 2026 17:27:37 IST",
+ "date": "2026-12-15",
+ "updated_at": "15 Dec 2026 17:29:01 IST",
  "nifty_gate": {
   "hm_buy_state": false,
   "above_sma20": true,
@@ -9,130 +9,67 @@
  "rule": "QM entry families: HM-buy (RSI9>55 V-turn, NIFTY in HM buy state) · 52-week closing high (vol ≥1.5x) · BB Blast squeeze on daily/weekly/monthly (NIFTY > SMA20) · 50-day return must beat NIFTY (RS-50 gate) · NIFTY-500 · ₹5cr turnover · entries capped 2/day by the desk",
  "signals": [
   {
-   "sym": "COROMANDEL",
-   "setup": "QM-BBd",
-   "rsi": 68.8,
-   "note": "BB squeeze rank 6% blast on d bars",
-   "close": 2049.5,
-   "date": "2026-12-14",
-   "rs50": 1.143
-  },
-  {
-   "sym": "KPRMILL",
-   "setup": "QM-BBw",
-   "rsi": 75.8,
-   "note": "BB squeeze rank 9% blast on w bars",
-   "close": 1249.0,
-   "date": "2026-12-14",
-   "rs50": 1.155
-  },
-  {
-   "sym": "BOSCHLTD",
+   "sym": "LTTS",
    "setup": "QM-HM",
-   "rsi": 90.2,
-   "note": "RSI9 90 V-turn above rising SMA20",
-   "close": 57700.0,
-   "date": "2026-12-14",
-   "rs50": 1.263
+   "rsi": 60.5,
+   "note": "RSI9 61 V-turn above rising SMA20",
+   "close": 4476.1,
+   "date": "2026-12-15",
+   "rs50": 1.386
   },
   {
-   "sym": "DIVISLAB",
+   "sym": "SAILIFE",
    "setup": "QM-HM",
-   "rsi": 79.7,
-   "note": "RSI9 80 V-turn above rising SMA20",
-   "close": 12895.0,
-   "date": "2026-12-14",
-   "rs50": 1.367
+   "rsi": 84.9,
+   "note": "RSI9 85 V-turn above rising SMA20",
+   "close": 2076.3,
+   "date": "2026-12-15",
+   "rs50": 1.362
   },
   {
-   "sym": "PERSISTENT",
+   "sym": "COHANCE",
    "setup": "QM-HM",
-   "rsi": 56.7,
-   "note": "RSI9 57 V-turn above rising SMA20",
-   "close": 6375.0,
-   "date": "2026-12-14",
-   "rs50": 1.235
+   "rsi": 72.5,
+   "note": "RSI9 72 V-turn above rising SMA20",
+   "close": 545.75,
+   "date": "2026-12-15",
+   "rs50": 1.229
   },
   {
-   "sym": "ACUTAAS",
+   "sym": "NYKAA",
    "setup": "QM-HM",
-   "rsi": 67.7,
-   "note": "RSI9 68 V-turn above rising SMA20",
-   "close": 4282.0,
-   "date": "2026-12-14",
-   "rs50": 1.296
+   "rsi": 61.4,
+   "note": "RSI9 61 V-turn above rising SMA20",
+   "close": 376.8,
+   "date": "2026-12-15",
+   "rs50": 1.177
   },
   {
-   "sym": "LAURUSLABS",
-   "setup": "QM-HM",
-   "rsi": 82.2,
-   "note": "RSI9 82 V-turn above rising SMA20",
-   "close": 2775.0,
-   "date": "2026-12-14",
-   "rs50": 1.402
-  },
-  {
-   "sym": "COROMANDEL",
-   "setup": "QM-HM",
-   "rsi": 68.8,
-   "note": "RSI9 69 V-turn above rising SMA20",
-   "close": 2049.5,
-   "date": "2026-12-14",
-   "rs50": 1.143
-  },
-  {
-   "sym": "CYIENT",
-   "setup": "QM-HM",
-   "rsi": 82.1,
-   "note": "RSI9 82 V-turn above rising SMA20",
-   "close": 1477.6,
-   "date": "2026-12-14",
-   "rs50": 1.4
-  },
-  {
-   "sym": "STARHEALTH",
-   "setup": "QM-HM",
-   "rsi": 70.9,
-   "note": "RSI9 71 V-turn above rising SMA20",
-   "close": 614.65,
-   "date": "2026-12-14",
-   "rs50": 1.142
-  },
-  {
-   "sym": "URBANCO",
-   "setup": "QM-HM",
-   "rsi": 67.6,
-   "note": "RSI9 68 V-turn above rising SMA20",
-   "close": 193.96,
-   "date": "2026-12-14",
-   "rs50": 1.185
-  },
-  {
-   "sym": "BOSCHLTD",
+   "sym": "GLENMARK",
    "setup": "QM-52W",
-   "rsi": 90.2,
-   "note": "new 52w closing high 57700.0, vol 1.6x",
-   "close": 57700.0,
-   "date": "2026-12-14",
-   "rs50": 1.263
+   "rsi": 66.6,
+   "note": "new 52w closing high 3083.1, vol 1.6x",
+   "close": 3083.1,
+   "date": "2026-12-15",
+   "rs50": 1.321
+  },
+  {
+   "sym": "RKFORGE",
+   "setup": "QM-52W",
+   "rsi": 87.3,
+   "note": "new 52w closing high 913.7, vol 5.2x",
+   "close": 913.7,
+   "date": "2026-12-15",
+   "rs50": 1.301
   },
   {
    "sym": "MINDACORP",
    "setup": "QM-52W",
-   "rsi": 74.4,
-   "note": "new 52w closing high 780.6, vol 11.5x",
-   "close": 780.6,
-   "date": "2026-12-14",
-   "rs50": 1.16
-  },
-  {
-   "sym": "ANGELONE",
-   "setup": "QM-52W",
-   "rsi": 70.6,
-   "note": "new 52w closing high 406.0, vol 1.9x",
-   "close": 406.0,
-   "date": "2026-12-14",
-   "rs50": 1.484
+   "rsi": 76.1,
+   "note": "new 52w closing high 797.5, vol 3.6x",
+   "close": 797.55,
+   "date": "2026-12-15",
+   "rs50": 1.151
   }
  ]
 }
