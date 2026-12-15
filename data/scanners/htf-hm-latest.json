@@ -1,25 +1,18 @@
 {
  "date": "2026-12-15",
- "updated_at": "15 Dec 2026 11:33:05 IST",
+ "updated_at": "15 Dec 2026 12:00:59 IST",
  "desk": "Intraday HM",
  "rule": "Intraday HM — HTF bias (weekly+daily) then 1H entry. BUY: weekly&daily BUY → 1H momentum. SELL: weekly&daily SELL → 1H sell-zone. EOD 15:15 · SL 3×1H · 1.5R · RSI86/HM-FLIP. ₹10k · max 5 · max 3/day · NSE-200.",
  "book": {
   "capital": 100000.0,
-  "open": 3,
-  "invested": 29145.9,
-  "realized": -381.28,
+  "open": 2,
+  "invested": 19682.4,
+  "realized": -477.02,
   "wins": 21,
-  "losses": 32,
-  "win_rate": 39.6
+  "losses": 33,
+  "win_rate": 38.9
  },
  "signals": [
-  {
-   "symbol": "BAJAJFINSV",
-   "side": "BUY",
-   "weekly": "BUY-MOMENTUM",
-   "daily": "BUY-MOMENTUM",
-   "setup": "IHM-BUY"
-  },
   {
    "symbol": "BIOCON",
    "side": "BUY",
@@ -37,33 +30,6 @@
  ],
  "monthly_watchlist": [],
  "open": [
-  {
-   "id": 54,
-   "symbol": "BAJAJFINSV",
-   "side": "BUY",
-   "setup": "IHM-BUY",
-   "signal_date": "2026-12-15",
-   "entry_date": "2026-12-15",
-   "entry_time": "10:19",
-   "entry": 1892.7,
-   "qty": 5,
-   "invested": 9463.5,
-   "rsi_entry": 68.0,
-   "sl": 1879.23,
-   "tgt": 1912.9,
-   "status": "OPEN",
-   "exit_date": "",
-   "exit_time": "",
-   "exit": 0.0,
-   "reason": "",
-   "pnl": 0.0,
-   "htf_weekly": "BUY-MOMENTUM",
-   "htf_daily": "BUY-MOMENTUM",
-   "notes": "HTF BUY-MOMENTUM/BUY-MOMENTUM → 1H IHM-BUY",
-   "ltp": 1886.2,
-   "live_pnl": -32.5,
-   "live_pct": -0.34
-  },
   {
    "id": 55,
    "symbol": "BIOCON",
@@ -114,9 +80,9 @@
    "htf_weekly": "BUY-MOMENTUM",
    "htf_daily": "BUY-MOMENTUM",
    "notes": "HTF BUY-MOMENTUM/BUY-MOMENTUM → 1H IHM-BUY",
-   "ltp": 407.45,
-   "live_pnl": 20.4,
-   "live_pct": 0.21
+   "ltp": 407.7,
+   "live_pnl": 26.4,
+   "live_pct": 0.27
   }
  ],
  "closed": [
@@ -1547,6 +1513,33 @@
    "ltp": 11.21,
    "live_pnl": 344.4,
    "live_pct": 3.45
+  },
+  {
+   "id": 54,
+   "symbol": "BAJAJFINSV",
+   "side": "BUY",
+   "setup": "IHM-BUY",
+   "signal_date": "2026-12-15",
+   "entry_date": "2026-12-15",
+   "entry_time": "10:19",
+   "entry": 1892.7,
+   "qty": 5,
+   "invested": 9463.5,
+   "rsi_entry": 68.0,
+   "sl": 1879.23,
+   "tgt": 1912.9,
+   "status": "CLOSED",
+   "exit_date": "2026-12-15",
+   "exit_time": "12:00",
+   "exit": 1879.23,
+   "reason": "SL",
+   "pnl": -95.74,
+   "htf_weekly": "BUY-MOMENTUM",
+   "htf_daily": "BUY-MOMENTUM",
+   "notes": "HTF BUY-MOMENTUM/BUY-MOMENTUM → 1H IHM-BUY",
+   "ltp": 1879.9,
+   "live_pnl": -64.0,
+   "live_pct": -0.68
   }
  ],
  "entered_this_run": 0
