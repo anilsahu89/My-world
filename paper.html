@@ -1335,14 +1335,14 @@ main h3 .collapse-btn {
   <div style="margin-top:1.5rem;border:1px solid rgba(79,195,247,0.35);border-radius:8px;padding:1rem">
     <strong style="color:#4fc3f7">⚡ NIFTY Option — take a CE/PE paper trade</strong>
     <div class="muted" style="font-size:0.78rem;margin-top:0.2rem">
-      premiums come from the chain the theta/mill scans cache daily — always check/edit before confirming · lot = 75 · SELL = you receive the premium (profit when it decays)
+      premiums come from the chain the theta/mill scans cache daily — always check/edit before confirming · lot = 65 (trades already saved keep their lot) · SELL = you receive the premium (profit when it decays)
     </div>
     <div style="display:flex;gap:12px;flex-wrap:wrap;align-items:flex-end;margin-top:0.8rem">
       <label style="font-size:0.8rem">Expiry<br><input id="optExpiry" type="date" style="min-width:130px"></label>
       <label style="font-size:0.8rem">Type<br><select id="optType"><option value="CE">CE</option><option value="PE">PE</option></select></label>
       <label style="font-size:0.8rem">Strike<br><input id="optStrike" type="number" step="50" min="50" list="optStrikeList" style="width:110px"><datalist id="optStrikeList"></datalist></label>
       <label style="font-size:0.8rem">Side<br><select id="optSide"><option value="BUY">BUY</option><option value="SELL">SELL</option></select></label>
-      <label style="font-size:0.8rem">Lots (75)<br><input id="optLots" type="number" value="1" min="1" max="10" style="width:70px"></label>
+      <label style="font-size:0.8rem">Lots (65)<br><input id="optLots" type="number" value="1" min="1" max="10" style="width:70px"></label>
       <label style="font-size:0.8rem">Premium ₹<br><input id="optPrem" type="number" step="0.05" min="0.05" style="width:95px"></label>
       <button class="btn btn-primary" id="optTake">➕ Take option</button>
       <span class="muted" id="optNote" style="font-size:0.78rem">loading chain…</span>
@@ -1868,7 +1868,7 @@ document.getElementById('closeModal').addEventListener('click', function(e) {
                   var orows = open.map(function (t) {
         var lp = Number(t.live_pnl);
         return { when: t.entry_date, sym: "NIFTY " + t.expiry,
-          kind: "SELL", side: "SELL", qty: 75,
+          kind: "SELL", side: "SELL", qty: (String(t.entry_date || "") >= "2026-12-15" ? 65 : 75),
           entry: t.net_credit, mark: t.mark_credit,
           pnl: (t.live_pnl != null && isFinite(lp)) ? lp : null };
       });
@@ -3283,7 +3283,7 @@ document.getElementById('closeModal').addEventListener('click', function(e) {
     var lots = parseInt(document.getElementById("optLots").value, 10) || 1;
     var prem = parseFloat(document.getElementById("optPrem").value);
     if (!exp || !k || !(prem > 0)) { alert("Pick expiry/strike and set a premium."); return; }
-    var qty = lots * 75;
+    var qty = lots * 65;
     var sym = "NIFTY " + exp.replace(/-/g, "").slice(2) + " " + k + typ +
               (side === "SELL" ? " (S)" : "");
     if (!confirm("Take " + side + " " + sym + " · " + lots + " lot(s) = " + qty +

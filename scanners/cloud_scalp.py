@@ -25,7 +25,7 @@ pre-authorized in the plan, evaluated on every completed 15-min bar):
                          2 losing trades = day done · 1 open structure
 
 Premium model (paper): ATM option P&L approximated as
-  index_points x 0.5 (ATM delta) x 75 (lot) x lots   — theta ignored for
+  index_points x 0.5 (ATM delta) x lot (65; 75 for trades before 15 Dec 2026) x lots   — theta ignored for
 intraday holds. Documented simplification; real premium quotes upgrade later.
 
 Feed: yfinance ^NSEI 15-min candles (period=1d each tick) — the same feed the
@@ -56,7 +56,7 @@ IST = ZoneInfo("Asia/Kolkata")
 CFG = {
     "capital_per_trade": 100_000.0,
     "lots": 2,
-    "lot_qty": 75,
+    "lot_qty": 65,            # NSE lot since 30 Dec 2025; stamped on each trade at entry (older trades = 75)
     "delta": 0.5,            # ATM approximation
     "target_rr_first3": 1.5,
     "target_rr_vwap": 2.0,
@@ -172,7 +172,7 @@ def evaluate(df: pd.DataFrame, state: dict, today: str) -> dict:
                  exit_idx=round(exit_px, 2),
                  pnl_pts=round((exit_px - t["entry_idx"]) * (1 if t["side"] == "CE" else -1), 1),
                  pnl=round((exit_px - t["entry_idx"]) * (1 if t["side"] == "CE" else -1)
-                           * CFG["delta"] * CFG["lot_qty"] * CFG["lots"], 2))
+                           * CFG["delta"] * t.get("lot_qty", 75) * CFG["lots"], 2))
         if t["pnl"] <= 0:
             state["day_losses"] = state.get("day_losses", 0) + 1
         logd("EXIT", f"{t['symbol']} {reason} @ {exit_px:.1f} -> {t['pnl_pts']:+.1f} pts")
@@ -255,7 +255,7 @@ def evaluate(df: pd.DataFrame, state: dict, today: str) -> dict:
                               entry_bar=i, entry_idx=round(b2["close"], 2),
                               stop_idx=round(stop, 2), target_idx=round(tgt, 2),
                               driver_low=b0["low"],
-                              r_multiple=0.0, lots=CFG["lots"], status="OPEN",
+                              r_multiple=0.0, lots=CFG["lots"], lot_qty=CFG["lot_qty"], status="OPEN",
                               structure="trend-continuation")
                     trades.append(tr)
                     state["next_id"] += 1
@@ -286,7 +286,7 @@ def evaluate(df: pd.DataFrame, state: dict, today: str) -> dict:
                               symbol="NIFTY ATM PE", entry_date=today,
                               entry_bar=i, entry_idx=round(b["close"], 2),
                               stop_idx=round(stop, 2), target_idx=round(tgt, 2),
-                              r_multiple=0.0, lots=lots, status="OPEN",
+                              r_multiple=0.0, lots=lots, lot_qty=CFG["lot_qty"], status="OPEN",
                               structure="trend-pullback", reversal=True)
                     trades.append(tr)
                     state["next_id"] += 1
@@ -316,7 +316,7 @@ def evaluate(df: pd.DataFrame, state: dict, today: str) -> dict:
                               symbol="NIFTY ATM CE", entry_date=today,
                               entry_bar=i, entry_idx=round(b["close"], 2),
                               stop_idx=round(stop, 2), target_idx=round(tgt, 2),
-                              r_multiple=0.0, lots=CFG["lots"], status="OPEN",
+                              r_multiple=0.0, lots=CFG["lots"], lot_qty=CFG["lot_qty"], status="OPEN",
                               structure="trend-pullback")
                     trades.append(tr)
                     state["next_id"] += 1
@@ -498,7 +498,7 @@ def publish(state: dict) -> dict:
         "updated_at": now().strftime("%d %b %Y %H:%M:%S IST"),
         "desk": "NIFTY Scalp Monitor",
         "rule": ("First-3 Morning Drive + VWAP Station Bounce (15-min, index ATM "
-                 "options, paper · premium = delta approx 0.5 × 75 × 2 lots) · "
+                 "options, paper · premium = delta approx 0.5 × 65 × 2 lots) · "
                  "entry 09:50-14:15 · +70pt-class targets (1.5R / 2R) · tactical "
                  "VWAP exit · re-entry + once-daily reversal · square-off 15:20 · "
                  "2-loss day stop"),

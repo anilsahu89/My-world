@@ -31,7 +31,14 @@ RAW_DIR = BASE / "data" / "raw"
 SPOT_VIX_FILE = BASE / "data" / "nifty_spot_vix.csv"
 NIFTY_OPTS_FILE = BASE / "data" / "nifty_options_daily.csv"
 
-NIFTY_LOT = 75
+NIFTY_LOT = 65            # NSE Nifty lot since 30 Dec 2025 - used for trades entered from LOT65_FROM
+LEGACY_LOT = 75           # trades entered before LOT65_FROM keep their original 75 lot
+LOT65_FROM = "2026-12-15" # entry_date (ISO) from which new trades use NIFTY_LOT
+
+
+def lot_for(t) -> int:
+    """Lot size a trade was ENTERED with (existing open/closed trades stay at 75)."""
+    return NIFTY_LOT if str(t.get("entry_date", "")) >= LOT65_FROM else LEGACY_LOT
 BB_PERIOD = 20
 SPREAD_WIDTH = 100
 SHORT_OTM = 250
@@ -398,33 +405,33 @@ def update_positions(day):
                 else:
                     si = max(settle_spot - float(t["short_strike"]), 0)
                     li = max(settle_spot - float(t["long_strike"]), 0)
-                exit_pnl = (credit - (si - li)) * NIFTY_LOT
+                exit_pnl = (credit - (si - li)) * lot_for(t)
 
         # Profit target (50%)
         elif current_spread <= credit * (1 - PROFIT_TARGET_PCT):
             exit_reason = "profit_target"
-            exit_pnl = (credit - current_spread) * NIFTY_LOT
+            exit_pnl = (credit - current_spread) * lot_for(t)
 
         # SL 1: premium — spread costs 100% of the credit received
         # (owner fix 3 Nov: strike-touch SLs averaged -2.6k each in Oct;
         # capping the loss at 1x credit instead. Fires BEFORE the strike line.)
         elif current_spread >= credit and credit > 0:
             exit_reason = "sl_premium_hit"
-            exit_pnl = (credit - current_spread) * NIFTY_LOT
+            exit_pnl = (credit - current_spread) * lot_for(t)
 
         # SL 2: strike hit (backstop — premium SL normally fires first)
         elif spot and t["opt_type"] == "PE" and spot <= float(t["short_strike"]):
             exit_reason = "sl_strike_hit"
-            exit_pnl = (credit - current_spread) * NIFTY_LOT
+            exit_pnl = (credit - current_spread) * lot_for(t)
         elif spot and t["opt_type"] == "CE" and spot >= float(t["short_strike"]):
             exit_reason = "sl_strike_hit"
-            exit_pnl = (credit - current_spread) * NIFTY_LOT
+            exit_pnl = (credit - current_spread) * lot_for(t)
 
         if not exit_reason and short_key in opts and long_key in opts:
             # persist the MTM mark on open rows (portal Open P&L column) —
             # only when the loaded premiums actually carried these strikes
             t["mark_credit"] = round(current_spread, 2)
-            t["live_pnl"] = round((credit - current_spread) * NIFTY_LOT, 2)
+            t["live_pnl"] = round((credit - current_spread) * lot_for(t), 2)
             t["mark_date"] = day.isoformat()
 
         if exit_reason:
