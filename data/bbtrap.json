@@ -1,9 +1,9 @@
 {
- "fetched_at": "2026-12-15 14:14:16",
- "latest_date": "2026-12-14",
+ "fetched_at": "2026-12-15 17:31:05",
+ "latest_date": "2026-12-15",
  "universe_count": 197,
  "shorts_count": 3,
- "longs_count": 0,
+ "longs_count": 1,
  "shorts": [
   {
    "kind": "bb",
@@ -57,5 +57,23 @@
    "score": 33.7
   }
  ],
- "longs": []
+ "longs": [
+  {
+   "kind": "bb",
+   "type": "LONG",
+   "symbol": "VMM",
+   "entry_price": 83.18,
+   "sl_price": 82.44,
+   "target_price": 84.67,
+   "rr": 2.0,
+   "wick_pct": 84,
+   "vol_multiple": 1.9,
+   "rsi": 25,
+   "rsi_pass": false,
+   "primary_range": 1.49,
+   "primary_date": "2026-12-11",
+   "alert_date": "2026-12-14",
+   "score": 28.1
+  }
+ ]
 }
