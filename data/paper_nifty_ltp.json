@@ -1,5 +1,5 @@
 {
- "updated_at": "15 Dec 2026 12:33 IST",
+ "updated_at": "15 Dec 2026 13:26 IST",
  "bhav_date": "2026-12-14",
  "desk": "NIFTY Long-Term Premium",
  "status": "RUNNING",
@@ -460,19 +460,30 @@
  ],
  "summary": {
   "trades": 19,
-  "closed": 18,
+  "closed": 0,
   "open": 1,
   "this_month": 4,
+  "wins": 0,
+  "win_rate": 0,
+  "realized": 0,
+  "unrealized": 0.0,
+  "realized_gross": 0,
+  "costs": 0,
+  "profit_factor": null,
+  "worst": 0,
+  "max_drawdown": 0.0,
+  "basis": "v2 rules only, NET of estimated brokerage, STT, fees, slippage. v1 (superseded rules) kept in the ledger and reported separately in summary_v1; nothing is deleted"
+ },
+ "summary_all": {
+  "closed": 18,
   "wins": 10,
   "win_rate": 55.6,
   "realized": 5796.46,
-  "unrealized": 0.0,
   "realized_gross": 52953.75,
   "costs": 47157.29,
   "profit_factor": 1.05,
   "worst": -53933.66,
-  "max_drawdown": -90749.55,
-  "basis": "NET of estimated brokerage, STT, fees, slippage; all trades ever taken (none deleted)"
+  "max_drawdown": -90749.55
  },
  "summary_v1": {
   "closed": 18,

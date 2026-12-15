@@ -706,9 +706,11 @@ def snapshot(state, board, spot, iv, wk_spot, wk20, bias, blocked, bhav_date):
     trades = state["trades"]
     closed = [t for t in trades if t["status"] == "CLOSED"]
     opens = [t for t in trades if t["status"] == "OPEN"]
-    allsum = _summ(closed)
-    wins = allsum["wins"]
-    realized = allsum["realized"]
+    allsum = _summ(closed)                      # every trade ever taken
+    v2closed = [t for t in closed if t.get("rules") == "v2"]
+    hs = _summ(v2closed)                        # HEADLINE = current (v2) rules only
+    wins = hs["wins"]
+    realized = hs["realized"]
     unreal = round(sum(_trade_points(t) * t["far"]["qty"] for t in opens), 2)
     month = bhav_date[:7]
     return {
@@ -758,19 +760,21 @@ def snapshot(state, board, spot, iv, wk_spot, wk20, bias, blocked, bhav_date):
                     "structure": t.get("structure", "calendar"),
                     "discount_at_entry": t.get("discount_at_entry")}
                    for t in trades[-30:]],
-        "summary": {"trades": len(trades), "closed": len(closed),
+        "summary": {"trades": len(trades), "closed": len(v2closed),
                     "open": len(opens),
                     "this_month": _month_count(trades, month),
                     "wins": wins,
-                    "win_rate": allsum["win_rate"],
+                    "win_rate": hs["win_rate"],
                     "realized": realized, "unrealized": unreal,
-                    "realized_gross": allsum["realized_gross"],
-                    "costs": allsum["costs"],
-                    "profit_factor": allsum["profit_factor"],
-                    "worst": allsum["worst"],
-                    "max_drawdown": allsum["max_drawdown"],
-                    "basis": "NET of estimated brokerage, STT, fees, slippage; "
-                             "all trades ever taken (none deleted)"},
+                    "realized_gross": hs["realized_gross"],
+                    "costs": hs["costs"],
+                    "profit_factor": hs["profit_factor"],
+                    "worst": hs["worst"],
+                    "max_drawdown": hs["max_drawdown"],
+                    "basis": "v2 rules only, NET of estimated brokerage, STT, fees, "
+                             "slippage. v1 (superseded rules) kept in the ledger and "
+                             "reported separately in summary_v1; nothing is deleted"},
+        "summary_all": allsum,
         "summary_v1": _summ([t for t in closed if t.get("rules", "v1") == "v1"]),
         "summary_v2": _summ([t for t in closed if t.get("rules") == "v2"]),
         "ledger_gaps": ledger_gaps(state),

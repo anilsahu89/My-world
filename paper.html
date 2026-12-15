@@ -600,6 +600,7 @@ main h3 .collapse-btn {
   <h3 style="margin-top:1.5rem">🔴 Closed <span class="muted" id="ltpClosedCount">(0)</span></h3>
   <div class="table-wrap" id="ltpClosedWrap"><div class="flash">No closed trades yet — the desk starts fresh; first signal window opens on the next trading evening.</div></div>
   <p class="hint" id="ltpSplit" style="margin:0.5rem 0 0"></p>
+  <div class="table-wrap" id="ltpArchive"></div>
 </section>
 
 <script>
@@ -697,11 +698,12 @@ main h3 .collapse-btn {
     }
 
     var closed = d.trades || [];
-    set("ltpClosedCount", "(" + (s.closed || 0) + ")");
+    set("ltpClosedCount", "(" + (s.closed || 0) + " · v2)");
     var cw = document.getElementById("ltpClosedWrap");
-    var cl = closed.filter(function (t) { return t.exit; });
+    var cl = closed.filter(function (t) { return t.exit && t.rules === "v2"; });
+    var cl1 = closed.filter(function (t) { return t.exit && t.rules !== "v2"; });
     var v1 = d.summary_v1 || {}, v2 = d.summary_v2 || {};
-    set("ltpSplit", "Net of estimated costs. Gross realized " + inr(s.realized_gross) +
+    set("ltpSplit", "v2 rules only, net of estimated costs. Gross realized " + inr(s.realized_gross) +
       " · est. costs " + inr(s.costs) + " · profit factor " + (s.profit_factor != null ? s.profit_factor : "—") +
       " · worst trade " + inr(s.worst) + " · max drawdown " + inr(s.max_drawdown) +
       " &nbsp;|&nbsp; v1 rules (3×75, unhedged shorts): " + (v1.closed || 0) + " trades, " + (v1.win_rate || 0) + "% WR, " + inr(v1.realized) +
@@ -709,7 +711,7 @@ main h3 .collapse-btn {
       (v2.closed ? "" : " — collecting data; judge only after ~50 trades") +
       ((d.ledger_gaps || []).length ? " &nbsp;|&nbsp; ⚠️ missing trade ids " + esc(d.ledger_gaps.join(", ")) : ""));
     if (!cl.length) {
-      cw.innerHTML = '<div class="flash">No closed trades yet.</div>';
+      cw.innerHTML = '<div class="flash">No closed v2 trades yet — collecting data under the hedged 1-lot rules.</div>';
     } else {
       var rows = cl.slice().reverse().map(function (t) {
         var win = (t.pnl || 0) > 0;
@@ -727,6 +729,12 @@ main h3 .collapse-btn {
         "<th>Disc@Entry</th><th>Reason</th><th>Pts</th><th>Rules · qty</th><th>Est. costs</th><th>Net P&L ₹</th></tr></thead><tbody>" +
         rows + "</tbody></table>";
     }
+    var a1 = document.getElementById("ltpArchive");
+    if (a1) a1.innerHTML = cl1.length ? "<details><summary>v1 archive — superseded rules (3×75, unhedged), " + cl1.length +
+      " trades, kept for the record</summary><table><thead><tr><th>Entry</th><th>Exit</th><th>Side</th><th>Reason</th><th>Pts</th><th>Net P&L ₹</th></tr></thead><tbody>" +
+      cl1.slice().reverse().map(function (t) { return "<tr><td>" + esc(t.entry) + "</td><td>" + esc(t.exit) + "</td><td>" +
+        (t.side === "call" ? "CALL" : "PUT") + "</td><td>" + esc(t.reason) + "</td><td>" + t.points + '</td><td class="' + cls(t.pnl) + '">' + inr(t.pnl) +
+        "</td></tr>"; }).join("") + "</tbody></table></details>" : "";
   }
 
   function load() {
@@ -2004,7 +2012,7 @@ document.getElementById('closeModal').addEventListener('click', function(e) {
           last: lastClose(c, function (x) { return x.exit_date; }, function (x) { return x.pnl; }),
           open: (d && d.open) ? d.open.length : 0, ok: !!d }; } },
     { name: "💎 NIFTY Long-Term Premium", cap: 500000, src: "/data/paper_nifty_ltp.json",
-      adapt: function (d) { var c = ((d && d.trades) || []).filter(function (x) { return x.exit; });
+      adapt: function (d) { var c = ((d && d.trades) || []).filter(function (x) { return x.exit && x.rules === "v2"; });
         return { t: tally(c, function (x) { return x.exit; }, function (x) { return x.pnl; }),
           last: lastClose(c, function (x) { return x.exit; }, function (x) { return x.pnl; }),
           open: (d && d.open) ? d.open.length : 0, ok: !!d }; } },
