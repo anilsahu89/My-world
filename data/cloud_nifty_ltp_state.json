@@ -2,6 +2,54 @@
  "done_date": "2026-12-14",
  "trades": [
   {
+   "id": 1,
+   "side": "call",
+   "entry_date": "2026-10-07",
+   "days_seen": 3,
+   "status": "CLOSED",
+   "spot_entry": 22590.899999999998,
+   "iv_near_entry": 0.119,
+   "discount_at_entry": 0.054,
+   "far": {
+    "expiry": "2026-12-29",
+    "strike": 23700.0,
+    "qty": 225,
+    "entry": 212.55,
+    "mark": 308.9,
+    "exit": 308.9,
+    "exit_date": "2026-10-15"
+   },
+   "shorts": [
+    {
+     "expiry": "2026-10-13",
+     "strike": 22850.0,
+     "qty": 225,
+     "entry": 41.9,
+     "mark": 41.9,
+     "exit": 41.9,
+     "exit_date": "2026-10-14"
+    },
+    {
+     "expiry": "2026-10-19",
+     "strike": 22850.0,
+     "qty": 225,
+     "entry": 49.1,
+     "mark": 172.45,
+     "exit": 172.45,
+     "exit_date": "2026-10-15",
+     "rolled": true
+    }
+   ],
+   "pnl": -6075.0,
+   "points": -27.0,
+   "exit_reason": "MOMENTUM",
+   "exit_date": "2026-10-15",
+   "exit_spot": 22946.050000000003,
+   "restored": "re-added 15 Dec 2026 from git history (deleted 15 Oct / 7 Nov)",
+   "rules": "v1",
+   "lot_size": 75
+  },
+  {
    "id": 2,
    "side": "call",
    "entry_date": "2026-10-15",
@@ -44,7 +92,9 @@
    "points": -11.2,
    "exit_reason": "TIME",
    "exit_date": "2026-10-21",
-   "exit_spot": 22741.25
+   "exit_spot": 22741.25,
+   "rules": "v1",
+   "lot_size": 75
   },
   {
    "id": 3,
@@ -79,7 +129,9 @@
    "points": 63.3,
    "exit_reason": "TIME",
    "exit_date": "2026-10-26",
-   "exit_spot": 22768.0
+   "exit_spot": 22768.0,
+   "rules": "v1",
+   "lot_size": 75
   },
   {
    "id": 4,
@@ -124,7 +176,9 @@
    "points": -7.5,
    "exit_reason": "TIME",
    "exit_date": "2026-10-29",
-   "exit_spot": 22972.3
+   "exit_spot": 22972.3,
+   "rules": "v1",
+   "lot_size": 75
   },
   {
    "id": 5,
@@ -159,7 +213,123 @@
    "points": 9.8,
    "exit_reason": "MOMENTUM",
    "exit_date": "2026-11-02",
-   "exit_spot": 23328.5
+   "exit_spot": 23328.5,
+   "rules": "v1",
+   "lot_size": 75
+  },
+  {
+   "id": 6,
+   "side": "call",
+   "entry_date": "2026-11-02",
+   "days_seen": 2,
+   "status": "CLOSED",
+   "spot_entry": 23328.5,
+   "iv_near_entry": 0.158,
+   "discount_at_entry": 0.433,
+   "far": {
+    "expiry": "2026-12-29",
+    "strike": 24450.0,
+    "qty": 225,
+    "entry": 143.55,
+    "mark": 244.05,
+    "exit": 244.05,
+    "exit_date": "2026-11-03"
+   },
+   "shorts": [
+    {
+     "expiry": "2026-11-03",
+     "strike": 23600.0,
+     "qty": 225,
+     "entry": 8.95,
+     "mark": 154.55,
+     "exit": 154.55,
+     "exit_date": "2026-11-03"
+    }
+   ],
+   "pnl": -10147.5,
+   "points": -45.1,
+   "exit_reason": "MOMENTUM",
+   "exit_date": "2026-11-03",
+   "exit_spot": 23721.65,
+   "restored": "re-added 15 Dec 2026 from git history (deleted 15 Oct / 7 Nov)",
+   "rules": "v1",
+   "lot_size": 75
+  },
+  {
+   "id": 7,
+   "side": "call",
+   "entry_date": "2026-11-03",
+   "days_seen": 3,
+   "status": "CLOSED",
+   "spot_entry": 23721.65,
+   "iv_near_entry": 0.153,
+   "discount_at_entry": 0.472,
+   "far": {
+    "expiry": "2026-12-29",
+    "strike": 24900.0,
+    "qty": 225,
+    "entry": 121.25,
+    "mark": 376.55,
+    "exit": 376.55,
+    "exit_date": "2026-11-05"
+   },
+   "shorts": [
+    {
+     "expiry": "2026-11-09",
+     "strike": 24000.0,
+     "qty": 225,
+     "entry": 80.75,
+     "mark": 564.15,
+     "exit": 564.15,
+     "exit_date": "2026-11-05"
+    }
+   ],
+   "pnl": -51322.5,
+   "points": -228.1,
+   "exit_reason": "STOP",
+   "exit_date": "2026-11-05",
+   "exit_spot": 24543.75,
+   "restored": "re-added 15 Dec 2026 from git history (deleted 15 Oct / 7 Nov)",
+   "rules": "v1",
+   "lot_size": 75
+  },
+  {
+   "id": 8,
+   "side": "call",
+   "entry_date": "2026-11-05",
+   "days_seen": 2,
+   "status": "CLOSED",
+   "spot_entry": 24543.75,
+   "iv_near_entry": 0.154,
+   "discount_at_entry": 0.475,
+   "far": {
+    "expiry": "2026-12-29",
+    "strike": 25700.0,
+    "qty": 225,
+    "entry": 128.6,
+    "mark": 283.45,
+    "exit": 283.45,
+    "exit_date": "2026-11-06"
+   },
+   "shorts": [
+    {
+     "expiry": "2026-11-09",
+     "strike": 24800.0,
+     "qty": 225,
+     "entry": 69.85,
+     "mark": 286.35,
+     "exit": 286.35,
+     "exit_date": "2026-11-06"
+    }
+   ],
+   "pnl": -13871.25,
+   "points": -61.7,
+   "exit_reason": "MOMENTUM",
+   "exit_date": "2026-11-06",
+   "exit_spot": 24997.1,
+   "restored": "re-added 15 Dec 2026 from git history (deleted 15 Oct / 7 Nov)",
+   "rules": "v1",
+   "lot_size": 75
   },
   {
    "id": 9,
@@ -194,7 +364,9 @@
    "points": 81.3,
    "exit_reason": "TARGET",
    "exit_date": "2026-11-09",
-   "exit_spot": 25016.399999999998
+   "exit_spot": 25016.399999999998,
+   "rules": "v1",
+   "lot_size": 75
   },
   {
    "id": 10,
@@ -230,7 +402,9 @@
    "points": 57.2,
    "exit_reason": "TIME",
    "exit_date": "2026-11-13",
-   "exit_spot": 25151.7
+   "exit_spot": 25151.7,
+   "rules": "v1",
+   "lot_size": 75
   },
   {
    "id": 11,
@@ -266,7 +440,9 @@
    "points": 76.4,
    "exit_reason": "TARGET",
    "exit_date": "2026-11-17",
-   "exit_spot": 25409.4
+   "exit_spot": 25409.4,
+   "rules": "v1",
+   "lot_size": 75
   },
   {
    "id": 12,
@@ -302,7 +478,9 @@
    "points": 53.8,
    "exit_reason": "TIME",
    "exit_date": "2026-11-20",
-   "exit_spot": 25769.25
+   "exit_spot": 25769.25,
+   "rules": "v1",
+   "lot_size": 75
   },
   {
    "id": 13,
@@ -338,7 +516,9 @@
    "points": -38.2,
    "exit_reason": "MOMENTUM",
    "exit_date": "2026-11-25",
-   "exit_spot": 25834.1
+   "exit_spot": 25834.1,
+   "rules": "v1",
+   "lot_size": 75
   },
   {
    "id": 14,
@@ -374,7 +554,9 @@
    "points": 45.6,
    "exit_reason": "TIME",
    "exit_date": "2026-11-30",
-   "exit_spot": 26026.35
+   "exit_spot": 26026.35,
+   "rules": "v1",
+   "lot_size": 75
   },
   {
    "id": 15,
@@ -420,7 +602,9 @@
    "points": 25.6,
    "exit_reason": "TIME",
    "exit_date": "2026-12-03",
-   "exit_spot": 25700.5
+   "exit_spot": 25700.5,
+   "rules": "v1",
+   "lot_size": 75
   },
   {
    "id": 16,
@@ -456,7 +640,9 @@
    "points": 123.7,
    "exit_reason": "TARGET",
    "exit_date": "2026-12-07",
-   "exit_spot": 25879.699999999997
+   "exit_spot": 25879.699999999997,
+   "rules": "v1",
+   "lot_size": 75
   },
   {
    "id": 17,
@@ -502,7 +688,9 @@
    "points": 43.9,
    "exit_reason": "TIME",
    "exit_date": "2026-12-10",
-   "exit_spot": 25768.0
+   "exit_spot": 25768.0,
+   "rules": "v1",
+   "lot_size": 75
   },
   {
    "id": 18,
@@ -538,7 +726,9 @@
    "points": 73.5,
    "exit_reason": "TARGET",
    "exit_date": "2026-12-11",
-   "exit_spot": 25951.8
+   "exit_spot": 25951.8,
+   "rules": "v1",
+   "lot_size": 75
   },
   {
    "id": 19,
@@ -572,7 +762,9 @@
    ],
    "pnl": null,
    "points": null,
-   "exit_reason": null
+   "exit_reason": null,
+   "rules": "v1",
+   "lot_size": 75
   }
  ],
  "next_id": 20,
