@@ -1,16 +1,17 @@
 {
- "updated_at": "15 Dec 2026 07:45:12 IST",
+ "updated_at": "15 Dec 2026 08:00:50 IST",
  "status": "RUNNING",
  "summary": {
-  "open_count": 1,
-  "closed_count": 87,
-  "realized_total": -6.98,
-  "unrealized": -0.37,
+  "open_count": 0,
+  "closed_count": 88,
+  "realized_total": -7.42,
+  "unrealized": 0,
   "wins": 20,
-  "losses": 67,
-  "win_rate": 23.0
+  "losses": 68,
+  "win_rate": 22.7
  },
- "open": [
+ "open": [],
+ "closed": [
   {
    "id": 88,
    "session": "2026-12-15",
@@ -21,14 +22,11 @@
    "entry_time": "05:34:42",
    "entry_price": 45773.32,
    "sl_price": 45431.54,
-   "exit_time": null,
-   "exit_price": null,
-   "reason": null,
-   "pnl": -0.37,
-   "ltp": 45489.54
-  }
- ],
- "closed": [
+   "exit_time": "08:00:48",
+   "exit_price": 45431.54,
+   "reason": "SL",
+   "pnl": -0.44
+  },
   {
    "id": 87,
    "session": "2026-12-14",

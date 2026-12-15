@@ -1405,11 +1405,11 @@
    "entry_time": "05:34:42",
    "entry_price": 45773.32,
    "sl_price": 45431.54,
-   "exit_time": null,
-   "exit_price": null,
-   "reason": null,
-   "pnl": null,
-   "status": "OPEN"
+   "exit_time": "08:00:48",
+   "exit_price": 45431.54,
+   "reason": "SL",
+   "pnl": -0.44,
+   "status": "CLOSED"
   }
  ],
  "seeded": true
