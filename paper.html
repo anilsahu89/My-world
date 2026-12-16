@@ -580,7 +580,7 @@ main h3 .collapse-btn {
   <div class="summary-cards">
     <div class="sum-card"><span class="sum-label">Open Structure</span>
       <span class="sum-value" style="color:var(--green)" id="ltpOpen">—</span></div>
-    <div class="sum-card"><span class="sum-label">Realized ₹ (net of est. costs)</span>
+    <div class="sum-card"><span class="sum-label">Realized ₹</span>
       <span class="sum-value" id="ltpTotal">—</span></div>
     <div class="sum-card"><span class="sum-label">This Month</span>
       <span class="sum-value" id="ltpMonth">—</span></div>
@@ -698,20 +698,19 @@ main h3 .collapse-btn {
     }
 
     var closed = d.trades || [];
-    set("ltpClosedCount", "(" + (s.closed || 0) + " · v2)");
+    set("ltpClosedCount", "(" + (s.closed || 0) + ")");
     var cw = document.getElementById("ltpClosedWrap");
-    var cl = closed.filter(function (t) { return t.exit && t.rules === "v2"; });
-    var cl1 = closed.filter(function (t) { return t.exit && t.rules !== "v2"; });
+    var cl = closed.filter(function (t) { return t.exit; });
     var v1 = d.summary_v1 || {}, v2 = d.summary_v2 || {};
-    set("ltpSplit", "v2 rules only, net of estimated costs. Gross realized " + inr(s.realized_gross) +
-      " · est. costs " + inr(s.costs) + " · profit factor " + (s.profit_factor != null ? s.profit_factor : "—") +
+    set("ltpSplit", "P&L is as recorded on each trade (existing trades are never changed). Estimated costs " + inr(s.costs) +
+      " → est. net " + inr(s.realized_net_est) + " · profit factor " + (s.profit_factor != null ? s.profit_factor : "—") +
       " · worst trade " + inr(s.worst) + " · max drawdown " + inr(s.max_drawdown) +
-      " &nbsp;|&nbsp; v1 rules (3×75, unhedged shorts): " + (v1.closed || 0) + " trades, " + (v1.win_rate || 0) + "% WR, " + inr(v1.realized) +
-      " &nbsp;|&nbsp; v2 rules (1×65, hedged): " + (v2.closed || 0) + " trades, " + (v2.win_rate || 0) + "% WR, " + inr(v2.realized) +
-      (v2.closed ? "" : " — collecting data; judge only after ~50 trades") +
+      " &nbsp;|&nbsp; v1 rules (3×75): " + (v1.closed || 0) + " trades, " + (v1.win_rate || 0) + "% WR, " + inr(v1.realized) +
+      " &nbsp;|&nbsp; v2 rules (1×65, hedged, 6–8 session hold): " + (v2.closed || 0) + " trades, " + (v2.win_rate || 0) + "% WR, " + inr(v2.realized) +
+      (v2.closed ? "" : " — new trades start here") +
       ((d.ledger_gaps || []).length ? " &nbsp;|&nbsp; ⚠️ missing trade ids " + esc(d.ledger_gaps.join(", ")) : ""));
     if (!cl.length) {
-      cw.innerHTML = '<div class="flash">No closed v2 trades yet — collecting data under the hedged 1-lot rules.</div>';
+      cw.innerHTML = '<div class="flash">No closed trades yet.</div>';
     } else {
       var rows = cl.slice().reverse().map(function (t) {
         var win = (t.pnl || 0) > 0;
@@ -726,15 +725,14 @@ main h3 .collapse-btn {
           '<td class="' + cls(t.pnl) + '">' + inr(t.pnl) + "</td></tr>";
       }).join("");
       cw.innerHTML = "<table><thead><tr><th>Entry</th><th>Exit</th><th>Side</th>" +
-        "<th>Disc@Entry</th><th>Reason</th><th>Pts</th><th>Rules · qty</th><th>Est. costs</th><th>Net P&L ₹</th></tr></thead><tbody>" +
+        "<th>Disc@Entry</th><th>Reason</th><th>Pts</th><th>Rules · qty</th><th>Est. costs</th><th>P&L ₹</th></tr></thead><tbody>" +
         rows + "</tbody></table>";
     }
     var a1 = document.getElementById("ltpArchive");
-    if (a1) a1.innerHTML = cl1.length ? "<details><summary>v1 archive — superseded rules (3×75, unhedged), " + cl1.length +
-      " trades, kept for the record</summary><table><thead><tr><th>Entry</th><th>Exit</th><th>Side</th><th>Reason</th><th>Pts</th><th>Net P&L ₹</th></tr></thead><tbody>" +
-      cl1.slice().reverse().map(function (t) { return "<tr><td>" + esc(t.entry) + "</td><td>" + esc(t.exit) + "</td><td>" +
-        (t.side === "call" ? "CALL" : "PUT") + "</td><td>" + esc(t.reason) + "</td><td>" + t.points + '</td><td class="' + cls(t.pnl) + '">' + inr(t.pnl) +
-        "</td></tr>"; }).join("") + "</tbody></table></details>" : "";
+    var ex = d.excluded_trades || [];
+    if (a1) a1.innerHTML = ex.length ? '<p class="hint">' + ex.length + " earlier trade(s) (#" +
+      ex.map(function (x) { return x.id; }).join(", #") + ") are kept in the ledger but left out of the totals above, as the owner chose · their P&L: " +
+      inr(ex.reduce(function (a, x) { return a + (x.pnl || 0); }, 0)) + "</p>" : "";
   }
 
   function load() {
@@ -2012,7 +2010,7 @@ document.getElementById('closeModal').addEventListener('click', function(e) {
           last: lastClose(c, function (x) { return x.exit_date; }, function (x) { return x.pnl; }),
           open: (d && d.open) ? d.open.length : 0, ok: !!d }; } },
     { name: "💎 NIFTY Long-Term Premium", cap: 500000, src: "/data/paper_nifty_ltp.json",
-      adapt: function (d) { var c = ((d && d.trades) || []).filter(function (x) { return x.exit && x.rules === "v2"; });
+      adapt: function (d) { var c = ((d && d.trades) || []).filter(function (x) { return x.exit; });
         return { t: tally(c, function (x) { return x.exit; }, function (x) { return x.pnl; }),
           last: lastClose(c, function (x) { return x.exit; }, function (x) { return x.pnl; }),
           open: (d && d.open) ? d.open.length : 0, ok: !!d }; } },

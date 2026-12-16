@@ -692,25 +692,33 @@ def run_day() -> dict:
     return snap
 
 
-def _summ(closed):
-    """Win rate / P&L for a set of closed trades, NET of estimated costs."""
-    net = [net_pnl(t) for t in closed]
-    gross = [t.get("pnl") or 0 for t in closed]
-    w = [x for x in net if x > 0]
-    l = [x for x in net if x <= 0]
+def _stats(vals):
+    w = [x for x in vals if x > 0]
+    l = [x for x in vals if x <= 0]
     eq = peak = dd = 0.0
-    for x in net:
+    for x in vals:
         eq += x
         peak = max(peak, eq)
         dd = min(dd, eq - peak)
-    return {"closed": len(closed), "wins": len(w),
-            "win_rate": round(100 * len(w) / len(closed), 1) if closed else 0,
-            "realized": round(sum(net), 2),
-            "realized_gross": round(sum(gross), 2),
+    return {"wins": len(w),
+            "win_rate": round(100 * len(w) / len(vals), 1) if vals else 0,
+            "total": round(sum(vals), 2),
+            "pf": round(sum(w) / -sum(l), 2) if l and sum(l) else None,
+            "worst": round(min(vals), 2) if vals else 0,
+            "dd": round(dd, 2)}
+
+
+def _summ(closed):
+    """Headline numbers use the P&L AS RECORDED on each trade (never rewritten).
+    Estimated costs/slippage are reported alongside, not subtracted."""
+    g = _stats([t.get("pnl") or 0 for t in closed])
+    n = _stats([net_pnl(t) for t in closed])
+    return {"closed": len(closed), "wins": g["wins"], "win_rate": g["win_rate"],
+            "realized": g["total"], "realized_gross": g["total"],
+            "profit_factor": g["pf"], "worst": g["worst"], "max_drawdown": g["dd"],
             "costs": round(sum(est_costs(t) for t in closed), 2),
-            "profit_factor": round(sum(w) / -sum(l), 2) if l and sum(l) else None,
-            "worst": round(min(net), 2) if net else 0,
-            "max_drawdown": round(dd, 2)}
+            "realized_net_est": n["total"], "win_rate_net_est": n["win_rate"],
+            "profit_factor_net_est": n["pf"]}
 
 
 def snapshot(state, board, spot, iv, wk_spot, wk20, bias, blocked, bhav_date):
@@ -718,8 +726,9 @@ def snapshot(state, board, spot, iv, wk_spot, wk20, bias, blocked, bhav_date):
     closed = [t for t in trades if t["status"] == "CLOSED"]
     opens = [t for t in trades if t["status"] == "OPEN"]
     allsum = _summ(closed)                      # every trade ever taken
-    v2closed = [t for t in closed if t.get("rules") == "v2"]
-    hs = _summ(v2closed)                        # HEADLINE = current (v2) rules only
+    head = [t for t in closed if t.get("headline", True)]
+    excl = [t for t in closed if not t.get("headline", True)]
+    hs = _summ(head)                            # HEADLINE = P&L as recorded
     wins = hs["wins"]
     realized = hs["realized"]
     unreal = round(sum(_trade_points(t) * t["far"]["qty"] for t in opens), 2)
@@ -738,7 +747,7 @@ def snapshot(state, board, spot, iv, wk_spot, wk20, bias, blocked, bhav_date):
                      "S4 regime switch (7 Nov replay): when the NIFTY spot 3-day return "
                      "> +1.5% (trending rally) the desk enters the FAR LEG ONLY — the "
                      "Nov 2-6 -75k came from call calendars re-entered daily into a rally. "
-                     "v2: 1 lot of 65 (v1 history: 3 x 75). P&L shown NET of estimated costs."),
+                     "v2: 1 lot of 65 (v1 history: 3 x 75). P&L as recorded; estimated costs shown separately."),
             "exits": (f"target +{TARGET_PTS:.0f} pts · hold {TIME_STOP_MIN}-{TIME_STOP_DAYS} sessions (exit at first short-roll day from session {TIME_STOP_MIN}) · "
                       f"momentum exit on close through the short strike +/-{MOMENTUM_BUFFER:.0f} pt buffer · "
                       "expired shorts rolled to the next weekly (keep selling)"),
@@ -763,15 +772,17 @@ def snapshot(state, board, spot, iv, wk_spot, wk20, bias, blocked, bhav_date):
         "trades": [{"id": t["id"], "side": t["side"], "entry": t["entry_date"],
                     "exit": t.get("exit_date"), "reason": t.get("exit_reason"),
                     "points": t.get("points"),
-                    "pnl": net_pnl(t) if t["status"] == "CLOSED" else None,
-                    "pnl_gross": t.get("pnl"),
+                    "pnl": t.get("pnl"),            # as recorded, never rewritten
+                    "pnl_net_est": net_pnl(t) if t["status"] == "CLOSED" else None,
                     "costs": est_costs(t) if t["status"] == "CLOSED" else None,
                     "rules": t.get("rules", "v1"),
                     "qty": t["far"]["qty"],
                     "structure": t.get("structure", "calendar"),
                     "discount_at_entry": t.get("discount_at_entry")}
-                   for t in trades[-30:]],
-        "summary": {"trades": len(trades), "closed": len(v2closed),
+                   for t in trades[-40:] if t.get("headline", True)],
+        "excluded_trades": [{"id": t["id"], "entry": t["entry_date"], "exit": t.get("exit_date"),
+                             "pnl": t.get("pnl")} for t in excl],
+        "summary": {"trades": len(head) + len(opens), "closed": len(head),
                     "open": len(opens),
                     "this_month": _month_count(trades, month),
                     "wins": wins,
@@ -779,15 +790,18 @@ def snapshot(state, board, spot, iv, wk_spot, wk20, bias, blocked, bhav_date):
                     "realized": realized, "unrealized": unreal,
                     "realized_gross": hs["realized_gross"],
                     "costs": hs["costs"],
+                    "realized_net_est": hs["realized_net_est"],
+                    "profit_factor_net_est": hs["profit_factor_net_est"],
                     "profit_factor": hs["profit_factor"],
                     "worst": hs["worst"],
                     "max_drawdown": hs["max_drawdown"],
-                    "basis": "v2 rules only, NET of estimated brokerage, STT, fees, "
-                             "slippage. v1 (superseded rules) kept in the ledger and "
-                             "reported separately in summary_v1; nothing is deleted"},
+                    "basis": "P&L as recorded on each trade (existing trades never "
+                             "rewritten); estimated costs shown separately. Trades "
+                             "flagged headline=false stay in the ledger and are listed "
+                             "under excluded_trades"},
         "summary_all": allsum,
-        "summary_v1": _summ([t for t in closed if t.get("rules", "v1") == "v1"]),
-        "summary_v2": _summ([t for t in closed if t.get("rules") == "v2"]),
+        "summary_v1": _summ([t for t in head if t.get("rules", "v1") == "v1"]),
+        "summary_v2": _summ([t for t in head if t.get("rules") == "v2"]),
         "ledger_gaps": ledger_gaps(state),
         "cost_model": {"lot_size": LOT_SIZE, "lots": LOTS, "slip_far_pts": SLIP_FAR,
                        "slip_near_pts": SLIP_NEAR, "stt_sell": STT_SELL,
