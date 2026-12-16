@@ -1,5 +1,5 @@
 {
- "updated_at": "16 Dec 2026 09:29:12 IST",
+ "updated_at": "16 Dec 2026 09:33:17 IST",
  "feed": "angel",
  "feed_note": "Angel SmartAPI live feed (cloud, no Mac)",
  "status": "RUNNING",
@@ -23,11 +23,46 @@
   "max_stop_pct": 1.5,
   "max_per_setup": 3
  },
- "vol_blocked": {},
+ "vol_blocked": {
+  "ol": {
+   "low_vol": 47,
+   "no_vol_data": 0
+  },
+  "oh": {
+   "low_vol": 0,
+   "no_vol_data": 0
+  }
+ },
  "trend_blocked": {},
  "vwap_blocked": {},
- "stop_blocked": {},
- "vol_audit": {},
+ "stop_blocked": {
+  "ol": {
+   "BELRISE": 3.29,
+   "PARADEEP": 2.66,
+   "GLENMARK": 1.66
+  },
+  "oh": {}
+ },
+ "vol_audit": {
+  "ol": {
+   "SIEMENS": 7.93,
+   "BELRISE": 3.68,
+   "KIRLOSENG": 2.71,
+   "MAPMYINDIA": 2.29,
+   "GLENMARK": 1.63,
+   "KPIL": 1.59,
+   "PARADEEP": 1.56,
+   "MEDANTA": 1.43,
+   "ATGL": 1.31,
+   "AEGISLOG": 1.17,
+   "EMMVEE": 1.12,
+   "SHRIRAMFIN": 0.98,
+   "GRAVITA": 0.97,
+   "GABRIEL": 0.96,
+   "ZYDUSWELL": 0.9
+  },
+  "oh": {}
+ },
  "engine_errors": [],
  "summary": {
   "open_count": 0,
