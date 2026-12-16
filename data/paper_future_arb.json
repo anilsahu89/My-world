@@ -1,5 +1,5 @@
 {
- "updated_at": "16 Dec 2026 19:17 IST",
+ "updated_at": "16 Dec 2026 19:32 IST",
  "desk": "Future Arbitrage",
  "status": "RUNNING",
  "preset": "r1",
@@ -76,9 +76,7 @@
   "realized": -2502.5,
   "mtm": 0.0,
   "equity": 97497.5,
-  "entered_today": [
-   "Candidate(rank=1, symbol='LODHA', scan_date=datetime.date(2026, 12, 16), spot=1249.0, curr_expiry=datetime.date(2026, 12, 29), next_expiry=datetime.date(2027, 1, 25), curr_future=1235.0, next_future=1231.2, basis=14.0, spread=3.7999999999999545, basis_spread_ratio=3.6842105263158333, basis_pct=1.120896717373899, spread_value=2374.999999999972, lot=625, curr_volume=2198, next_volume=821, days_to_expiry=13)"
-  ],
+  "entered_today": [],
   "kill_switch": false
  },
  "shadow": {
