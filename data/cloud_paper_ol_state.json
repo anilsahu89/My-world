@@ -5534,19 +5534,19 @@
    "ZYDUSWELL": 0.9
   },
   "oh": {
-   "3MINDIA": 0.48,
+   "3MINDIA": 0.61,
    "AFFLE": 0.64,
-   "AMBUJACEM": 0.4,
+   "AMBUJACEM": 0.52,
    "BATAINDIA": 0.43,
-   "BANKINDIA": 1.32,
-   "BANDHANBNK": 1.43,
-   "BAJAJHLDNG": 0.35,
-   "CIEINDIA": 0.15,
+   "BANKINDIA": 1.42,
+   "BANDHANBNK": 1.75,
+   "BAJAJHLDNG": 0.52,
+   "CIEINDIA": 0.2,
    "CHALET": 0.4,
    "GICRE": 0.84,
    "DEVYANI": 0.45,
-   "HEXT": 0.77,
-   "GODIGIT": 2.04,
+   "HEXT": 0.78,
+   "GODIGIT": 2.44,
    "GRANULES": 0.62,
    "INDIACEM": 0.25,
    "INFY": 1.02,
@@ -5554,14 +5554,14 @@
    "LICHSGFIN": 0.31,
    "NEWGEN": 0.81,
    "OFSS": 1.46,
-   "MOTILALOFS": 0.8,
+   "MOTILALOFS": 0.84,
    "SJVN": 1.97,
    "SONATSOFTW": 0.57,
    "STARHEALTH": 0.25,
    "TATAINVEST": 0.2,
    "SCI": 1.16,
-   "VIJAYA": 0.29,
-   "ZENSARTECH": 0.88,
+   "VIJAYA": 0.49,
+   "ZENSARTECH": 1.19,
    "WELSPUNLIV": 0.59
   }
  },
@@ -5570,7 +5570,8 @@
   "date": "2026-12-16",
   "ol": [],
   "oh": [
-   "SJVN"
+   "SJVN",
+   "BANDHANBNK"
   ]
  },
  "stop_blocked": {

@@ -1,5 +1,5 @@
 {
- "updated_at": "16 Dec 2026 09:37:33 IST",
+ "updated_at": "16 Dec 2026 09:41:40 IST",
  "feed": "angel",
  "feed_note": "Angel SmartAPI live feed (cloud, no Mac)",
  "status": "RUNNING",
@@ -36,7 +36,7 @@
  "trend_blocked": {},
  "vwap_blocked": {
   "ol": 0,
-  "oh": 1
+  "oh": 2
  },
  "stop_blocked": {
   "ol": {
@@ -65,19 +65,19 @@
    "ZYDUSWELL": 0.9
   },
   "oh": {
-   "GODIGIT": 2.04,
+   "GODIGIT": 2.44,
    "SJVN": 1.97,
+   "BANDHANBNK": 1.75,
    "OFSS": 1.46,
-   "BANDHANBNK": 1.43,
-   "BANKINDIA": 1.32,
+   "BANKINDIA": 1.42,
    "INDGN": 1.21,
+   "ZENSARTECH": 1.19,
    "SCI": 1.16,
    "INFY": 1.02,
-   "ZENSARTECH": 0.88,
    "GICRE": 0.84,
+   "MOTILALOFS": 0.84,
    "NEWGEN": 0.81,
-   "MOTILALOFS": 0.8,
-   "HEXT": 0.77,
+   "HEXT": 0.78,
    "AFFLE": 0.64,
    "GRANULES": 0.62
   }
