@@ -1,75 +1,102 @@
 {
- "date": "2026-12-15",
- "updated_at": "15 Dec 2026 17:29:01 IST",
+ "date": "2026-12-16",
+ "updated_at": "16 Dec 2026 17:28:23 IST",
  "nifty_gate": {
   "hm_buy_state": false,
-  "above_sma20": true,
+  "above_sma20": false,
   "note": "informational only — entry gates removed 1 Oct (RS-50 is the filter)"
  },
  "rule": "QM entry families: HM-buy (RSI9>55 V-turn, NIFTY in HM buy state) · 52-week closing high (vol ≥1.5x) · BB Blast squeeze on daily/weekly/monthly (NIFTY > SMA20) · 50-day return must beat NIFTY (RS-50 gate) · NIFTY-500 · ₹5cr turnover · entries capped 2/day by the desk",
  "signals": [
   {
-   "sym": "LTTS",
-   "setup": "QM-HM",
-   "rsi": 60.5,
-   "note": "RSI9 61 V-turn above rising SMA20",
-   "close": 4476.1,
-   "date": "2026-12-15",
-   "rs50": 1.386
-  },
-  {
-   "sym": "SAILIFE",
-   "setup": "QM-HM",
-   "rsi": 84.9,
-   "note": "RSI9 85 V-turn above rising SMA20",
-   "close": 2076.3,
-   "date": "2026-12-15",
-   "rs50": 1.362
-  },
-  {
-   "sym": "COHANCE",
-   "setup": "QM-HM",
-   "rsi": 72.5,
-   "note": "RSI9 72 V-turn above rising SMA20",
-   "close": 545.75,
-   "date": "2026-12-15",
-   "rs50": 1.229
-  },
-  {
-   "sym": "NYKAA",
-   "setup": "QM-HM",
+   "sym": "PVRINOX",
+   "setup": "QM-BBd",
    "rsi": 61.4,
-   "note": "RSI9 61 V-turn above rising SMA20",
-   "close": 376.8,
-   "date": "2026-12-15",
-   "rs50": 1.177
+   "note": "BB squeeze rank 0% blast on d bars",
+   "close": 1721.9,
+   "date": "2026-12-16",
+   "rs50": 1.417
+  },
+  {
+   "sym": "KPRMILL",
+   "setup": "QM-BBw",
+   "rsi": 75.8,
+   "note": "BB squeeze rank 9% blast on w bars",
+   "close": 1241.8,
+   "date": "2026-12-16",
+   "rs50": 1.159
+  },
+  {
+   "sym": "BLS",
+   "setup": "QM-HM",
+   "rsi": 78.8,
+   "note": "RSI9 79 V-turn above rising SMA20",
+   "close": 248.37,
+   "date": "2026-12-16",
+   "rs50": 1.147
+  },
+  {
+   "sym": "DATAPATTNS",
+   "setup": "QM-52W",
+   "rsi": 75.2,
+   "note": "new 52w closing high 5049.0, vol 3.7x",
+   "close": 5049.0,
+   "date": "2026-12-16",
+   "rs50": 1.188
   },
   {
    "sym": "GLENMARK",
    "setup": "QM-52W",
-   "rsi": 66.6,
-   "note": "new 52w closing high 3083.1, vol 1.6x",
-   "close": 3083.1,
-   "date": "2026-12-15",
-   "rs50": 1.321
+   "rsi": 68.0,
+   "note": "new 52w closing high 3125.2, vol 2.1x",
+   "close": 3125.2,
+   "date": "2026-12-16",
+   "rs50": 1.341
   },
   {
-   "sym": "RKFORGE",
+   "sym": "SUNPHARMA",
    "setup": "QM-52W",
-   "rsi": 87.3,
-   "note": "new 52w closing high 913.7, vol 5.2x",
-   "close": 913.7,
-   "date": "2026-12-15",
-   "rs50": 1.301
+   "rsi": 83.0,
+   "note": "new 52w closing high 2084.3, vol 2.0x",
+   "close": 2084.3,
+   "date": "2026-12-16",
+   "rs50": 1.157
+  },
+  {
+   "sym": "PVRINOX",
+   "setup": "QM-52W",
+   "rsi": 61.4,
+   "note": "new 52w closing high 1721.9, vol 1.6x",
+   "close": 1721.9,
+   "date": "2026-12-16",
+   "rs50": 1.417
+  },
+  {
+   "sym": "ASTERDM",
+   "setup": "QM-52W",
+   "rsi": 84.6,
+   "note": "new 52w closing high 872.8, vol 1.6x",
+   "close": 872.85,
+   "date": "2026-12-16",
+   "rs50": 1.231
   },
   {
    "sym": "MINDACORP",
    "setup": "QM-52W",
-   "rsi": 76.1,
-   "note": "new 52w closing high 797.5, vol 3.6x",
-   "close": 797.55,
-   "date": "2026-12-15",
-   "rs50": 1.151
+   "rsi": 89.2,
+   "note": "new 52w closing high 807.5, vol 2.2x",
+   "close": 807.45,
+   "date": "2026-12-16",
+   "rs50": 1.21
+  },
+  {
+   "sym": "THELEELA",
+   "setup": "QM-52W",
+   "rsi": 95.1,
+   "note": "new 52w closing high 768.8, vol 1.7x",
+   "close": 768.75,
+   "date": "2026-12-16",
+   "rs50": 1.351
   }
  ]
 }
