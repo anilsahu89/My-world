@@ -45,8 +45,11 @@ def trading_days(start: date, end: date):
         d += timedelta(days=1)
 
 
-def run_variant(ltp, days, chains, hold: int, tmp: Path):
-    ltp.TIME_STOP_DAYS = hold
+def run_variant(ltp, days, chains, hold, tmp: Path):
+    if hold == "w":                    # the live v2.1 rule: 6-8 session window
+        ltp.TIME_STOP_MIN, ltp.TIME_STOP_DAYS = 6, 8
+    else:                              # flat N-session time-stop (window guard off)
+        ltp.TIME_STOP_MIN, ltp.TIME_STOP_DAYS = 10 ** 6, int(hold)
     ltp.STATE_FILE = tmp / f"state_{hold}.json"
     ltp.SNAPSHOT_FILE = tmp / f"snap_{hold}.json"
     for f in (ltp.STATE_FILE, ltp.SNAPSHOT_FILE):
@@ -100,16 +103,16 @@ def write_report(res, meta):
     L = ["# LTP v2 hold-length backtest", "",
          f"Window {meta['start']} → {meta['end']} · {meta['days_with_data']} sessions with data "
          f"({len(meta['missing'])} missing) · 1 lot = 65 qty · net of estimated costs", "",
-         "| Hold (sessions) | Trades | Win % | Gross ₹ | Costs ₹ | **Net ₹** | Net/trade ₹ | PF | Worst ₹ | Max DD ₹ | Avg pts | Exits |",
+         "| Hold (sessions; w = live 6-8 window) | Trades | Win % | Gross ₹ | Costs ₹ | **Net ₹** | Net/trade ₹ | PF | Worst ₹ | Max DD ₹ | Avg pts | Exits |",
          "|---|---|---|---|---|---|---|---|---|---|---|---|"]
     for h, r in res.items():
         s = r["summary"]
-        L.append(f"| {h} | {s['closed']} | {s['win_rate']} | {s['realized_gross']:,.0f} | {s['costs']:,.0f} | "
+        L.append(f"| {"6-8 window" if h == "w" else h} | {s['closed']} | {s['win_rate']} | {s['realized_gross']:,.0f} | {s['costs']:,.0f} | "
                  f"**{s['realized']:,.0f}** | {s['avg_net']:,.0f} | {s['profit_factor']} | {s['worst']:,.0f} | "
                  f"{s['max_drawdown']:,.0f} | {s['avg_points']} | {s['exit_reasons']} |")
     L += ["", "Per-variant trades are in data/backtest_ltp_hold.json.", "",
           "Caveats: end-of-day prices only; slippage/costs are the engine's assumptions; "
-          "small sample; the 4-session row is the live v2 setting.", ""]
+          "small sample; 'w' is the live v2.1 rule (exit at the first short-roll day from session 6, never later than session 8).", ""]
     if meta["missing"]:
         L.append("Missing bhavcopy dates: " + ", ".join(meta["missing"]))
     OUT_MD.write_text("\n".join(L) + "\n")
@@ -119,7 +122,7 @@ def main(argv=None, ltp=None, chain_fn=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("--start", default="2026-09-15")
     ap.add_argument("--end", default=date.today().isoformat())
-    ap.add_argument("--holds", default="4,6,7,8")
+    ap.add_argument("--holds", default="4,7,8,w")
     a = ap.parse_args(argv)
     ltp = ltp or load_engine()
     start, end = date.fromisoformat(a.start), date.fromisoformat(a.end)
@@ -143,7 +146,7 @@ def main(argv=None, ltp=None, chain_fn=None):
         return 2
     tmp = Path(tempfile.mkdtemp())
     res = {}
-    for h in [int(x) for x in a.holds.split(",")]:
+    for h in [x.strip() for x in a.holds.split(",")]:
         st = run_variant(ltp, days, chains, h, tmp)
         res[h] = describe(ltp, st, h)
         s = res[h]["summary"]

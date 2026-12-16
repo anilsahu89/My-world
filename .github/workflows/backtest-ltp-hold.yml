@@ -10,7 +10,7 @@ on:
       holds:
         description: "Time-stops to compare (sessions)"
         required: false
-        default: "4,6,7,8"
+        default: "4,7,8,w"
   push:
     paths:
       - ".github/workflows/backtest-ltp-hold.yml"
@@ -37,7 +37,7 @@ jobs:
         run: |
           python scanners/backtest_ltp_hold.py \
             --start "${{ inputs.start || '2026-09-15' }}" \
-            --holds "${{ inputs.holds || '4,6,7,8' }}"
+            --holds "${{ inputs.holds || '4,7,8,w' }}"
       - name: Commit results
         run: |
           git config user.name "github-actions[bot]"

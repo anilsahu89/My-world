@@ -22,7 +22,8 @@ both edges in one position:
 Trade management (video rules, EOD cadence — bhavcopy marks, honest
 limitation: his intraday fills are approximated by EOD closes):
   * target +70 NIFTY points (per 225 qty) -> exit          ("70 se 150")
-  * time-stop: 4 trading days -> exit                      ("do chaar din")
+  * time-stop (v2.1, 16 Dec): hold 6-8 sessions - from session 6 exit at the first
+    short-roll day, never later than session 8 (was 4 days, "do chaar din")
   * momentum: close beyond short strike +/-150 -> exit     ("fast momentum = cost exit")
   * shorts that expire while the trade is open are rolled to the next
     weekly at the current rule strike                      ("niche ka sell karte rahenge")
@@ -75,7 +76,11 @@ TRADE_DISCOUNT = 0.05     # owner directive 6 Oct: frequency first (was 20% —
 MIN_PREMIUM = 100.0       # Rs — points worth harvesting
 MIN_VOL = 5               # contracts traded — price must be real
 TARGET_PTS = 70.0         # per 225 qty
-TIME_STOP_DAYS = 4
+TIME_STOP_DAYS = 8        # v2.1 (16 Dec): MAX hold in sessions (was 4)
+TIME_STOP_MIN = 6         # v2.1: from this session on, exit at the first short-roll
+                          # day (short expiring tomorrow) instead of rolling again -
+                          # so the hold is 6-8 sessions and never rides an expiry
+FAR_MIN_EXIT_DTE = 30     # v2.1: close if the far leg is ever this close to expiry
 MOMENTUM_PTS = 0.0        # close through the short strike = exit at cost
                           # (14-month replay: +150 buffer let the 1:2 ratio
                           # lose up to -873 pts — NK's spec is a COST exit)
@@ -476,7 +481,7 @@ def _notify(state, tr, event):
             if tr.get("wings"):
                 w0 = tr["wings"][0]
                 msg += (f"BUY wing {w0['qty']} {w0['expiry']} {w0['strike']} @ ₹{w0['entry']:.1f}\n")
-            msg += f"target +{TARGET_PTS:.0f} pts · time-stop {TIME_STOP_DAYS}d · trade #{tr['id']}"
+            msg += f"target +{TARGET_PTS:.0f} pts · hold {TIME_STOP_MIN}-{TIME_STOP_DAYS}d · trade #{tr['id']}"
             telegram_notify.notify(msg)
         else:
             telegram_notify.notify(
@@ -574,8 +579,14 @@ def run_day() -> dict:
                 s["exit_date"] = bhav_date
         live_short = next((s for s in reversed(tr.get("shorts", []))
                            if s.get("exit") is None), None)
+        far_dte = _dte(tr["far"]["expiry"], day)
+        short_expiring = any(s.get("exit_date") == bhav_date for s in tr["shorts"])
         if tr["days_seen"] >= TIME_STOP_DAYS:
             _close_trade(state, tr, "TIME", bhav_date, spot)
+        elif far_dte < FAR_MIN_EXIT_DTE:
+            _close_trade(state, tr, "FAR_EXPIRY", bhav_date, spot)
+        elif tr["days_seen"] >= TIME_STOP_MIN and short_expiring:
+            _close_trade(state, tr, "TIME_EXPIRY", bhav_date, spot)
         elif pts >= TARGET_PTS:
             _close_trade(state, tr, "TARGET", bhav_date, spot)
         elif pts <= -HARD_STOP_PTS:
@@ -728,7 +739,7 @@ def snapshot(state, board, spot, iv, wk_spot, wk20, bias, blocked, bhav_date):
                      "> +1.5% (trending rally) the desk enters the FAR LEG ONLY — the "
                      "Nov 2-6 -75k came from call calendars re-entered daily into a rally. "
                      "v2: 1 lot of 65 (v1 history: 3 x 75). P&L shown NET of estimated costs."),
-            "exits": (f"target +{TARGET_PTS:.0f} pts · time-stop {TIME_STOP_DAYS} trading days · "
+            "exits": (f"target +{TARGET_PTS:.0f} pts · hold {TIME_STOP_MIN}-{TIME_STOP_DAYS} sessions (exit at first short-roll day from session {TIME_STOP_MIN}) · "
                       f"momentum exit on close through the short strike +/-{MOMENTUM_BUFFER:.0f} pt buffer · "
                       "expired shorts rolled to the next weekly (keep selling)"),
             "caps": (f"max {MAX_TRADES_MONTH} trades/month · 1 open structure · signal: discount >= {TRADE_DISCOUNT:.0%}"

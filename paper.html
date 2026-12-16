@@ -627,7 +627,7 @@ main h3 .collapse-btn {
     var el = document.getElementById("ltpStatus");
     el.innerHTML = "Updated " + esc(d.updated_at) + " (bhav " + esc(d.bhav_date) + ") &nbsp;·&nbsp; " +
       "BUY the discounted far expiry (≤5% OTM) + SELL the nearest weekly (premium ≥ ₹40) hedged with a +200-pt wing · " +
-      "+70-pt target · 4-day time-stop · close-through-short = cost exit · −70-pt hard stop · shorts rolled the session before expiry · max 10/month · " +
+      "+70-pt target · 6–8 session hold (from session 6 exit at the first short-roll day, max 8, never held into an expiry) · close-through-short = cost exit · −70-pt hard stop · shorts rolled the session before expiry · max 10/month · " +
       "<strong>S4 regime switch:</strong> 3-day NIFTY return &gt; +1.5% ⇒ FAR-ONLY entry (no short leg) · " +
       "<strong>v2 rules from 15 Dec:</strong> 65-qty lot, 1 lot, net-of-cost P&amp;L, monthly loss limit · all trades ever taken are shown (none deleted)";
     el.classList.remove("flash");
