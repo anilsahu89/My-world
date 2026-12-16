@@ -107,7 +107,8 @@ def write_report(res, meta):
          "|---|---|---|---|---|---|---|---|---|---|---|---|"]
     for h, r in res.items():
         s = r["summary"]
-        L.append(f"| {"6-8 window" if h == "w" else h} | {s['closed']} | {s['win_rate']} | {s['realized_gross']:,.0f} | {s['costs']:,.0f} | "
+        label = "6-8 window" if h == "w" else h
+        L.append(f"| {label} | {s['closed']} | {s['win_rate']} | {s['realized_gross']:,.0f} | {s['costs']:,.0f} | "
                  f"**{s['realized']:,.0f}** | {s['avg_net']:,.0f} | {s['profit_factor']} | {s['worst']:,.0f} | "
                  f"{s['max_drawdown']:,.0f} | {s['avg_points']} | {s['exit_reasons']} |")
     L += ["", "Per-variant trades are in data/backtest_ltp_hold.json.", "",
