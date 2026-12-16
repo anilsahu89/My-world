@@ -5443,7 +5443,35 @@
    "no_vol_data": []
   },
   "oh": {
-   "low_vol": [],
+   "low_vol": [
+    "3MINDIA",
+    "AFFLE",
+    "AMBUJACEM",
+    "BATAINDIA",
+    "BANKINDIA",
+    "BANDHANBNK",
+    "BAJAJHLDNG",
+    "CIEINDIA",
+    "CHALET",
+    "GICRE",
+    "DEVYANI",
+    "HEXT",
+    "GRANULES",
+    "INDIACEM",
+    "INFY",
+    "INDGN",
+    "LICHSGFIN",
+    "NEWGEN",
+    "OFSS",
+    "MOTILALOFS",
+    "SONATSOFTW",
+    "STARHEALTH",
+    "TATAINVEST",
+    "SCI",
+    "VIJAYA",
+    "ZENSARTECH",
+    "WELSPUNLIV"
+   ],
    "no_vol_data": []
   }
  },
@@ -5505,14 +5533,44 @@
    "TITAGARH": 0.72,
    "ZYDUSWELL": 0.9
   },
-  "oh": {}
+  "oh": {
+   "3MINDIA": 0.48,
+   "AFFLE": 0.64,
+   "AMBUJACEM": 0.4,
+   "BATAINDIA": 0.43,
+   "BANKINDIA": 1.32,
+   "BANDHANBNK": 1.43,
+   "BAJAJHLDNG": 0.35,
+   "CIEINDIA": 0.15,
+   "CHALET": 0.4,
+   "GICRE": 0.84,
+   "DEVYANI": 0.45,
+   "HEXT": 0.77,
+   "GODIGIT": 2.04,
+   "GRANULES": 0.62,
+   "INDIACEM": 0.25,
+   "INFY": 1.02,
+   "INDGN": 1.21,
+   "LICHSGFIN": 0.31,
+   "NEWGEN": 0.81,
+   "OFSS": 1.46,
+   "MOTILALOFS": 0.8,
+   "SJVN": 1.97,
+   "SONATSOFTW": 0.57,
+   "STARHEALTH": 0.25,
+   "TATAINVEST": 0.2,
+   "SCI": 1.16,
+   "VIJAYA": 0.29,
+   "ZENSARTECH": 0.88,
+   "WELSPUNLIV": 0.59
+  }
  },
  "engine_errors": [],
  "vwap_blocked": {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "ol": [],
   "oh": [
-   "GAIL"
+   "SJVN"
   ]
  },
  "stop_blocked": {
