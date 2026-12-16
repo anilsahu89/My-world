@@ -7,30 +7,8 @@
  "day_losses": 0,
  "done_date": "2026-12-15",
  "btc": {
-  "position": {
-   "side": "SHORT",
-   "entry": 44092.99,
-   "entry_ts": "2026-12-16 05:30:00+05:30",
-   "qty_btc": 0.025199,
-   "notional_inr": 100000.0,
-   "status": "OPEN",
-   "opened": "2026-12-16 05:59:05.802648+05:30"
-  },
+  "position": null,
   "trades": [
-   {
-    "side": "LONG",
-    "entry": 65081.14,
-    "entry_ts": "2026-11-18 04:30:00+05:30",
-    "qty_btc": 0.017073,
-    "notional_inr": 100000.0,
-    "status": "CLOSED",
-    "opened": "2026-11-18 04:59:21.007724+05:30",
-    "exit_ts": "2026-11-18 06:30:00+05:30",
-    "exit_px": 64566.4,
-    "exit_reason": "STOP",
-    "pnl_pct": -0.99,
-    "pnl": -990.92
-   },
    {
     "side": "LONG",
     "entry": 64810.76,
@@ -856,14 +834,23 @@
     "exit_reason": "CHANDELIER",
     "pnl_pct": -1.54,
     "pnl": -1543.7
+   },
+   {
+    "side": "SHORT",
+    "entry": 44092.99,
+    "entry_ts": "2026-12-16 05:30:00+05:30",
+    "qty_btc": 0.025199,
+    "notional_inr": 100000.0,
+    "status": "CLOSED",
+    "opened": "2026-12-16 05:59:05.802648+05:30",
+    "exit_ts": "2026-12-16 05:45:00+05:30",
+    "exit_px": 44454.22,
+    "exit_reason": "CHANDELIER",
+    "pnl_pct": -1.02,
+    "pnl": -1019.24
    }
   ],
   "decisions": [
-   {
-    "time": "01 Dec 02:46",
-    "decision": "EXIT",
-    "detail": "CHANDELIER @ 58680 -> -0.76% (\u20b9-758)"
-   },
    {
     "time": "01 Dec 04:49",
     "decision": "ENTRY",
@@ -1258,6 +1245,11 @@
     "time": "16 Dec 05:59",
     "decision": "ENTRY",
     "detail": "SHORT @ 44093 (notional \u20b91L \u2248 0.025199 BTC)"
+   },
+   {
+    "time": "16 Dec 06:14",
+    "decision": "EXIT",
+    "detail": "CHANDELIER @ 44454 -> -1.02% (\u20b9-1,019)"
    }
   ],
   "peak": 48628.05078125,
