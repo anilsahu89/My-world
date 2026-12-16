@@ -1,5 +1,5 @@
 {
- "updated_at": "16 Dec 2026 19:02 IST",
+ "updated_at": "16 Dec 2026 19:17 IST",
  "desk": "Future Arbitrage",
  "status": "RUNNING",
  "preset": "r1",
@@ -7,7 +7,59 @@
   "rule": "Vault Arbitage 2.x (ARBITAGE_2_0_RULES.md): when spot > current-month future > next-month future and the gaps pass the filters, BUY the current-month future and SELL the next-month \u2014 collect the basis as it converges. Direction-immune. Exit: current future closes back at/above spot, or expiry. Live preset r1: basis>=10 & >=1% of spot, spread<=0.6x basis, next-vol>=250, entries 7-21 days before expiry. Rs 1L pilot, 1 lot, max 3 concurrent, Rs 15k/day kill-switch.",
   "source": "video SMky9fADQZw: 'not every gap is arbitrage \u2014 track the pair's history'"
  },
- "situation": [],
+ "situation": [
+  {
+   "symbol": "LODHA",
+   "spot": 1249.0,
+   "current": 1235.0,
+   "next": 1231.2,
+   "basis": 14.0,
+   "spread": 3.8,
+   "basis_pct": 1.12,
+   "spread_value": 2375,
+   "lot": 625,
+   "vol_curr": 2198,
+   "vol_next": 821,
+   "dte": 13,
+   "preset": "R1 relaxed",
+   "preset_pass": true,
+   "verdict": "R1 relaxed pass"
+  },
+  {
+   "symbol": "IRFC",
+   "spot": 76.95,
+   "current": 76.43,
+   "next": 76.36,
+   "basis": 0.52,
+   "spread": 0.07,
+   "basis_pct": 0.68,
+   "spread_value": 380,
+   "lot": 5425,
+   "vol_curr": 2463,
+   "vol_next": 1185,
+   "dte": 13,
+   "preset": "R1 relaxed",
+   "preset_pass": false,
+   "verdict": "rejected: basis<10 (0.5); basis<1%"
+  },
+  {
+   "symbol": "LTF",
+   "spot": 265.6,
+   "current": 264.0,
+   "next": 263.25,
+   "basis": 1.6,
+   "spread": 0.75,
+   "basis_pct": 0.6,
+   "spread_value": 1688,
+   "lot": 2250,
+   "vol_curr": 8045,
+   "vol_next": 1916,
+   "dte": 13,
+   "preset": "R1 relaxed",
+   "preset_pass": false,
+   "verdict": "rejected: basis<10 (1.6); basis<1%"
+  }
+ ],
  "open": [],
  "closed": [
   {
@@ -24,7 +76,9 @@
   "realized": -2502.5,
   "mtm": 0.0,
   "equity": 97497.5,
-  "entered_today": [],
+  "entered_today": [
+   "Candidate(rank=1, symbol='LODHA', scan_date=datetime.date(2026, 12, 16), spot=1249.0, curr_expiry=datetime.date(2026, 12, 29), next_expiry=datetime.date(2027, 1, 25), curr_future=1235.0, next_future=1231.2, basis=14.0, spread=3.7999999999999545, basis_spread_ratio=3.6842105263158333, basis_pct=1.120896717373899, spread_value=2374.999999999972, lot=625, curr_volume=2198, next_volume=821, days_to_expiry=13)"
+  ],
   "kill_switch": false
  },
  "shadow": {
@@ -36,7 +90,7 @@
     "entry_date": "2026-12-14",
     "basis": 16.4,
     "spread": 3.7,
-    "last_spread": 7.7,
+    "last_spread": 3.8,
     "dte_exp": "2026-12-29"
    },
    {
@@ -44,7 +98,7 @@
     "entry_date": "2026-12-15",
     "basis": 11.2,
     "spread": 5.0,
-    "last_spread": 5.0,
+    "last_spread": 9.6,
     "dte_exp": "2026-12-29"
    }
   ],
@@ -140,5 +194,5 @@
    "pnl": -4840.0
   }
  },
- "bhav_date": "2026-12-15"
+ "bhav_date": "2026-12-16"
 }
