@@ -1,6 +1,6 @@
 {
   "strategy": "hm-btc-gold",
-  "scanned_at": "2026-12-17 08:39:48 IST",
+  "scanned_at": "2026-12-17 08:54:58 IST",
   "status": "success",
   "signals": 0,
   "open": [
@@ -1112,11 +1112,11 @@
         "BTC",
         "1h",
         "2026-12-17 02:00",
-        63.1,
-        44.5,
-        65.0,
-        18.6,
-        2.92,
+        64.2,
+        47.4,
+        66.4,
+        16.8,
+        3.04,
         "GAP-ANGLE-BUY"
       ],
       [
@@ -1154,5 +1154,5 @@
       ]
     ]
   },
-  "text_report": "HM BTC/GOLD desk \u2014 Thu 17 Dec 2026 08:39\n\nBTC  1h      2026-12-17 02:00  RSI  63.1 red  44.5 green  65.0 gap   18.6 ang   2.92  (state, not fresh) \u26a0\nBTC  daily   2026-12-15 00:00  RSI  27.7 red  28.0 green  29.9 gap   -0.4 ang  -2.54  \nBTC  weekly  2026-12-11 00:00  RSI  20.9 red  45.4 green  20.8 gap  -24.5 ang  -1.13  (state, not fresh) \u26a0\nGOLD weekly  2026-12-11 00:00  RSI  37.8 red  39.0 green  37.2 gap   -1.2 ang   4.48   \u26a0\n\n  BTC (1h): fast line touched RSI after separation \u2014 exhaustion warning\n  BTC (weekly): fast line touched RSI after separation \u2014 exhaustion warning\n  GOLD (weekly): fast line touched RSI after separation \u2014 exhaustion warning\n\nOpen paper positions: 1\n  2026-10-09 00:00 GOLD weekly  GAP-ANGLE-SELL          SHORT @ 4216.3 (25,000)"
+  "text_report": "HM BTC/GOLD desk \u2014 Thu 17 Dec 2026 08:54\n\nBTC  1h      2026-12-17 02:00  RSI  64.2 red  47.4 green  66.4 gap   16.8 ang   3.04  (state, not fresh) \u26a0\nBTC  daily   2026-12-15 00:00  RSI  27.7 red  28.0 green  29.9 gap   -0.4 ang  -2.54  \nBTC  weekly  2026-12-11 00:00  RSI  20.9 red  45.4 green  20.8 gap  -24.5 ang  -1.13  (state, not fresh) \u26a0\nGOLD weekly  2026-12-11 00:00  RSI  37.8 red  39.0 green  37.2 gap   -1.2 ang   4.48   \u26a0\n\n  BTC (1h): fast line touched RSI after separation \u2014 exhaustion warning\n  BTC (weekly): fast line touched RSI after separation \u2014 exhaustion warning\n  GOLD (weekly): fast line touched RSI after separation \u2014 exhaustion warning\n\nOpen paper positions: 1\n  2026-10-09 00:00 GOLD weekly  GAP-ANGLE-SELL          SHORT @ 4216.3 (25,000)"
 }
