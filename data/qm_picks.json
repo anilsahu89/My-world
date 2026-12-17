@@ -1,6 +1,6 @@
 {
- "date": "2026-12-16",
- "updated_at": "16 Dec 2026 17:28:23 IST",
+ "date": "2026-12-17",
+ "updated_at": "17 Dec 2026 17:28:16 IST",
  "nifty_gate": {
   "hm_buy_state": false,
   "above_sma20": false,
@@ -9,94 +9,157 @@
  "rule": "QM entry families: HM-buy (RSI9>55 V-turn, NIFTY in HM buy state) · 52-week closing high (vol ≥1.5x) · BB Blast squeeze on daily/weekly/monthly (NIFTY > SMA20) · 50-day return must beat NIFTY (RS-50 gate) · NIFTY-500 · ₹5cr turnover · entries capped 2/day by the desk",
  "signals": [
   {
-   "sym": "PVRINOX",
+   "sym": "KPRMILL",
    "setup": "QM-BBd",
-   "rsi": 61.4,
-   "note": "BB squeeze rank 0% blast on d bars",
-   "close": 1721.9,
-   "date": "2026-12-16",
-   "rs50": 1.417
+   "rsi": 79.2,
+   "note": "BB squeeze rank 2% blast on d bars",
+   "close": 1258.2,
+   "date": "2026-12-17",
+   "rs50": 1.173
+  },
+  {
+   "sym": "POONAWALLA",
+   "setup": "QM-BBd",
+   "rsi": 79.2,
+   "note": "BB squeeze rank 11% blast on d bars",
+   "close": 536.15,
+   "date": "2026-12-17",
+   "rs50": 1.186
   },
   {
    "sym": "KPRMILL",
    "setup": "QM-BBw",
    "rsi": 75.8,
    "note": "BB squeeze rank 9% blast on w bars",
-   "close": 1241.8,
-   "date": "2026-12-16",
-   "rs50": 1.159
+   "close": 1258.2,
+   "date": "2026-12-17",
+   "rs50": 1.173
   },
   {
-   "sym": "BLS",
+   "sym": "ANANDRATHI",
    "setup": "QM-HM",
-   "rsi": 78.8,
-   "note": "RSI9 79 V-turn above rising SMA20",
-   "close": 248.37,
-   "date": "2026-12-16",
-   "rs50": 1.147
+   "rsi": 71.8,
+   "note": "RSI9 72 V-turn above rising SMA20",
+   "close": 2505.0,
+   "date": "2026-12-17",
+   "rs50": 1.175
+  },
+  {
+   "sym": "NH",
+   "setup": "QM-HM",
+   "rsi": 65.2,
+   "note": "RSI9 65 V-turn above rising SMA20",
+   "close": 2076.6,
+   "date": "2026-12-17",
+   "rs50": 1.206
+  },
+  {
+   "sym": "ZYDUSLIFE",
+   "setup": "QM-HM",
+   "rsi": 93.1,
+   "note": "RSI9 93 V-turn above rising SMA20",
+   "close": 1333.5,
+   "date": "2026-12-17",
+   "rs50": 1.171
+  },
+  {
+   "sym": "SONACOMS",
+   "setup": "QM-HM",
+   "rsi": 71.2,
+   "note": "RSI9 71 V-turn above rising SMA20",
+   "close": 1005.0,
+   "date": "2026-12-17",
+   "rs50": 1.261
+  },
+  {
+   "sym": "FORTIS",
+   "setup": "QM-HM",
+   "rsi": 69.0,
+   "note": "RSI9 69 V-turn above rising SMA20",
+   "close": 894.7,
+   "date": "2026-12-17",
+   "rs50": 1.171
+  },
+  {
+   "sym": "PPLPHARMA",
+   "setup": "QM-HM",
+   "rsi": 73.9,
+   "note": "RSI9 74 V-turn above rising SMA20",
+   "close": 266.0,
+   "date": "2026-12-17",
+   "rs50": 1.365
+  },
+  {
+   "sym": "TRIDENT",
+   "setup": "QM-HM",
+   "rsi": 66.3,
+   "note": "RSI9 66 V-turn above rising SMA20",
+   "close": 26.22,
+   "date": "2026-12-17",
+   "rs50": 1.201
   },
   {
    "sym": "DATAPATTNS",
    "setup": "QM-52W",
-   "rsi": 75.2,
-   "note": "new 52w closing high 5049.0, vol 3.7x",
-   "close": 5049.0,
-   "date": "2026-12-16",
-   "rs50": 1.188
+   "rsi": 76.5,
+   "note": "new 52w closing high 5068.0, vol 1.7x",
+   "close": 5068.0,
+   "date": "2026-12-17",
+   "rs50": 1.199
   },
   {
    "sym": "GLENMARK",
    "setup": "QM-52W",
-   "rsi": 68.0,
-   "note": "new 52w closing high 3125.2, vol 2.1x",
-   "close": 3125.2,
-   "date": "2026-12-16",
-   "rs50": 1.341
+   "rsi": 72.2,
+   "note": "new 52w closing high 3291.0, vol 2.4x",
+   "close": 3291.0,
+   "date": "2026-12-17",
+   "rs50": 1.434
   },
   {
-   "sym": "SUNPHARMA",
+   "sym": "ANANDRATHI",
    "setup": "QM-52W",
-   "rsi": 83.0,
-   "note": "new 52w closing high 2084.3, vol 2.0x",
-   "close": 2084.3,
-   "date": "2026-12-16",
-   "rs50": 1.157
+   "rsi": 71.8,
+   "note": "new 52w closing high 2505.0, vol 2.3x",
+   "close": 2505.0,
+   "date": "2026-12-17",
+   "rs50": 1.175
   },
   {
-   "sym": "PVRINOX",
+   "sym": "ATHERENERG",
    "setup": "QM-52W",
-   "rsi": 61.4,
-   "note": "new 52w closing high 1721.9, vol 1.6x",
-   "close": 1721.9,
-   "date": "2026-12-16",
-   "rs50": 1.417
+   "rsi": 82.6,
+   "note": "new 52w closing high 2175.0, vol 2.3x",
+   "close": 2175.0,
+   "date": "2026-12-17",
+   "rs50": 1.543
   },
   {
-   "sym": "ASTERDM",
+   "sym": "ZYDUSLIFE",
    "setup": "QM-52W",
-   "rsi": 84.6,
-   "note": "new 52w closing high 872.8, vol 1.6x",
-   "close": 872.85,
-   "date": "2026-12-16",
-   "rs50": 1.231
-  },
-  {
-   "sym": "MINDACORP",
-   "setup": "QM-52W",
-   "rsi": 89.2,
-   "note": "new 52w closing high 807.5, vol 2.2x",
-   "close": 807.45,
-   "date": "2026-12-16",
-   "rs50": 1.21
+   "rsi": 93.1,
+   "note": "new 52w closing high 1333.5, vol 3.9x",
+   "close": 1333.5,
+   "date": "2026-12-17",
+   "rs50": 1.171
   },
   {
    "sym": "THELEELA",
    "setup": "QM-52W",
-   "rsi": 95.1,
-   "note": "new 52w closing high 768.8, vol 1.7x",
-   "close": 768.75,
-   "date": "2026-12-16",
-   "rs50": 1.351
+   "rsi": 95.7,
+   "note": "new 52w closing high 782.8, vol 2.1x",
+   "close": 782.75,
+   "date": "2026-12-17",
+   "rs50": 1.355
+  },
+  {
+   "sym": "HONASA",
+   "setup": "QM-52W",
+   "rsi": 52.2,
+   "note": "new 52w closing high 558.8, vol 9.1x",
+   "close": 558.85,
+   "date": "2026-12-17",
+   "rs50": 1.264
   }
  ]
 }
