@@ -1,5 +1,5 @@
 {
- "updated_at": "17 Dec 2026 09:37:46 IST",
+ "updated_at": "17 Dec 2026 09:41:44 IST",
  "feed": "angel",
  "feed_note": "Angel SmartAPI live feed (cloud, no Mac)",
  "status": "RUNNING",
@@ -42,21 +42,21 @@
  "vol_audit": {
   "ol": {},
   "oh": {
-   "PATANJALI": 11.12,
+   "PATANJALI": 12.63,
+   "KIRLOSENG": 2.58,
    "IRCON": 2.35,
-   "KIRLOSENG": 2.29,
    "MAXHEALTH": 1.23,
    "BANDHANBNK": 1.22,
+   "BSE": 1.2,
    "MPHASIS": 1.18,
    "BSOFT": 1.16,
-   "BSE": 1.13,
    "ZEEL": 1.07,
    "NAM-INDIA": 1.02,
    "JKTYRE": 0.96,
    "RAILTEL": 0.95,
    "INDUSINDBK": 0.92,
-   "GAIL": 0.81,
-   "BELRISE": 0.8
+   "CEATLTD": 0.89,
+   "GAIL": 0.81
   }
  },
  "engine_errors": [],
