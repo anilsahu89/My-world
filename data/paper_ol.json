@@ -1,5 +1,5 @@
 {
- "updated_at": "17 Dec 2026 09:29:55 IST",
+ "updated_at": "17 Dec 2026 09:33:42 IST",
  "feed": "angel",
  "feed_note": "Angel SmartAPI live feed (cloud, no Mac)",
  "status": "RUNNING",
@@ -23,11 +23,42 @@
   "max_stop_pct": 1.5,
   "max_per_setup": 3
  },
- "vol_blocked": {},
+ "vol_blocked": {
+  "ol": {
+   "low_vol": 0,
+   "no_vol_data": 0
+  },
+  "oh": {
+   "low_vol": 76,
+   "no_vol_data": 0
+  }
+ },
  "trend_blocked": {},
- "vwap_blocked": {},
+ "vwap_blocked": {
+  "ol": 0,
+  "oh": 2
+ },
  "stop_blocked": {},
- "vol_audit": {},
+ "vol_audit": {
+  "ol": {},
+  "oh": {
+   "PATANJALI": 10.16,
+   "IRCON": 2.35,
+   "KIRLOSENG": 2.29,
+   "MAXHEALTH": 1.23,
+   "MPHASIS": 1.18,
+   "BSOFT": 1.16,
+   "ZEEL": 1.07,
+   "NAM-INDIA": 1.02,
+   "BANDHANBNK": 1.0,
+   "BSE": 0.99,
+   "JKTYRE": 0.96,
+   "RAILTEL": 0.95,
+   "INDUSINDBK": 0.92,
+   "GAIL": 0.81,
+   "BELRISE": 0.8
+  }
+ },
  "engine_errors": [],
  "summary": {
   "open_count": 0,
