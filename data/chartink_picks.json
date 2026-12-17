@@ -1,23 +1,23 @@
 {
- "updated_at": "17 Dec 2026 10:24:52 IST",
+ "updated_at": "17 Dec 2026 17:32:09 IST",
  "rule": "Top-5 Chartink setups by 20-day win rate (5y backtest, 124,578 trades) · entry next open · exit: daily close < SMA20 · 30-session time stop · -10% backstop · ₹10,000/trade · max 10 open, 5 new/day · EOD scan 17:50 IST",
  "note": "Signals scanned directly from completed NSE-500 daily bars (same conditions as the Chartink MAHI dashboard scans; setup column shows which rule fired). First scan 5 Nov 2026.",
  "end_date": "2027-03-31",
  "summary": {
-  "open": 10,
-  "pending": 0,
-  "closed": 10,
+  "open": 9,
+  "pending": 1,
+  "closed": 11,
   "wins": 5,
-  "losses": 5,
-  "win_rate": 50.0,
-  "pnl_inr": -70.91
+  "losses": 6,
+  "win_rate": 45.5,
+  "pnl_inr": -331.06
  },
  "by_setup": [
   {
    "setup": "BB-STACK",
    "label": "BB Stack (M+W+D)",
    "rule": "Monthly+Weekly+Daily close all above their upper Bollinger band(20,2) and above the prior bar, close <= open*1.16, prior turnover >= 40L",
-   "open": 2,
+   "open": 3,
    "closed": 3,
    "win_rate": 33.3,
    "pnl": -724.26
@@ -26,10 +26,10 @@
    "setup": "ABV-MBB",
    "label": "Above Monthly BB",
    "rule": "Daily close >= monthly upper BB(20,2) while the previous 2 monthly closes were below their BBs",
-   "open": 8,
-   "closed": 7,
-   "win_rate": 57.1,
-   "pnl": 653.35
+   "open": 7,
+   "closed": 8,
+   "win_rate": 50.0,
+   "pnl": 393.2
   },
   {
    "setup": "SWING-SH",
@@ -72,7 +72,7 @@
    "qty": 20,
    "entry": 482.35,
    "sl": 434.12,
-   "sessions": 25,
+   "sessions": 26,
    "exit": null,
    "exit_date": null,
    "reason": null,
@@ -90,7 +90,7 @@
    "qty": 27,
    "entry": 365.15,
    "sl": 328.63,
-   "sessions": 25,
+   "sessions": 26,
    "exit": null,
    "exit_date": null,
    "reason": null,
@@ -108,7 +108,7 @@
    "qty": 3,
    "entry": 2670.0,
    "sl": 2403.0,
-   "sessions": 25,
+   "sessions": 26,
    "exit": null,
    "exit_date": null,
    "reason": null,
@@ -126,7 +126,7 @@
    "qty": 28,
    "entry": 353.25,
    "sl": 317.93,
-   "sessions": 19,
+   "sessions": 20,
    "exit": null,
    "exit_date": null,
    "reason": null,
@@ -144,7 +144,7 @@
    "qty": 8,
    "entry": 1235.0,
    "sl": 1111.5,
-   "sessions": 12,
+   "sessions": 13,
    "exit": null,
    "exit_date": null,
    "reason": null,
@@ -162,7 +162,7 @@
    "qty": 7,
    "entry": 1335.2,
    "sl": 1201.68,
-   "sessions": 12,
+   "sessions": 13,
    "exit": null,
    "exit_date": null,
    "reason": null,
@@ -180,7 +180,7 @@
    "qty": 4,
    "entry": 2343.5,
    "sl": 2109.15,
-   "sessions": 12,
+   "sessions": 13,
    "exit": null,
    "exit_date": null,
    "reason": null,
@@ -198,25 +198,7 @@
    "qty": 7,
    "entry": 1423.0,
    "sl": 1280.7,
-   "sessions": 2,
-   "exit": null,
-   "exit_date": null,
-   "reason": null,
-   "pnl": null
-  },
-  {
-   "id": 24,
-   "signal_date": "2026-12-16",
-   "symbol": "ABDL",
-   "setup": "ABV-MBB",
-   "setup_name": "Above Monthly BB",
-   "side": "BUY",
-   "status": "OPEN",
-   "entry_date": "2026-12-17",
-   "qty": 11,
-   "entry": 833.9,
-   "sl": 750.51,
-   "sessions": 0,
+   "sessions": 3,
    "exit": null,
    "exit_date": null,
    "reason": null,
@@ -234,6 +216,26 @@
    "qty": 1,
    "entry": 9542.0,
    "sl": 8587.8,
+   "sessions": 1,
+   "exit": null,
+   "exit_date": null,
+   "reason": null,
+   "pnl": null
+  }
+ ],
+ "pending": [
+  {
+   "id": 26,
+   "signal_date": "2026-12-17",
+   "symbol": "RKFORGE",
+   "setup": "BB-STACK",
+   "setup_name": "BB Stack (M+W+D)",
+   "side": "BUY",
+   "status": "PENDING",
+   "entry_date": null,
+   "qty": null,
+   "entry": null,
+   "sl": null,
    "sessions": 0,
    "exit": null,
    "exit_date": null,
@@ -241,7 +243,6 @@
    "pnl": null
   }
  ],
- "pending": [],
  "closed": [
   {
    "id": 2,
@@ -422,6 +423,24 @@
    "exit_date": "2026-12-16",
    "reason": "BACKSTOP",
    "pnl": -996.96
+  },
+  {
+   "id": 24,
+   "signal_date": "2026-12-16",
+   "symbol": "ABDL",
+   "setup": "ABV-MBB",
+   "setup_name": "Above Monthly BB",
+   "side": "BUY",
+   "status": "CLOSED",
+   "entry_date": "2026-12-17",
+   "qty": 11,
+   "entry": 833.9,
+   "sl": 750.51,
+   "sessions": 1,
+   "exit": 810.25,
+   "exit_date": "2026-12-17",
+   "reason": "SMA20x",
+   "pnl": -260.15
   }
  ]
 }
