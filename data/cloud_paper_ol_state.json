@@ -1,6 +1,6 @@
 {
  "version": 1,
- "next_id": 304,
+ "next_id": 307,
  "trades": [
   {
    "id": 1,
@@ -5383,10 +5383,64 @@
    "status": "CLOSED",
    "feed": "angel-f3",
    "drive_pct": 2.13
+  },
+  {
+   "id": 304,
+   "date": "2026-12-17",
+   "setup": "f3",
+   "symbol": "MOTILALOFS",
+   "side": "BUY",
+   "qty": 1,
+   "entry_time": "12:20:45",
+   "entry_price": 1313.5,
+   "sl_price": 1230.72,
+   "exit_time": null,
+   "exit_price": null,
+   "reason": null,
+   "pnl": null,
+   "status": "OPEN",
+   "feed": "angel-f3",
+   "drive_pct": 5.53
+  },
+  {
+   "id": 305,
+   "date": "2026-12-17",
+   "setup": "f3",
+   "symbol": "CROMPTON",
+   "side": "BUY",
+   "qty": 7,
+   "entry_time": "12:20:45",
+   "entry_price": 211.0,
+   "sl_price": 198.19,
+   "exit_time": null,
+   "exit_price": null,
+   "reason": null,
+   "pnl": null,
+   "status": "OPEN",
+   "feed": "angel-f3",
+   "drive_pct": 4.9
+  },
+  {
+   "id": 306,
+   "date": "2026-12-17",
+   "setup": "f3",
+   "symbol": "ZYDUSLIFE",
+   "side": "BUY",
+   "qty": 1,
+   "entry_time": "12:20:45",
+   "entry_price": 1311.8,
+   "sl_price": 1232.11,
+   "exit_time": null,
+   "exit_price": null,
+   "reason": null,
+   "pnl": null,
+   "status": "OPEN",
+   "feed": "angel-f3",
+   "drive_pct": 4.28
   }
  ],
  "seeded": true,
- "f3_done_date": "2026-12-16",
+ "f3_done_date": "2026-12-17",
  "reentry_watch": [],
  "vol_blocked": {
   "date": "2026-12-17",
