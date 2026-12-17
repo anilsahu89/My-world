@@ -1,8 +1,32 @@
 {
  "version": 1,
- "next_id": 28,
- "trades": [],
- "decisions": [],
+ "next_id": 29,
+ "trades": [
+  {
+   "id": 28,
+   "setup": "FIRST3",
+   "side": "CE",
+   "symbol": "NIFTY ATM CE",
+   "entry_date": "2026-12-17",
+   "entry_bar": 6,
+   "entry_idx": 25593.15,
+   "stop_idx": 25461.7,
+   "target_idx": 25790.33,
+   "driver_low": 25461.69921875,
+   "r_multiple": 0.0,
+   "lots": 2,
+   "lot_qty": 65,
+   "status": "OPEN",
+   "structure": "trend-continuation"
+  }
+ ],
+ "decisions": [
+  {
+   "time": "11:02:42",
+   "decision": "ENTRY",
+   "detail": "FIRST3 stack @ 25593.2 SL 25461.7 TGT 25790.3"
+  }
+ ],
  "day": "2026-12-17",
  "day_losses": 0,
  "done_date": "2026-12-17",
