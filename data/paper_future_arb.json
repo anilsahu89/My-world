@@ -1,5 +1,5 @@
 {
- "updated_at": "17 Dec 2026 18:47 IST",
+ "updated_at": "17 Dec 2026 19:02 IST",
  "desk": "Future Arbitrage",
  "status": "RUNNING",
  "preset": "r1",
@@ -9,55 +9,21 @@
  },
  "situation": [
   {
-   "symbol": "LODHA",
-   "spot": 1249.0,
-   "current": 1235.0,
-   "next": 1231.2,
-   "basis": 14.0,
-   "spread": 3.8,
-   "basis_pct": 1.12,
-   "spread_value": 2375,
-   "lot": 625,
-   "vol_curr": 2198,
-   "vol_next": 821,
-   "dte": 13,
-   "preset": "R1 relaxed",
-   "preset_pass": true,
-   "verdict": "R1 relaxed pass"
-  },
-  {
-   "symbol": "IRFC",
-   "spot": 76.95,
-   "current": 76.43,
-   "next": 76.36,
-   "basis": 0.52,
-   "spread": 0.07,
-   "basis_pct": 0.68,
-   "spread_value": 380,
-   "lot": 5425,
-   "vol_curr": 2463,
-   "vol_next": 1185,
-   "dte": 13,
+   "symbol": "VMM",
+   "spot": 83.3,
+   "current": 82.82,
+   "next": 82.35,
+   "basis": 0.48,
+   "spread": 0.47,
+   "basis_pct": 0.58,
+   "spread_value": 2279,
+   "lot": 4850,
+   "vol_curr": 8083,
+   "vol_next": 1294,
+   "dte": 12,
    "preset": "R1 relaxed",
    "preset_pass": false,
-   "verdict": "rejected: basis<10 (0.5); basis<1%"
-  },
-  {
-   "symbol": "LTF",
-   "spot": 265.6,
-   "current": 264.0,
-   "next": 263.25,
-   "basis": 1.6,
-   "spread": 0.75,
-   "basis_pct": 0.6,
-   "spread_value": 1688,
-   "lot": 2250,
-   "vol_curr": 8045,
-   "vol_next": 1916,
-   "dte": 13,
-   "preset": "R1 relaxed",
-   "preset_pass": false,
-   "verdict": "rejected: basis<10 (1.6); basis<1%"
+   "verdict": "rejected: basis<10 (0.5); basis<1%; spread>0.6x-basis"
   }
  ],
  "open": [],
@@ -88,7 +54,7 @@
     "entry_date": "2026-12-14",
     "basis": 16.4,
     "spread": 3.7,
-    "last_spread": 3.8,
+    "last_spread": 9.1,
     "dte_exp": "2026-12-29"
    },
    {
@@ -96,7 +62,7 @@
     "entry_date": "2026-12-15",
     "basis": 11.2,
     "spread": 5.0,
-    "last_spread": 9.6,
+    "last_spread": 9.9,
     "dte_exp": "2026-12-29"
    }
   ],
@@ -192,5 +158,5 @@
    "pnl": -4840.0
   }
  },
- "bhav_date": "2026-12-16"
+ "bhav_date": "2026-12-17"
 }
