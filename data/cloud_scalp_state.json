@@ -15,8 +15,13 @@
    "r_multiple": 0.0,
    "lots": 2,
    "lot_qty": 65,
-   "status": "OPEN",
-   "structure": "trend-pullback"
+   "status": "CLOSED",
+   "structure": "trend-pullback",
+   "exit_bar": 0,
+   "exit_reason": "TACTICAL-VWAP",
+   "exit_idx": 25590.75,
+   "pnl_pts": -114.5,
+   "pnl": -7439.25
   }
  ],
  "decisions": [
@@ -24,10 +29,15 @@
    "time": "10:47:08",
    "decision": "ENTRY",
    "detail": "VWAP bounce @ 25705.2 SL 25554.2 TGT 26007.1"
+  },
+  {
+   "time": "10:50:35",
+   "decision": "EXIT",
+   "detail": "NIFTY ATM CE TACTICAL-VWAP @ 25590.8 -> -114.5 pts"
   }
  ],
  "day": "2026-12-18",
- "day_losses": 0,
+ "day_losses": 1,
  "done_date": "2026-12-18",
  "btc": {
   "position": {
