@@ -1,5 +1,5 @@
 {
- "updated_at": "18 Dec 2026 09:29:53 IST",
+ "updated_at": "18 Dec 2026 09:35:59 IST",
  "feed": "angel",
  "feed_note": "Angel SmartAPI live feed (cloud, no Mac)",
  "status": "RUNNING",
@@ -23,11 +23,42 @@
   "max_stop_pct": 1.5,
   "max_per_setup": 3
  },
- "vol_blocked": {},
+ "vol_blocked": {
+  "ol": {
+   "low_vol": 0,
+   "no_vol_data": 0
+  },
+  "oh": {
+   "low_vol": 49,
+   "no_vol_data": 0
+  }
+ },
  "trend_blocked": {},
- "vwap_blocked": {},
+ "vwap_blocked": {
+  "ol": 0,
+  "oh": 2
+ },
  "stop_blocked": {},
- "vol_audit": {},
+ "vol_audit": {
+  "ol": {},
+  "oh": {
+   "PREMIERENE": 6.72,
+   "AMBUJACEM": 2.33,
+   "SHYAMMETL": 1.8,
+   "WHIRLPOOL": 1.29,
+   "INDHOTEL": 1.23,
+   "ZYDUSLIFE": 1.17,
+   "SHREECEM": 1.09,
+   "IKS": 1.01,
+   "SUNDARMFIN": 0.89,
+   "360ONE": 0.88,
+   "JIOFIN": 0.79,
+   "BOSCHLTD": 0.78,
+   "GRSE": 0.78,
+   "MAHABANK": 0.77,
+   "THELEELA": 0.76
+  }
+ },
  "engine_errors": [],
  "summary": {
   "open_count": 0,
