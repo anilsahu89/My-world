@@ -37,8 +37,13 @@
    "r_multiple": 0.0,
    "lots": 2,
    "lot_qty": 65,
-   "status": "OPEN",
-   "structure": "trend-continuation"
+   "status": "CLOSED",
+   "structure": "trend-continuation",
+   "exit_bar": 0,
+   "exit_reason": "SL",
+   "exit_idx": 25633.7,
+   "pnl_pts": -86.4,
+   "pnl": -5616.0
   }
  ],
  "decisions": [
@@ -56,10 +61,15 @@
    "time": "11:17:56",
    "decision": "ENTRY",
    "detail": "FIRST3 stack @ 25720.1 SL 25633.7 TGT 25849.7"
+  },
+  {
+   "time": "11:21:22",
+   "decision": "EXIT",
+   "detail": "NIFTY ATM CE SL @ 25633.7 -> -86.4 pts"
   }
  ],
  "day": "2026-12-18",
- "day_losses": 1,
+ "day_losses": 2,
  "done_date": "2026-12-18",
  "btc": {
   "position": null,
