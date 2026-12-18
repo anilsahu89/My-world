@@ -1,5 +1,5 @@
 {
- "updated_at": "18 Dec 2026 19:02 IST",
+ "updated_at": "18 Dec 2026 19:17 IST",
  "desk": "Future Arbitrage",
  "status": "RUNNING",
  "preset": "r1",
@@ -144,16 +144,12 @@
   "realized": -2502.5,
   "mtm": 0.0,
   "equity": 97497.5,
-  "entered_today": [
-   "Candidate(rank=1, symbol='DIXON', scan_date=datetime.date(2026, 12, 18), spot=12942.0, curr_expiry=datetime.date(2026, 12, 29), next_expiry=datetime.date(2027, 1, 25), curr_future=12655.0, next_future=12544.0, basis=287.0, spread=111.0, basis_spread_ratio=2.5855855855855854, basis_pct=2.2175861536084067, spread_value=5550.0, lot=50, curr_volume=4154, next_volume=1858, days_to_expiry=11)"
-  ],
+  "entered_today": [],
   "kill_switch": false
  },
  "shadow": {
   "rule": "R2 shadow (exploratory): basis>=8 & >=0.4% of spot, spread<=0.8x basis, next-vol>=100, 5-21d to expiry \u00b7 same exits as the real book \u00b7 1 lot \u00b7 max 3 open \u00b7 tracked for rule learning only \u2014 not in the pilot equity",
-  "entered_today": [
-   "DIXON"
-  ],
+  "entered_today": [],
   "open": [
    {
     "symbol": "LODHA",
@@ -176,7 +172,7 @@
     "entry_date": "2026-12-18",
     "basis": 287.0,
     "spread": 111.0,
-    "last_spread": null,
+    "last_spread": 111.0,
     "dte_exp": "2026-12-29"
    }
   ],

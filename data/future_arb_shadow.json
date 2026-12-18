@@ -48,7 +48,12 @@
    "basis": 287.0,
    "spread": 111.0,
    "lot": 50,
-   "preset": "R2 shadow"
+   "preset": "R2 shadow",
+   "last_spot": 12942.0,
+   "last_curr": 12655.0,
+   "last_next": 12544.0,
+   "last_spread": 111.0,
+   "last_date": "2026-12-18"
   }
  ],
  "closed": [
