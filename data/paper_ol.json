@@ -1,5 +1,5 @@
 {
- "updated_at": "18 Dec 2026 14:58:54 IST",
+ "updated_at": "18 Dec 2026 15:02:17 IST",
  "feed": "angel",
  "feed_note": "Angel SmartAPI live feed (cloud, no Mac)",
  "status": "RUNNING",
@@ -61,18 +61,19 @@
  },
  "engine_errors": [],
  "summary": {
-  "open_count": 3,
-  "closed_count": 300,
+  "open_count": 0,
+  "closed_count": 303,
   "trades_today": 3,
-  "today_pnl": 0,
-  "realized_total": -2547.34,
-  "unrealized": -48.06,
-  "wins": 131,
-  "losses": 169,
-  "win_rate": 43.7,
+  "today_pnl": -34.84,
+  "realized_total": -2582.18,
+  "unrealized": 0,
+  "wins": 132,
+  "losses": 171,
+  "win_rate": 43.6,
   "days": 50
  },
- "open": [
+ "open": [],
+ "closed": [
   {
    "id": 307,
    "date": "2026-12-18",
@@ -83,14 +84,11 @@
    "entry_time": "12:22:19",
    "entry_price": 889.3,
    "sl_price": 831.82,
-   "exit_time": null,
-   "exit_price": null,
-   "reason": null,
-   "pnl": -12.45,
-   "feed": "angel-f3",
-   "drive_pct": 4.11,
-   "ltp": 876.85,
-   "pnl_pct": -1.4
+   "exit_time": "15:01:57",
+   "exit_price": 881.75,
+   "reason": "EOD",
+   "pnl": -7.55,
+   "feed": "angel-f3"
   },
   {
    "id": 308,
@@ -102,14 +100,11 @@
    "entry_time": "12:22:19",
    "entry_price": 147.64,
    "sl_price": 142.47,
-   "exit_time": null,
-   "exit_price": null,
-   "reason": null,
-   "pnl": -3.61,
-   "feed": "angel-f3",
-   "drive_pct": 2.92,
-   "ltp": 147.45,
-   "pnl_pct": -0.13
+   "exit_time": "15:01:57",
+   "exit_price": 147.73,
+   "reason": "EOD",
+   "pnl": 1.71,
+   "feed": "angel-f3"
   },
   {
    "id": 309,
@@ -121,17 +116,12 @@
    "entry_time": "12:22:19",
    "entry_price": 5409.0,
    "sl_price": 5169.02,
-   "exit_time": null,
-   "exit_price": null,
-   "reason": null,
-   "pnl": -32.0,
-   "feed": "angel-f3",
-   "drive_pct": 2.59,
-   "ltp": 5377.0,
-   "pnl_pct": -0.59
-  }
- ],
- "closed": [
+   "exit_time": "15:01:57",
+   "exit_price": 5380.0,
+   "reason": "EOD",
+   "pnl": -29.0,
+   "feed": "angel-f3"
+  },
   {
    "id": 304,
    "date": "2026-12-17",
@@ -5690,10 +5680,10 @@
    "trades": 3,
    "ol": 0,
    "oh": 0,
-   "wins": 0,
-   "losses": 0,
-   "pnl": 0,
-   "cum": -2547.34
+   "wins": 1,
+   "losses": 2,
+   "pnl": -34.84,
+   "cum": -2582.18
   }
  ]
 }
