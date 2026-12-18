@@ -1,5 +1,5 @@
 {
- "updated_at": "18 Dec 2026 12:19:17 IST",
+ "updated_at": "18 Dec 2026 12:22:56 IST",
  "feed": "angel",
  "feed_note": "Angel SmartAPI live feed (cloud, no Mac)",
  "status": "RUNNING",
@@ -61,18 +61,76 @@
  },
  "engine_errors": [],
  "summary": {
-  "open_count": 0,
+  "open_count": 3,
   "closed_count": 300,
-  "trades_today": 0,
+  "trades_today": 3,
   "today_pnl": 0,
   "realized_total": -2547.34,
   "unrealized": 0,
   "wins": 131,
   "losses": 169,
   "win_rate": 43.7,
-  "days": 49
+  "days": 50
  },
- "open": [],
+ "open": [
+  {
+   "id": 307,
+   "date": "2026-12-18",
+   "setup": "f3",
+   "symbol": "NATCOPHARM",
+   "side": "BUY",
+   "qty": 1,
+   "entry_time": "12:22:19",
+   "entry_price": 889.3,
+   "sl_price": 831.82,
+   "exit_time": null,
+   "exit_price": null,
+   "reason": null,
+   "pnl": 0.0,
+   "feed": "angel-f3",
+   "drive_pct": 4.11,
+   "ltp": 889.3,
+   "pnl_pct": 0.0
+  },
+  {
+   "id": 308,
+   "date": "2026-12-18",
+   "setup": "f3",
+   "symbol": "PNB",
+   "side": "BUY",
+   "qty": 19,
+   "entry_time": "12:22:19",
+   "entry_price": 147.64,
+   "sl_price": 142.47,
+   "exit_time": null,
+   "exit_price": null,
+   "reason": null,
+   "pnl": 0.0,
+   "feed": "angel-f3",
+   "drive_pct": 2.92,
+   "ltp": 147.64,
+   "pnl_pct": 0.0
+  },
+  {
+   "id": 309,
+   "date": "2026-12-18",
+   "setup": "f3",
+   "symbol": "ALKEM",
+   "side": "BUY",
+   "qty": 1,
+   "entry_time": "12:22:19",
+   "entry_price": 5409.0,
+   "sl_price": 5169.02,
+   "exit_time": null,
+   "exit_price": null,
+   "reason": null,
+   "pnl": 0.0,
+   "feed": "angel-f3",
+   "drive_pct": 2.59,
+   "ltp": 5409.0,
+   "pnl_pct": 0.0
+  }
+ ],
  "closed": [
   {
    "id": 304,
@@ -5625,6 +5683,16 @@
    "wins": 1,
    "losses": 2,
    "pnl": -10.5,
+   "cum": -2547.34
+  },
+  {
+   "date": "2026-12-18",
+   "trades": 3,
+   "ol": 0,
+   "oh": 0,
+   "wins": 0,
+   "losses": 0,
+   "pnl": 0,
    "cum": -2547.34
   }
  ]

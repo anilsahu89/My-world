@@ -1,41 +1,41 @@
 {
- "date": "2026-12-17",
- "scanned_at": "15:07:28",
+ "date": "2026-12-18",
+ "scanned_at": "12:22:56",
  "rule": "day's first 3 hourly candles same-side, each closing above the previous HIGH -> BUY | SL = candle-1 low - 0.5% | square-off 15:00 | NIFTY-gated | cutoff 13:30",
  "max_trades": 3,
  "signals": [
   {
-   "symbol": "MOTILALOFS",
-   "drive_pct": 5.53,
+   "symbol": "NATCOPHARM",
+   "drive_pct": 4.11,
    "qty": 1,
-   "entry": 1313.5,
-   "sl": 1230.72,
-   "status": "CLOSED",
-   "exit": 1291.4,
-   "reason": "EOD",
-   "pnl": -22.1
+   "entry": 889.3,
+   "sl": 831.82,
+   "status": "OPEN",
+   "exit": null,
+   "reason": null,
+   "pnl": null
   },
   {
-   "symbol": "CROMPTON",
-   "drive_pct": 4.9,
-   "qty": 7,
-   "entry": 211.0,
-   "sl": 198.19,
-   "status": "CLOSED",
-   "exit": 209.0,
-   "reason": "EOD",
-   "pnl": -14.0
+   "symbol": "PNB",
+   "drive_pct": 2.92,
+   "qty": 19,
+   "entry": 147.64,
+   "sl": 142.47,
+   "status": "OPEN",
+   "exit": null,
+   "reason": null,
+   "pnl": null
   },
   {
-   "symbol": "ZYDUSLIFE",
-   "drive_pct": 4.28,
+   "symbol": "ALKEM",
+   "drive_pct": 2.59,
    "qty": 1,
-   "entry": 1311.8,
-   "sl": 1232.11,
-   "status": "CLOSED",
-   "exit": 1337.4,
-   "reason": "EOD",
-   "pnl": 25.6
+   "entry": 5409.0,
+   "sl": 5169.02,
+   "status": "OPEN",
+   "exit": null,
+   "reason": null,
+   "pnl": null
   }
  ]
 }

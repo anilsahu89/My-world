@@ -1,6 +1,6 @@
 {
  "version": 1,
- "next_id": 307,
+ "next_id": 310,
  "trades": [
   {
    "id": 1,
@@ -5437,10 +5437,64 @@
    "status": "CLOSED",
    "feed": "angel-f3",
    "drive_pct": 4.28
+  },
+  {
+   "id": 307,
+   "date": "2026-12-18",
+   "setup": "f3",
+   "symbol": "NATCOPHARM",
+   "side": "BUY",
+   "qty": 1,
+   "entry_time": "12:22:19",
+   "entry_price": 889.3,
+   "sl_price": 831.82,
+   "exit_time": null,
+   "exit_price": null,
+   "reason": null,
+   "pnl": null,
+   "status": "OPEN",
+   "feed": "angel-f3",
+   "drive_pct": 4.11
+  },
+  {
+   "id": 308,
+   "date": "2026-12-18",
+   "setup": "f3",
+   "symbol": "PNB",
+   "side": "BUY",
+   "qty": 19,
+   "entry_time": "12:22:19",
+   "entry_price": 147.64,
+   "sl_price": 142.47,
+   "exit_time": null,
+   "exit_price": null,
+   "reason": null,
+   "pnl": null,
+   "status": "OPEN",
+   "feed": "angel-f3",
+   "drive_pct": 2.92
+  },
+  {
+   "id": 309,
+   "date": "2026-12-18",
+   "setup": "f3",
+   "symbol": "ALKEM",
+   "side": "BUY",
+   "qty": 1,
+   "entry_time": "12:22:19",
+   "entry_price": 5409.0,
+   "sl_price": 5169.02,
+   "exit_time": null,
+   "exit_price": null,
+   "reason": null,
+   "pnl": null,
+   "status": "OPEN",
+   "feed": "angel-f3",
+   "drive_pct": 2.59
   }
  ],
  "seeded": true,
- "f3_done_date": "2026-12-17",
+ "f3_done_date": "2026-12-18",
  "reentry_watch": [],
  "vol_blocked": {
   "date": "2026-12-18",
