@@ -1,76 +1,11 @@
 {
  "version": 1,
  "next_id": 30,
- "trades": [
-  {
-   "id": 28,
-   "setup": "FIRST3",
-   "side": "CE",
-   "symbol": "NIFTY ATM CE",
-   "entry_date": "2026-12-17",
-   "entry_bar": 6,
-   "entry_idx": 25593.15,
-   "stop_idx": 25461.7,
-   "target_idx": 25790.33,
-   "driver_low": 25461.69921875,
-   "r_multiple": 0.0,
-   "lots": 2,
-   "lot_qty": 65,
-   "status": "CLOSED",
-   "structure": "trend-continuation",
-   "exit_bar": 2,
-   "exit_reason": "SL",
-   "exit_idx": 25461.7,
-   "pnl_pts": -131.5,
-   "pnl": -8544.25
-  },
-  {
-   "id": 29,
-   "setup": "VWAPBOUNCE",
-   "side": "CE",
-   "symbol": "NIFTY ATM CE",
-   "entry_date": "2026-12-17",
-   "entry_bar": 6,
-   "entry_idx": 25578.45,
-   "stop_idx": 25456.7,
-   "target_idx": 25821.95,
-   "r_multiple": 0.0,
-   "lots": 2,
-   "lot_qty": 65,
-   "status": "CLOSED",
-   "structure": "trend-pullback",
-   "exit_bar": 1,
-   "exit_reason": "TACTICAL-VWAP",
-   "exit_idx": 25502.85,
-   "pnl_pts": -75.6,
-   "pnl": -4914.03
-  }
- ],
- "decisions": [
-  {
-   "time": "11:02:42",
-   "decision": "ENTRY",
-   "detail": "FIRST3 stack @ 25593.2 SL 25461.7 TGT 25790.3"
-  },
-  {
-   "time": "11:06:11",
-   "decision": "EXIT",
-   "detail": "NIFTY ATM CE SL @ 25461.7 -> -131.5 pts"
-  },
-  {
-   "time": "11:06:12",
-   "decision": "ENTRY",
-   "detail": "VWAP bounce @ 25578.4 SL 25456.7 TGT 25821.9"
-  },
-  {
-   "time": "11:09:37",
-   "decision": "EXIT",
-   "detail": "NIFTY ATM CE TACTICAL-VWAP @ 25502.8 -> -75.6 pts"
-  }
- ],
- "day": "2026-12-17",
- "day_losses": 2,
- "done_date": "2026-12-17",
+ "trades": [],
+ "decisions": [],
+ "day": "2026-12-18",
+ "day_losses": 0,
+ "done_date": "2026-12-18",
  "btc": {
   "position": {
    "side": "SHORT",
