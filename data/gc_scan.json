@@ -1,5 +1,5 @@
 {
- "updated_at": "18 Dec 2026 05:27:25 IST",
+ "updated_at": "18 Dec 2026 05:39:45 IST",
  "engine": "cloud gc desk (GitHub Actions relay — no Mac needed)",
  "markets": [
   {
@@ -9,10 +9,10 @@
    "open": 3696.0,
    "high": 3739.10009765625,
    "low": 3679.5,
-   "ltp": 3713.60009765625,
-   "chg_pct": 0.48,
+   "ltp": 3710.0,
+   "chg_pct": 0.38,
    "minutes_since_open": null,
-   "entry_window_open": false,
+   "entry_window_open": true,
    "ol": false,
    "oh": false,
    "position": null,
@@ -22,17 +22,25 @@
   {
    "symbol": "BTC",
    "yahoo": "BTC-USD",
-   "session": "2026-12-17",
-   "open": 43987.53125,
-   "high": 46438.80859375,
-   "low": 43810.55859375,
-   "ltp": 44733.5390625,
-   "chg_pct": 1.7,
+   "session": "2026-12-18",
+   "open": 44764.0703125,
+   "high": 45121.01953125,
+   "low": 44754.8203125,
+   "ltp": 45104.8515625,
+   "chg_pct": 0.76,
    "minutes_since_open": null,
-   "entry_window_open": false,
-   "ol": false,
+   "entry_window_open": true,
+   "ol": true,
    "oh": false,
-   "position": null,
+   "position": {
+    "side": "BUY",
+    "setup": "ol",
+    "qty": 0.0013,
+    "entry_price": 45104.85,
+    "entry_time": "05:39:44",
+    "sl_price": 44531.05,
+    "pnl": null
+   },
    "square_off": "22:30",
    "capital_usd": 60.0
   }
