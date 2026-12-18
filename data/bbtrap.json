@@ -1,11 +1,28 @@
 {
- "fetched_at": "2026-12-18 15:33:17",
- "latest_date": "2026-12-17",
+ "fetched_at": "2026-12-18 17:30:08",
+ "latest_date": "2026-12-18",
  "universe_count": 197,
  "shorts_count": 0,
- "longs_count": 2,
+ "longs_count": 5,
  "shorts": [],
  "longs": [
+  {
+   "kind": "bb",
+   "type": "LONG",
+   "symbol": "SUPREMEIND",
+   "entry_price": 2940.8,
+   "sl_price": 2912.0,
+   "target_price": 2998.4,
+   "rr": 2.0,
+   "wick_pct": 54,
+   "vol_multiple": 4.5,
+   "rsi": 28,
+   "rsi_pass": false,
+   "primary_range": 57.6,
+   "primary_date": "2026-12-16",
+   "alert_date": "2026-12-17",
+   "score": 31.7
+  },
   {
    "kind": "bb",
    "type": "LONG",
@@ -26,6 +43,23 @@
   {
    "kind": "bb",
    "type": "LONG",
+   "symbol": "RECLTD",
+   "entry_price": 280.9,
+   "sl_price": 278.77,
+   "target_price": 285.15,
+   "rr": 2.0,
+   "wick_pct": 68,
+   "vol_multiple": 2.2,
+   "rsi": 31,
+   "rsi_pass": false,
+   "primary_range": 4.25,
+   "primary_date": "2026-12-16",
+   "alert_date": "2026-12-17",
+   "score": 27.9
+  },
+  {
+   "kind": "bb",
+   "type": "LONG",
    "symbol": "TIINDIA",
    "entry_price": 2149.4,
    "sl_price": 2127.25,
@@ -39,6 +73,23 @@
    "primary_date": "2026-12-14",
    "alert_date": "2026-12-15",
    "score": 27.0
+  },
+  {
+   "kind": "bb",
+   "type": "LONG",
+   "symbol": "RELIANCE",
+   "entry_price": 1244.0,
+   "sl_price": 1226.25,
+   "target_price": 1279.5,
+   "rr": 2.0,
+   "wick_pct": 69,
+   "vol_multiple": 1.6,
+   "rsi": 10,
+   "rsi_pass": false,
+   "primary_range": 35.5,
+   "primary_date": "2026-12-16",
+   "alert_date": "2026-12-17",
+   "score": 26.7
   }
  ]
 }
