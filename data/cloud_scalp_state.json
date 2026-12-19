@@ -72,7 +72,15 @@
  "day_losses": 2,
  "done_date": "2026-12-18",
  "btc": {
-  "position": null,
+  "position": {
+   "side": "LONG",
+   "entry": 47341.14,
+   "entry_ts": "2026-12-19 20:00:00+05:30",
+   "qty_btc": 0.02347,
+   "notional_inr": 100000.0,
+   "status": "OPEN",
+   "opened": "2026-12-19 20:23:17.113917+05:30"
+  },
   "trades": [
    {
     "side": "LONG",
@@ -917,11 +925,6 @@
   ],
   "decisions": [
    {
-    "time": "03 Dec 15:00",
-    "decision": "ENTRY",
-    "detail": "SHORT @ 55279 (notional \u20b91L \u2248 0.0201 BTC)"
-   },
-   {
     "time": "04 Dec 03:04",
     "decision": "EXIT",
     "detail": "TARGET @ 54174 -> +1.80% (\u20b9+1,800)"
@@ -1315,9 +1318,14 @@
     "time": "19 Dec 07:49",
     "decision": "EXIT",
     "detail": "TARGET @ 47110 -> +1.80% (\u20b9+1,800)"
+   },
+   {
+    "time": "19 Dec 20:23",
+    "decision": "ENTRY",
+    "detail": "LONG @ 47341 (notional \u20b91L \u2248 0.02347 BTC)"
    }
   ],
-  "peak": 47143.1796875,
+  "peak": 47341.140625,
   "trough": 44320.8515625
  },
  "reversal_used": true
