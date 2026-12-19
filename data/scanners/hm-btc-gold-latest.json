@@ -1,6 +1,6 @@
 {
   "strategy": "hm-btc-gold",
-  "scanned_at": "2026-12-19 10:27:40 IST",
+  "scanned_at": "2026-12-19 10:32:10 IST",
   "status": "success",
   "signals": 0,
   "open": [
@@ -1111,13 +1111,13 @@
       [
         "BTC",
         "1h",
-        "2026-12-19 03:00",
-        72.6,
-        63.3,
-        72.8,
-        9.3,
-        1.12,
-        "GAP-ANGLE-BUY"
+        "2026-12-19 04:00",
+        71.7,
+        64.6,
+        71.8,
+        7.1,
+        -2.02,
+        ""
       ],
       [
         "BTC",
@@ -1147,12 +1147,12 @@
         "2026-12-18 00:00",
         35.6,
         38.4,
-        36.9,
+        37.0,
         -2.8,
-        1.32,
+        1.35,
         ""
       ]
     ]
   },
-  "text_report": "HM BTC/GOLD desk \u2014 Sat 19 Dec 2026 10:27\n\nBTC  1h      2026-12-19 03:00  RSI  72.6 red  63.3 green  72.8 gap    9.3 ang   1.12  (state, not fresh)\nBTC  daily   2026-12-17 00:00  RSI  31.7 red  28.5 green  29.5 gap    3.2 ang   0.32  \nBTC  weekly  2026-12-11 00:00  RSI  20.9 red  45.4 green  20.8 gap  -24.5 ang  -1.13  (state, not fresh) \u26a0\nGOLD weekly  2026-12-18 00:00  RSI  35.6 red  38.4 green  36.9 gap   -2.8 ang   1.32  \n\n  BTC (weekly): fast line touched RSI after separation \u2014 exhaustion warning\n\nOpen paper positions: 1\n  2026-10-09 00:00 GOLD weekly  GAP-ANGLE-SELL          SHORT @ 4216.3 (25,000)"
+  "text_report": "HM BTC/GOLD desk \u2014 Sat 19 Dec 2026 10:32\n\nBTC  1h      2026-12-19 04:00  RSI  71.7 red  64.6 green  71.8 gap    7.1 ang  -2.02  \nBTC  daily   2026-12-17 00:00  RSI  31.7 red  28.5 green  29.5 gap    3.2 ang   0.32  \nBTC  weekly  2026-12-11 00:00  RSI  20.9 red  45.4 green  20.8 gap  -24.5 ang  -1.13  (state, not fresh) \u26a0\nGOLD weekly  2026-12-18 00:00  RSI  35.6 red  38.4 green  37.0 gap   -2.8 ang   1.35  \n\n  BTC (weekly): fast line touched RSI after separation \u2014 exhaustion warning\n\nOpen paper positions: 1\n  2026-10-09 00:00 GOLD weekly  GAP-ANGLE-SELL          SHORT @ 4216.3 (25,000)"
 }
