@@ -1437,11 +1437,11 @@
    "entry_time": "05:34:32",
    "entry_price": 45785.2,
    "sl_price": 45438.68,
-   "exit_time": null,
-   "exit_price": null,
-   "reason": null,
-   "pnl": null,
-   "status": "OPEN"
+   "exit_time": "22:38:26",
+   "exit_price": 47159.99,
+   "reason": "EOD",
+   "pnl": 1.79,
+   "status": "CLOSED"
   }
  ],
  "seeded": true
