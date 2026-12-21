@@ -1,5 +1,5 @@
 {
- "updated_at": "21 Dec 2026 09:31:28 IST",
+ "updated_at": "21 Dec 2026 09:33:02 IST",
  "feed": "angel",
  "feed_note": "Angel SmartAPI live feed (cloud, no Mac)",
  "status": "RUNNING",
@@ -36,27 +36,27 @@
  "trend_blocked": {},
  "vwap_blocked": {
   "ol": 0,
-  "oh": 5
+  "oh": 6
  },
  "stop_blocked": {},
  "vol_audit": {
   "ol": {},
   "oh": {
-   "NH": 26.04,
-   "CUB": 4.21,
+   "NH": 26.24,
+   "CUB": 4.32,
    "HONASA": 2.61,
    "LGEINDIA": 2.35,
    "KALYANKJIL": 2.34,
    "SAILIFE": 1.69,
+   "CHAMBLFERT": 1.53,
    "CANBK": 1.46,
-   "CHAMBLFERT": 1.36,
    "NMDC": 1.29,
    "GLAND": 1.21,
+   "RECLTD": 1.12,
    "GRAVITA": 1.09,
+   "PARADEEP": 1.06,
    "ATHERENERG": 1.03,
-   "RECLTD": 1.02,
-   "CHOICEIN": 1.01,
-   "LEMONTREE": 1.01
+   "CHOICEIN": 1.02
   }
  },
  "engine_errors": [],
