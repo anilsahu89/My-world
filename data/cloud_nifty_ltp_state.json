@@ -1,5 +1,5 @@
 {
- "done_date": "2026-12-18",
+ "done_date": "2026-12-21",
  "trades": [
   {
    "id": 1,
@@ -738,8 +738,8 @@
    "id": 19,
    "side": "put",
    "entry_date": "2026-12-14",
-   "days_seen": 5,
-   "status": "OPEN",
+   "days_seen": 6,
+   "status": "CLOSED",
    "spot_entry": 25883.3,
    "iv_near_entry": 0.181,
    "discount_at_entry": 0.375,
@@ -749,9 +749,9 @@
     "strike": 25500.0,
     "qty": 225,
     "entry": 499.8,
-    "mark": 510.45,
-    "exit": null,
-    "exit_date": null
+    "mark": 577.65,
+    "exit": 577.65,
+    "exit_date": "2026-12-21"
    },
    "shorts": [
     {
@@ -768,15 +768,15 @@
      "strike": 25700.0,
      "qty": 225,
      "entry": 79.3,
-     "mark": 66.25,
-     "exit": null,
-     "exit_date": null,
+     "mark": 156.55,
+     "exit": 156.55,
+     "exit_date": "2026-12-21",
      "rolled": true
     }
    ],
-   "pnl": null,
-   "points": null,
-   "exit_reason": null,
+   "pnl": 4128.75,
+   "points": 18.3,
+   "exit_reason": "TIME_EXPIRY",
    "rules": "v1",
    "lot_size": 75,
    "wings": [
@@ -785,20 +785,67 @@
      "strike": 25500.0,
      "qty": 225,
      "entry": 39.25,
-     "mark": 22.0,
-     "exit": null,
-     "exit_date": null,
+     "mark": 43.95,
+     "exit": 43.95,
+     "exit_date": "2026-12-21",
      "rolled": true
     }
-   ]
+   ],
+   "exit_date": "2026-12-21",
+   "exit_spot": 25576.25,
+   "costs": 3468.9,
+   "pnl_net": 659.85
+  },
+  {
+   "id": 20,
+   "side": "put",
+   "entry_date": "2026-12-21",
+   "days_seen": 1,
+   "status": "OPEN",
+   "spot_entry": 25576.25,
+   "iv_near_entry": 0.147,
+   "discount_at_entry": 0.128,
+   "structure": "calendar",
+   "rules": "v2",
+   "lot_size": 65,
+   "far": {
+    "expiry": "2027-03-30",
+    "strike": 25500.0,
+    "qty": 65,
+    "entry": 470.45,
+    "mark": 470.45,
+    "exit": null,
+    "exit_date": null
+   },
+   "shorts": [
+    {
+     "expiry": "2026-12-29",
+     "strike": 25300.0,
+     "qty": 65,
+     "entry": 70.65,
+     "mark": 70.65,
+     "exit": null,
+     "exit_date": null
+    }
+   ],
+   "wings": [
+    {
+     "expiry": "2026-12-29",
+     "strike": 25100.0,
+     "qty": 65,
+     "entry": 35.15,
+     "mark": 35.15,
+     "exit": null,
+     "exit_date": null
+    }
+   ],
+   "pnl": null,
+   "points": null,
+   "exit_reason": null
   }
  ],
- "next_id": 20,
+ "next_id": 21,
  "spot_history": [
-  [
-   "2026-11-30",
-   26026.35
-  ],
   [
    "2026-12-01",
    26015.0
@@ -854,6 +901,10 @@
   [
    "2026-12-18",
    25805.05
+  ],
+  [
+   "2026-12-21",
+   25576.25
   ]
  ]
 }
