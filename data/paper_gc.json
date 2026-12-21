@@ -1,8 +1,8 @@
 {
- "updated_at": "21 Dec 2026 05:29:25 IST",
+ "updated_at": "21 Dec 2026 05:44:28 IST",
  "status": "RUNNING",
  "summary": {
-  "open_count": 0,
+  "open_count": 2,
   "closed_count": 91,
   "realized_total": -6.88,
   "unrealized": 0,
@@ -10,7 +10,40 @@
   "losses": 70,
   "win_rate": 23.1
  },
- "open": [],
+ "open": [
+  {
+   "id": 92,
+   "session": "2026-12-20",
+   "setup": "ol",
+   "symbol": "GOLD",
+   "side": "BUY",
+   "qty": 0.0163,
+   "entry_time": "05:44:27",
+   "entry_price": 3687.0,
+   "sl_price": 3664.09,
+   "exit_time": null,
+   "exit_price": null,
+   "reason": null,
+   "pnl": 0.0,
+   "ltp": 3687.0
+  },
+  {
+   "id": 93,
+   "session": "2026-12-21",
+   "setup": "oh",
+   "symbol": "BTC",
+   "side": "SELL",
+   "qty": 0.0013,
+   "entry_time": "05:44:27",
+   "entry_price": 46227.86,
+   "sl_price": 46668.03,
+   "exit_time": null,
+   "exit_price": null,
+   "reason": null,
+   "pnl": 0.0,
+   "ltp": 46227.86
+  }
+ ],
  "closed": [
   {
    "id": 91,
