@@ -1,5 +1,5 @@
 {
- "updated_at": "21 Dec 2026 14:56:32 IST",
+ "updated_at": "21 Dec 2026 17:30:18 IST",
  "status": "RUNNING",
  "strategy": {
   "rule": "BTC weekly theta, 0.01 BTC \u2014 v3 bulletproof shape",
@@ -71,6 +71,6 @@
   }
  ],
  "log": [
-  "entry failed: HTTP Error 451: "
+  "no position; weekly entry window is Monday 13:30-15:29 IST"
  ]
 }
