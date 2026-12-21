@@ -1,6 +1,6 @@
 {
- "date": "2026-12-18",
- "updated_at": "18 Dec 2026 17:28:07 IST",
+ "date": "2026-12-21",
+ "updated_at": "21 Dec 2026 17:27:16 IST",
  "nifty_gate": {
   "hm_buy_state": false,
   "above_sma20": false,
@@ -9,148 +9,67 @@
  "rule": "QM entry families: HM-buy (RSI9>55 V-turn, NIFTY in HM buy state) · 52-week closing high (vol ≥1.5x) · BB Blast squeeze on daily/weekly/monthly (NIFTY > SMA20) · 50-day return must beat NIFTY (RS-50 gate) · NIFTY-500 · ₹5cr turnover · entries capped 2/day by the desk",
  "signals": [
   {
-   "sym": "MEDANTA",
-   "setup": "QM-BBd",
-   "rsi": 69.4,
-   "note": "BB squeeze rank 12% blast on d bars",
-   "close": 1596.2,
-   "date": "2026-12-18",
-   "rs50": 1.227
+   "sym": "HDFCAMC",
+   "setup": "QM-HM",
+   "rsi": 73.4,
+   "note": "RSI9 73 V-turn above rising SMA20",
+   "close": 2729.4,
+   "date": "2026-12-21",
+   "rs50": 1.179
   },
   {
-   "sym": "FORCEMOT",
+   "sym": "SAILIFE",
    "setup": "QM-HM",
-   "rsi": 82.8,
-   "note": "RSI9 83 V-turn above rising SMA20",
-   "close": 25305.0,
-   "date": "2026-12-18",
-   "rs50": 1.479
+   "rsi": 74.7,
+   "note": "RSI9 75 V-turn above rising SMA20",
+   "close": 2151.5,
+   "date": "2026-12-21",
+   "rs50": 1.378
   },
   {
-   "sym": "EICHERMOT",
+   "sym": "FSL",
    "setup": "QM-HM",
-   "rsi": 77.7,
-   "note": "RSI9 78 V-turn above rising SMA20",
-   "close": 8411.0,
-   "date": "2026-12-18",
-   "rs50": 1.193
+   "rsi": 57.7,
+   "note": "RSI9 58 V-turn above rising SMA20",
+   "close": 299.0,
+   "date": "2026-12-21",
+   "rs50": 1.154
   },
   {
    "sym": "HAL",
-   "setup": "QM-HM",
-   "rsi": 64.0,
-   "note": "RSI9 64 V-turn above rising SMA20",
-   "close": 5561.5,
-   "date": "2026-12-18",
-   "rs50": 1.155
-  },
-  {
-   "sym": "BSE",
-   "setup": "QM-HM",
-   "rsi": 65.2,
-   "note": "RSI9 65 V-turn above rising SMA20",
-   "close": 4317.1,
-   "date": "2026-12-18",
-   "rs50": 1.306
-  },
-  {
-   "sym": "GROWW",
-   "setup": "QM-HM",
-   "rsi": 73.3,
-   "note": "RSI9 73 V-turn above rising SMA20",
-   "close": 246.12,
-   "date": "2026-12-18",
-   "rs50": 1.274
-  },
-  {
-   "sym": "URBANCO",
-   "setup": "QM-HM",
-   "rsi": 81.6,
-   "note": "RSI9 82 V-turn above rising SMA20",
-   "close": 206.25,
-   "date": "2026-12-18",
-   "rs50": 1.188
-  },
-  {
-   "sym": "ANANDRATHI",
    "setup": "QM-52W",
-   "rsi": 76.5,
-   "note": "new 52w closing high 2540.0, vol 2.6x",
-   "close": 2540.0,
-   "date": "2026-12-18",
-   "rs50": 1.186
+   "rsi": 73.1,
+   "note": "new 52w closing high 5762.5, vol 3.3x",
+   "close": 5762.5,
+   "date": "2026-12-21",
+   "rs50": 1.214
   },
   {
-   "sym": "ATHERENERG",
+   "sym": "ACUTAAS",
    "setup": "QM-52W",
-   "rsi": 86.1,
-   "note": "new 52w closing high 2200.1, vol 1.8x",
-   "close": 2200.1,
-   "date": "2026-12-18",
-   "rs50": 1.522
+   "rsi": 56.8,
+   "note": "new 52w closing high 4356.1, vol 1.8x",
+   "close": 4356.1,
+   "date": "2026-12-21",
+   "rs50": 1.372
   },
   {
-   "sym": "SUNPHARMA",
+   "sym": "ANURAS",
    "setup": "QM-52W",
-   "rsi": 90.9,
-   "note": "new 52w closing high 2170.8, vol 3.3x",
-   "close": 2170.8,
-   "date": "2026-12-18",
-   "rs50": 1.203
+   "rsi": 78.9,
+   "note": "new 52w closing high 1440.7, vol 2.5x",
+   "close": 1440.7,
+   "date": "2026-12-21",
+   "rs50": 1.237
   },
   {
-   "sym": "MEDANTA",
+   "sym": "BELRISE",
    "setup": "QM-52W",
-   "rsi": 69.4,
-   "note": "new 52w closing high 1596.2, vol 3.0x",
-   "close": 1596.2,
-   "date": "2026-12-18",
-   "rs50": 1.227
-  },
-  {
-   "sym": "CIPLA",
-   "setup": "QM-52W",
-   "rsi": 82.8,
-   "note": "new 52w closing high 1589.5, vol 4.0x",
-   "close": 1589.5,
-   "date": "2026-12-18",
-   "rs50": 1.186
-  },
-  {
-   "sym": "ASTERDM",
-   "setup": "QM-52W",
-   "rsi": 83.1,
-   "note": "new 52w closing high 880.0, vol 3.4x",
-   "close": 880.0,
-   "date": "2026-12-18",
-   "rs50": 1.285
-  },
-  {
-   "sym": "HONASA",
-   "setup": "QM-52W",
-   "rsi": 65.6,
-   "note": "new 52w closing high 572.3, vol 2.2x",
-   "close": 572.3,
-   "date": "2026-12-18",
-   "rs50": 1.197
-  },
-  {
-   "sym": "GROWW",
-   "setup": "QM-52W",
-   "rsi": 73.3,
-   "note": "new 52w closing high 246.1, vol 2.0x",
-   "close": 246.12,
-   "date": "2026-12-18",
-   "rs50": 1.274
-  },
-  {
-   "sym": "URBANCO",
-   "setup": "QM-52W",
-   "rsi": 81.6,
-   "note": "new 52w closing high 206.2, vol 2.4x",
-   "close": 206.25,
-   "date": "2026-12-18",
-   "rs50": 1.188
+   "rsi": 86.4,
+   "note": "new 52w closing high 279.7, vol 15.0x",
+   "close": 279.67,
+   "date": "2026-12-21",
+   "rs50": 1.135
   }
  ]
 }
