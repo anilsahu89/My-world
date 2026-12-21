@@ -1,9 +1,9 @@
 {
- "updated_at": "18 Dec 2026 15:05:40 IST",
+ "updated_at": "21 Dec 2026 09:27:25 IST",
  "feed": "angel",
  "feed_note": "Angel SmartAPI live feed (cloud, no Mac)",
  "status": "RUNNING",
- "today": "2026-12-18",
+ "today": "2026-12-21",
  "strategy": {
   "rule": "first 5-min candle O=L -> BUY / O=H -> SELL (v3 17 Nov: entries 09:30-09:45 only, RVOL >= 1.5, top-3 per setup, candle stop <= 1.5% away), ₹10,000/stock",
   "sl": "primary: 5-min candle CLOSE below opening low (long) / above opening high (short) | backstop: 0.5% beyond day low/high",
@@ -23,48 +23,17 @@
   "max_stop_pct": 1.5,
   "max_per_setup": 3
  },
- "vol_blocked": {
-  "ol": {
-   "low_vol": 0,
-   "no_vol_data": 0
-  },
-  "oh": {
-   "low_vol": 49,
-   "no_vol_data": 0
-  }
- },
+ "vol_blocked": {},
  "trend_blocked": {},
- "vwap_blocked": {
-  "ol": 0,
-  "oh": 3
- },
+ "vwap_blocked": {},
  "stop_blocked": {},
- "vol_audit": {
-  "ol": {},
-  "oh": {
-   "PREMIERENE": 7.7,
-   "AMBUJACEM": 2.38,
-   "SHYAMMETL": 1.8,
-   "IKS": 1.54,
-   "INDUSTOWER": 1.54,
-   "SHREECEM": 1.35,
-   "WHIRLPOOL": 1.33,
-   "INDHOTEL": 1.23,
-   "ZYDUSLIFE": 1.17,
-   "SUNDARMFIN": 0.89,
-   "360ONE": 0.88,
-   "MAHABANK": 0.86,
-   "JKCEMENT": 0.8,
-   "JIOFIN": 0.79,
-   "BOSCHLTD": 0.78
-  }
- },
+ "vol_audit": {},
  "engine_errors": [],
  "summary": {
   "open_count": 0,
   "closed_count": 303,
-  "trades_today": 3,
-  "today_pnl": -34.84,
+  "trades_today": 0,
+  "today_pnl": 0,
   "realized_total": -2582.18,
   "unrealized": 0,
   "wins": 132,
