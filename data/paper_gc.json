@@ -1,5 +1,5 @@
 {
- "updated_at": "21 Dec 2026 07:45:10 IST",
+ "updated_at": "21 Dec 2026 07:45:50 IST",
  "status": "RUNNING",
  "summary": {
   "open_count": 2,
@@ -24,8 +24,8 @@
    "exit_time": null,
    "exit_price": null,
    "reason": null,
-   "pnl": -0.08,
-   "ltp": 3682.2
+   "pnl": -0.11,
+   "ltp": 3680.3
   },
   {
    "id": 93,
@@ -40,8 +40,8 @@
    "exit_time": null,
    "exit_price": null,
    "reason": null,
-   "pnl": 0.16,
-   "ltp": 46103.16
+   "pnl": 0.19,
+   "ltp": 46079.58
   }
  ],
  "closed": [
