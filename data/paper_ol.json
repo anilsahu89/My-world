@@ -1,5 +1,5 @@
 {
- "updated_at": "22 Dec 2026 09:29:21 IST",
+ "updated_at": "22 Dec 2026 09:33:24 IST",
  "feed": "angel",
  "feed_note": "Angel SmartAPI live feed (cloud, no Mac)",
  "status": "RUNNING",
@@ -23,11 +23,42 @@
   "max_stop_pct": 1.5,
   "max_per_setup": 3
  },
- "vol_blocked": {},
+ "vol_blocked": {
+  "ol": {
+   "low_vol": 0,
+   "no_vol_data": 0
+  },
+  "oh": {
+   "low_vol": 86,
+   "no_vol_data": 0
+  }
+ },
  "trend_blocked": {},
- "vwap_blocked": {},
+ "vwap_blocked": {
+  "ol": 0,
+  "oh": 3
+ },
  "stop_blocked": {},
- "vol_audit": {},
+ "vol_audit": {
+  "ol": {},
+  "oh": {
+   "TARIL": 3.18,
+   "CCL": 1.85,
+   "NLCINDIA": 1.8,
+   "CGCL": 1.65,
+   "KPRMILL": 1.51,
+   "EIDPARRY": 1.37,
+   "CESC": 1.2,
+   "AWL": 1.13,
+   "IFCI": 1.1,
+   "IREDA": 1.1,
+   "GRSE": 1.09,
+   "JUBLINGREA": 1.07,
+   "NIACL": 1.06,
+   "HONAUT": 1.04,
+   "MRPL": 1.03
+  }
+ },
  "engine_errors": [],
  "summary": {
   "open_count": 0,
