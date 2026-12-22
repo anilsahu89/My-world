@@ -1,5 +1,5 @@
 {
- "updated_at": "22 Dec 2026 09:33:24 IST",
+ "updated_at": "22 Dec 2026 09:37:33 IST",
  "feed": "angel",
  "feed_note": "Angel SmartAPI live feed (cloud, no Mac)",
  "status": "RUNNING",
@@ -29,7 +29,7 @@
    "no_vol_data": 0
   },
   "oh": {
-   "low_vol": 86,
+   "low_vol": 87,
    "no_vol_data": 0
   }
  },
@@ -43,17 +43,17 @@
   "ol": {},
   "oh": {
    "TARIL": 3.18,
-   "CCL": 1.85,
-   "NLCINDIA": 1.8,
+   "CCL": 2.05,
+   "NLCINDIA": 1.92,
    "CGCL": 1.65,
    "KPRMILL": 1.51,
    "EIDPARRY": 1.37,
+   "IREDA": 1.22,
    "CESC": 1.2,
+   "JUBLINGREA": 1.18,
    "AWL": 1.13,
    "IFCI": 1.1,
-   "IREDA": 1.1,
    "GRSE": 1.09,
-   "JUBLINGREA": 1.07,
    "NIACL": 1.06,
    "HONAUT": 1.04,
    "MRPL": 1.03
