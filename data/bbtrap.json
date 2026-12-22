@@ -1,11 +1,28 @@
 {
- "fetched_at": "2026-12-22 16:16:50",
- "latest_date": "2026-12-21",
+ "fetched_at": "2026-12-22 17:28:31",
+ "latest_date": "2026-12-22",
  "universe_count": 197,
  "shorts_count": 0,
  "longs_count": 7,
  "shorts": [],
  "longs": [
+  {
+   "kind": "bb",
+   "type": "LONG",
+   "symbol": "ADANIENT",
+   "entry_price": 2265.8,
+   "sl_price": 2232.2,
+   "target_price": 2333.0,
+   "rr": 2.0,
+   "wick_pct": 69,
+   "vol_multiple": 41.9,
+   "rsi": 3,
+   "rsi_pass": false,
+   "primary_range": 67.2,
+   "primary_date": "2026-12-18",
+   "alert_date": "2026-12-21",
+   "score": 107.3
+  },
   {
    "kind": "bb",
    "type": "LONG",
@@ -56,23 +73,6 @@
    "primary_date": "2026-12-17",
    "alert_date": "2026-12-18",
    "score": 29.4
-  },
-  {
-   "kind": "bb",
-   "type": "LONG",
-   "symbol": "VMM",
-   "entry_price": 83.18,
-   "sl_price": 82.44,
-   "target_price": 84.67,
-   "rr": 2.0,
-   "wick_pct": 84,
-   "vol_multiple": 1.9,
-   "rsi": 25,
-   "rsi_pass": false,
-   "primary_range": 1.49,
-   "primary_date": "2026-12-11",
-   "alert_date": "2026-12-14",
-   "score": 28.1
   },
   {
    "kind": "bb",
