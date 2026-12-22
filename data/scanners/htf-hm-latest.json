@@ -1,12 +1,12 @@
 {
  "date": "2026-12-22",
- "updated_at": "22 Dec 2026 10:33:44 IST",
+ "updated_at": "22 Dec 2026 11:01:26 IST",
  "desk": "Intraday HM",
  "rule": "Intraday HM — HTF bias (weekly+daily) then 1H entry. BUY: weekly&daily BUY → 1H momentum. SELL: weekly&daily SELL → 1H sell-zone. EOD 15:15 · SL 3×1H · 1.5R · RSI86/HM-FLIP. ₹10k · max 5 · max 3/day · NSE-200.",
  "book": {
   "capital": 100000.0,
-  "open": 2,
-  "invested": 19393.0,
+  "open": 3,
+  "invested": 29225.5,
   "realized": -290.81,
   "wins": 28,
   "losses": 40,
@@ -22,6 +22,13 @@
   },
   {
    "symbol": "BIOCON",
+   "side": "BUY",
+   "weekly": "BUY-MOMENTUM",
+   "daily": "BUY-MOMENTUM",
+   "setup": "IHM-BUY"
+  },
+  {
+   "symbol": "HINDPETRO",
    "side": "BUY",
    "weekly": "BUY-MOMENTUM",
    "daily": "BUY-MOMENTUM",
@@ -53,9 +60,9 @@
    "htf_weekly": "BUY-MOMENTUM",
    "htf_daily": "BUY-MOMENTUM",
    "notes": "HTF BUY-MOMENTUM/BUY-MOMENTUM → 1H IHM-BUY",
-   "ltp": 1958.1,
-   "live_pnl": -32.5,
-   "live_pct": -0.33
+   "ltp": 1958.5,
+   "live_pnl": -30.5,
+   "live_pct": -0.31
   },
   {
    "id": 70,
@@ -80,9 +87,35 @@
    "htf_weekly": "BUY-MOMENTUM",
    "htf_daily": "BUY-MOMENTUM",
    "notes": "HTF BUY-MOMENTUM/BUY-MOMENTUM → 1H IHM-BUY",
-   "ltp": 432.25,
-   "live_pnl": -60.5,
-   "live_pct": -0.63
+   "ltp": 433.25,
+   "live_pnl": -38.5,
+   "live_pct": -0.4
+  },
+  {
+   "id": 71,
+   "symbol": "HINDPETRO",
+   "side": "BUY",
+   "setup": "IHM-BUY",
+   "signal_date": "2026-12-22",
+   "entry_date": "2026-12-22",
+   "entry_time": "11:01",
+   "entry": 393.3,
+   "qty": 25,
+   "invested": 9832.5,
+   "rsi_entry": 54.2,
+   "sl": 386.23,
+   "tgt": 403.91,
+   "status": "OPEN",
+   "exit_date": "",
+   "exit_time": "",
+   "exit": 0.0,
+   "reason": "",
+   "pnl": 0.0,
+   "htf_weekly": "BUY-MOMENTUM",
+   "htf_daily": "BUY-MOMENTUM",
+   "notes": "HTF BUY-MOMENTUM/BUY-MOMENTUM → 1H IHM-BUY",
+   "ltp": 393.3,
+   "live_pnl": 0.0
   }
  ],
  "closed": [
@@ -1920,5 +1953,5 @@
    "live_pct": 0.3
   }
  ],
- "entered_this_run": 0
+ "entered_this_run": 1
 }
