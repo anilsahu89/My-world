@@ -1,6 +1,6 @@
 {
- "date": "2026-12-21",
- "updated_at": "21 Dec 2026 17:27:16 IST",
+ "date": "2026-12-22",
+ "updated_at": "22 Dec 2026 17:17:54 IST",
  "nifty_gate": {
   "hm_buy_state": false,
   "above_sma20": false,
@@ -9,67 +9,76 @@
  "rule": "QM entry families: HM-buy (RSI9>55 V-turn, NIFTY in HM buy state) · 52-week closing high (vol ≥1.5x) · BB Blast squeeze on daily/weekly/monthly (NIFTY > SMA20) · 50-day return must beat NIFTY (RS-50 gate) · NIFTY-500 · ₹5cr turnover · entries capped 2/day by the desk",
  "signals": [
   {
-   "sym": "HDFCAMC",
+   "sym": "LTTS",
    "setup": "QM-HM",
-   "rsi": 73.4,
-   "note": "RSI9 73 V-turn above rising SMA20",
-   "close": 2729.4,
-   "date": "2026-12-21",
-   "rs50": 1.179
+   "rsi": 63.2,
+   "note": "RSI9 63 V-turn above rising SMA20",
+   "close": 4709.8,
+   "date": "2026-12-22",
+   "rs50": 1.483
   },
   {
-   "sym": "SAILIFE",
+   "sym": "JUBLPHARMA",
    "setup": "QM-HM",
-   "rsi": 74.7,
-   "note": "RSI9 75 V-turn above rising SMA20",
-   "close": 2151.5,
-   "date": "2026-12-21",
-   "rs50": 1.378
+   "rsi": 85.1,
+   "note": "RSI9 85 V-turn above rising SMA20",
+   "close": 1176.45,
+   "date": "2026-12-22",
+   "rs50": 1.262
   },
   {
-   "sym": "FSL",
+   "sym": "ASTERDM",
    "setup": "QM-HM",
-   "rsi": 57.7,
-   "note": "RSI9 58 V-turn above rising SMA20",
-   "close": 299.0,
-   "date": "2026-12-21",
-   "rs50": 1.154
+   "rsi": 71.7,
+   "note": "RSI9 72 V-turn above rising SMA20",
+   "close": 874.8,
+   "date": "2026-12-22",
+   "rs50": 1.292
   },
   {
-   "sym": "HAL",
+   "sym": "LTTS",
    "setup": "QM-52W",
-   "rsi": 73.1,
-   "note": "new 52w closing high 5762.5, vol 3.3x",
-   "close": 5762.5,
-   "date": "2026-12-21",
-   "rs50": 1.214
+   "rsi": 63.2,
+   "note": "new 52w closing high 4709.8, vol 2.6x",
+   "close": 4709.8,
+   "date": "2026-12-22",
+   "rs50": 1.483
   },
   {
    "sym": "ACUTAAS",
    "setup": "QM-52W",
-   "rsi": 56.8,
-   "note": "new 52w closing high 4356.1, vol 1.8x",
-   "close": 4356.1,
-   "date": "2026-12-21",
-   "rs50": 1.372
+   "rsi": 59.8,
+   "note": "new 52w closing high 4443.5, vol 1.9x",
+   "close": 4443.5,
+   "date": "2026-12-22",
+   "rs50": 1.454
   },
   {
-   "sym": "ANURAS",
+   "sym": "LAURUSLABS",
    "setup": "QM-52W",
-   "rsi": 78.9,
-   "note": "new 52w closing high 1440.7, vol 2.5x",
-   "close": 1440.7,
-   "date": "2026-12-21",
-   "rs50": 1.237
+   "rsi": 61.8,
+   "note": "new 52w closing high 2860.0, vol 2.5x",
+   "close": 2860.0,
+   "date": "2026-12-22",
+   "rs50": 1.432
   },
   {
-   "sym": "BELRISE",
+   "sym": "POLYMED",
    "setup": "QM-52W",
-   "rsi": 86.4,
-   "note": "new 52w closing high 279.7, vol 15.0x",
-   "close": 279.67,
-   "date": "2026-12-21",
-   "rs50": 1.135
+   "rsi": 89.5,
+   "note": "new 52w closing high 1928.0, vol 1.8x",
+   "close": 1928.0,
+   "date": "2026-12-22",
+   "rs50": 1.201
+  },
+  {
+   "sym": "STARHEALTH",
+   "setup": "QM-52W",
+   "rsi": 62.6,
+   "note": "new 52w closing high 636.7, vol 2.5x",
+   "close": 636.65,
+   "date": "2026-12-22",
+   "rs50": 1.167
   }
  ]
 }

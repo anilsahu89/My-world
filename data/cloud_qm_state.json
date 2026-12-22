@@ -1,6 +1,6 @@
 {
  "version": 1,
- "next_id": 43,
+ "next_id": 44,
  "trades": [
   {
    "id": 17,
@@ -476,11 +476,11 @@
    "booked": 0.0,
    "avg_count": 0,
    "trail": false,
-   "sessions": 2,
+   "sessions": 3,
    "exit": null,
    "reason": null,
    "pnl": null,
-   "mark": 1238.300048828125,
+   "mark": 1224.300048828125,
    "note": "BB squeeze rank 2% blast on d bars"
   },
   {
@@ -498,11 +498,11 @@
    "booked": 0.0,
    "avg_count": 0,
    "trail": false,
-   "sessions": 2,
+   "sessions": 3,
    "exit": null,
    "reason": null,
    "pnl": null,
-   "mark": 537.7000122070312,
+   "mark": 528.1500244140625,
    "note": "BB squeeze rank 11% blast on d bars"
   },
   {
@@ -520,11 +520,11 @@
    "booked": 0.0,
    "avg_count": 0,
    "trail": false,
-   "sessions": 1,
+   "sessions": 2,
    "exit": null,
    "reason": null,
    "pnl": null,
-   "mark": 1564.800048828125,
+   "mark": 1554.199951171875,
    "note": "BB squeeze rank 12% blast on d bars"
   },
   {
@@ -555,20 +555,20 @@
    "symbol": "HDFCAMC",
    "setup": "QM-HM",
    "side": "BUY",
-   "status": "PENDING",
+   "status": "OPEN",
    "ref_close": 2729.4,
-   "entry_date": null,
-   "qty": null,
-   "entry": null,
-   "invested": null,
+   "entry_date": "2026-12-22",
+   "qty": 2.0,
+   "entry": 2730.0,
+   "invested": 5460.0,
    "booked": 0.0,
    "avg_count": 0,
    "trail": false,
-   "sessions": 0,
+   "sessions": 1,
    "exit": null,
    "reason": null,
    "pnl": null,
-   "mark": null,
+   "mark": 2671.699951171875,
    "note": "RSI9 73 V-turn above rising SMA20"
   },
   {
@@ -577,8 +577,30 @@
    "symbol": "SAILIFE",
    "setup": "QM-HM",
    "side": "BUY",
-   "status": "PENDING",
+   "status": "OPEN",
    "ref_close": 2151.5,
+   "entry_date": "2026-12-22",
+   "qty": 2.0,
+   "entry": 2148.10009765625,
+   "invested": 4296.2,
+   "booked": 0.0,
+   "avg_count": 0,
+   "trail": false,
+   "sessions": 1,
+   "exit": null,
+   "reason": null,
+   "pnl": null,
+   "mark": 2118.10009765625,
+   "note": "RSI9 75 V-turn above rising SMA20"
+  },
+  {
+   "id": 43,
+   "signal_date": "2026-12-22",
+   "symbol": "LTTS",
+   "setup": "QM-HM",
+   "side": "BUY",
+   "status": "PENDING",
+   "ref_close": 4709.8,
    "entry_date": null,
    "qty": null,
    "entry": null,
@@ -591,9 +613,9 @@
    "reason": null,
    "pnl": null,
    "mark": null,
-   "note": "RSI9 75 V-turn above rising SMA20"
+   "note": "RSI9 63 V-turn above rising SMA20"
   }
  ],
- "done_date": "2026-12-21",
+ "done_date": "2026-12-22",
  "circuit_breaker": false
 }
