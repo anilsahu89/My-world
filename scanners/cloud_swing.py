@@ -32,6 +32,7 @@ OUT = DATA / "swing_picks.json"
 IST = ZoneInfo("Asia/Kolkata")
 
 MARKETS = {"GOLD": "GC=F", "BTC": "BTC-USD"}
+GC_ENTRIES_ENABLED = False  # 23 Dec 2026 (owner): no new Gold/BTC HM Swing trades
 CFG = {"end_date": "2026-12-31", "capital_inr": 10_000.0,
        "capital_usd": 60.0, "max_open": 5, "rr": 2.0, "max_sessions": 15, "min_spread": 3.0,
        "max_new_per_day": 3}
@@ -137,6 +138,9 @@ def _fill_pending_trades(trades: list, today: str) -> int:
     geometry or max_open overflow, decided once today's bar exists."""
     filled = 0
     for t in [x for x in trades if x["status"] == "PENDING"]:
+        if t["market"] in MARKETS and not GC_ENTRIES_ENABLED:
+            t["status"], t["reason"] = "SKIP", "disabled"
+            continue
         try:
             df = fetch_daily(_ticker_for(t))
             if df is None or df.iloc[-1].name.strftime("%Y-%m-%d") != today:
@@ -288,7 +292,7 @@ def run_day() -> dict:
                 continue
             cands.append((prio[setup], market, symbol, setup, side, sl, d))
 
-    for mkt, tick in MARKETS.items():
+    for mkt, tick in (MARKETS.items() if GC_ENTRIES_ENABLED else ()):
         try:
             df = fetch_daily(tick)
             if df is not None:

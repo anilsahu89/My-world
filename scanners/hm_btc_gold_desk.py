@@ -44,6 +44,7 @@ ANGLE_MIN = 1.0
 TOUCH_EPS = 1.5
 TRICK_DWELL_MAX = 5
 TRICK_LOW_LOOKBACK = 20
+ENTRIES_ENABLED = False   # 23 Dec 2026 (owner): exits only, no new trades
 
 COLS = ["entry_date", "asset", "frame", "setup", "side", "entry_price", "lots", "capital",
         "gap_rsi", "angle_rsi", "rsi_entry", "red_entry", "green_entry", "stop_ref",
@@ -250,7 +251,7 @@ def main():
         if (ev["asset"], ev["frame"], setup) in closed_this_run_all:
             continue
         same_day = len(led[(led["asset"] == ev["asset"]) & (led["frame"] == ev["frame"]) & (led["entry_date"] == ev["date"])])
-        if args.dry_run or already.any() or same_day >= MAX_NEW_PER_ASSET_FRAME_DAY or (led["status"] == "OPEN").sum() >= MAX_OPEN:
+        if not ENTRIES_ENABLED or args.dry_run or already.any() or same_day >= MAX_NEW_PER_ASSET_FRAME_DAY or (led["status"] == "OPEN").sum() >= MAX_OPEN:
             continue
         capital = LOT * lotmult
         stop_ref = ev["price"]

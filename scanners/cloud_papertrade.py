@@ -94,6 +94,11 @@ GC_MARKETS = {"GOLD": "GC=F", "BTC": "BTC-USD"}
 GC_CAPITAL = 60.0
 GC_TOL = 0.001
 
+# 23 Dec 2026 (owner): no new O=L/O=H (NSE, Gold/BTC) entries or re-entries.
+# Open trades are still managed to SL / square-off. True re-enables.
+NSE_OLOH_ENABLED = False
+GC_OLOH_ENABLED = False
+
 
 def now() -> datetime:
     return datetime.now(IST)
@@ -507,7 +512,7 @@ def candle_close_exits(state: dict, moment: datetime) -> None:
             if t.get("status") == "OPEN" and t.get("date") == today
             and t.get("setup") in ("ol", "oh") and t.get("candle_stop")]
     watches = [w for w in state.get("reentry_watch", [])
-               if w.get("date") == today] if NSE_REENTRY else []
+               if w.get("date") == today] if NSE_REENTRY and NSE_OLOH_ENABLED else []
     state["reentry_watch"] = watches
     if not live and not watches:
         return
@@ -641,6 +646,8 @@ def enter_nse(state: dict, quotes: dict, moment: datetime) -> None:
     # 2026-09-28 opening-candle rules: entries start once the FIRST 5-min
     # candle of the day has completed (09:20 IST) — a fresh day O=L/O=H at
     # that point is an opening-candle setup, not an intraday drift
+    if not NSE_OLOH_ENABLED:
+        return
     if not (NSE_ENTRY_START <= moment.time() <= NSE_ENTRY_CUTOFF):
         return
     if moment.weekday() >= 5:
@@ -1258,7 +1265,7 @@ def update_gc(state: dict) -> dict:
             close(trade, trade["sl_price"], "SL", stamp)
         elif moment.time() >= time(22, 30):
             close(trade, quote["ltp"], "EOD", stamp)
-    if time(5, 30) <= moment.time() <= time(7, 30):
+    if GC_OLOH_ENABLED and time(5, 30) <= moment.time() <= time(7, 30):
         seen = {(t["session"], t["symbol"], t["setup"]) for t in state["trades"]}
         for symbol, quote in quotes.items():
             ol = abs(quote["open"] - quote["low"]) / quote["open"] <= GC_TOL
