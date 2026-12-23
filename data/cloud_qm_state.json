@@ -1,6 +1,6 @@
 {
  "version": 1,
- "next_id": 44,
+ "next_id": 45,
  "trades": [
   {
    "id": 17,
@@ -476,11 +476,11 @@
    "booked": 0.0,
    "avg_count": 0,
    "trail": false,
-   "sessions": 3,
+   "sessions": 4,
    "exit": null,
    "reason": null,
    "pnl": null,
-   "mark": 1224.300048828125,
+   "mark": 1247.5999755859375,
    "note": "BB squeeze rank 2% blast on d bars"
   },
   {
@@ -498,11 +498,11 @@
    "booked": 0.0,
    "avg_count": 0,
    "trail": false,
-   "sessions": 3,
+   "sessions": 4,
    "exit": null,
    "reason": null,
    "pnl": null,
-   "mark": 528.1500244140625,
+   "mark": 541.1500244140625,
    "note": "BB squeeze rank 11% blast on d bars"
   },
   {
@@ -520,11 +520,11 @@
    "booked": 0.0,
    "avg_count": 0,
    "trail": false,
-   "sessions": 2,
+   "sessions": 3,
    "exit": null,
    "reason": null,
    "pnl": null,
-   "mark": 1554.199951171875,
+   "mark": 1582.0999755859375,
    "note": "BB squeeze rank 12% blast on d bars"
   },
   {
@@ -564,11 +564,11 @@
    "booked": 0.0,
    "avg_count": 0,
    "trail": false,
-   "sessions": 1,
+   "sessions": 2,
    "exit": null,
    "reason": null,
    "pnl": null,
-   "mark": 2671.699951171875,
+   "mark": 2670.89990234375,
    "note": "RSI9 73 V-turn above rising SMA20"
   },
   {
@@ -586,11 +586,11 @@
    "booked": 0.0,
    "avg_count": 0,
    "trail": false,
-   "sessions": 1,
+   "sessions": 2,
    "exit": null,
    "reason": null,
    "pnl": null,
-   "mark": 2118.10009765625,
+   "mark": 2217.89990234375,
    "note": "RSI9 75 V-turn above rising SMA20"
   },
   {
@@ -599,8 +599,30 @@
    "symbol": "LTTS",
    "setup": "QM-HM",
    "side": "BUY",
-   "status": "PENDING",
+   "status": "OPEN",
    "ref_close": 4709.8,
+   "entry_date": "2026-12-23",
+   "qty": 1.0,
+   "entry": 4715.0,
+   "invested": 4715.0,
+   "booked": 0.0,
+   "avg_count": 0,
+   "trail": false,
+   "sessions": 1,
+   "exit": null,
+   "reason": null,
+   "pnl": null,
+   "mark": 4694.10009765625,
+   "note": "RSI9 63 V-turn above rising SMA20"
+  },
+  {
+   "id": 44,
+   "signal_date": "2026-12-23",
+   "symbol": "MANKIND",
+   "setup": "QM-BBd",
+   "side": "BUY",
+   "status": "PENDING",
+   "ref_close": 2840.0,
    "entry_date": null,
    "qty": null,
    "entry": null,
@@ -613,9 +635,9 @@
    "reason": null,
    "pnl": null,
    "mark": null,
-   "note": "RSI9 63 V-turn above rising SMA20"
+   "note": "BB squeeze rank 14% blast on d bars"
   }
  ],
- "done_date": "2026-12-22",
+ "done_date": "2026-12-23",
  "circuit_breaker": false
 }
