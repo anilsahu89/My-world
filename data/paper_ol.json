@@ -1,9 +1,9 @@
 {
- "updated_at": "22 Dec 2026 15:06:19 IST",
+ "updated_at": "23 Dec 2026 09:17:43 IST",
  "feed": "angel",
  "feed_note": "Angel SmartAPI live feed (cloud, no Mac)",
  "status": "RUNNING",
- "today": "2026-12-22",
+ "today": "2026-12-23",
  "strategy": {
   "rule": "first 5-min candle O=L -> BUY / O=H -> SELL (v3 17 Nov: entries 09:30-09:45 only, RVOL >= 1.5, top-3 per setup, candle stop <= 1.5% away), ₹10,000/stock",
   "sl": "primary: 5-min candle CLOSE below opening low (long) / above opening high (short) | backstop: 0.5% beyond day low/high",
@@ -23,42 +23,11 @@
   "max_stop_pct": 1.5,
   "max_per_setup": 3
  },
- "vol_blocked": {
-  "ol": {
-   "low_vol": 0,
-   "no_vol_data": 0
-  },
-  "oh": {
-   "low_vol": 87,
-   "no_vol_data": 0
-  }
- },
+ "vol_blocked": {},
  "trend_blocked": {},
- "vwap_blocked": {
-  "ol": 0,
-  "oh": 3
- },
+ "vwap_blocked": {},
  "stop_blocked": {},
- "vol_audit": {
-  "ol": {},
-  "oh": {
-   "TARIL": 3.18,
-   "CCL": 2.05,
-   "NLCINDIA": 1.96,
-   "CGCL": 1.65,
-   "KPRMILL": 1.51,
-   "JUBLINGREA": 1.47,
-   "EIDPARRY": 1.37,
-   "IREDA": 1.22,
-   "CESC": 1.2,
-   "AWL": 1.13,
-   "IFCI": 1.1,
-   "GRSE": 1.09,
-   "NIACL": 1.06,
-   "HONAUT": 1.04,
-   "MRPL": 1.03
-  }
- },
+ "vol_audit": {},
  "engine_errors": [],
  "summary": {
   "open_count": 0,
