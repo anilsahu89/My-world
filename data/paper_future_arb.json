@@ -1,5 +1,5 @@
 {
- "updated_at": "23 Dec 2026 19:16 IST",
+ "updated_at": "23 Dec 2026 19:31 IST",
  "desk": "Future Arbitrage",
  "status": "RUNNING",
  "preset": "r1",
@@ -9,72 +9,55 @@
  },
  "situation": [
   {
-   "symbol": "LODHA",
-   "spot": 1263.7,
-   "current": 1248.0,
-   "next": 1238.3,
-   "basis": 15.7,
-   "spread": 9.7,
-   "basis_pct": 1.24,
-   "spread_value": 6063,
-   "lot": 625,
-   "vol_curr": 2616,
-   "vol_next": 1616,
-   "dte": 7,
-   "preset": "R1 relaxed",
-   "preset_pass": false,
-   "verdict": "rejected: spread>0.6x-basis"
-  },
-  {
-   "symbol": "360ONE",
-   "spot": 1249.0,
-   "current": 1237.4,
-   "next": 1234.2,
-   "basis": 11.6,
-   "spread": 3.2,
-   "basis_pct": 0.93,
-   "spread_value": 1600,
-   "lot": 500,
-   "vol_curr": 2148,
-   "vol_next": 1569,
-   "dte": 7,
-   "preset": "R1 relaxed",
-   "preset_pass": false,
-   "verdict": "rejected: basis<1%"
-  },
-  {
-   "symbol": "DIXON",
-   "spot": 12605.0,
-   "current": 12524.0,
-   "next": 12359.0,
-   "basis": 81.0,
-   "spread": 165.0,
-   "basis_pct": 0.64,
-   "spread_value": 8250,
-   "lot": 50,
-   "vol_curr": 8542,
-   "vol_next": 7646,
-   "dte": 7,
-   "preset": "R1 relaxed",
-   "preset_pass": false,
-   "verdict": "rejected: basis<1%; spread>0.6x-basis"
-  },
-  {
    "symbol": "HCLTECH",
-   "spot": 1443.1,
-   "current": 1438.4,
-   "next": 1436.6,
-   "basis": 4.7,
-   "spread": 1.8,
-   "basis_pct": 0.33,
-   "spread_value": 720,
+   "spot": 1425.0,
+   "current": 1418.5,
+   "next": 1415.3,
+   "basis": 6.5,
+   "spread": 3.2,
+   "basis_pct": 0.46,
+   "spread_value": 1280,
    "lot": 400,
-   "vol_curr": 5984,
-   "vol_next": 2115,
-   "dte": 7,
+   "vol_curr": 12968,
+   "vol_next": 13097,
+   "dte": 6,
    "preset": "R1 relaxed",
    "preset_pass": false,
-   "verdict": "rejected: basis<10 (4.7); basis<1%"
+   "verdict": "rejected: basis<10 (6.5); basis<1%; dte 6"
+  },
+  {
+   "symbol": "GODFRYPHLP",
+   "spot": 1633.0,
+   "current": 1626.4,
+   "next": 1617.7,
+   "basis": 6.6,
+   "spread": 8.7,
+   "basis_pct": 0.4,
+   "spread_value": 2393,
+   "lot": 275,
+   "vol_curr": 3285,
+   "vol_next": 3089,
+   "dte": 6,
+   "preset": "R1 relaxed",
+   "preset_pass": false,
+   "verdict": "rejected: basis<10 (6.6); basis<1%; spread>0.6x-basis"
+  },
+  {
+   "symbol": "LODHA",
+   "spot": 1248.0,
+   "current": 1243.9,
+   "next": 1235.0,
+   "basis": 4.1,
+   "spread": 8.9,
+   "basis_pct": 0.33,
+   "spread_value": 5563,
+   "lot": 625,
+   "vol_curr": 5921,
+   "vol_next": 5576,
+   "dte": 6,
+   "preset": "R1 relaxed",
+   "preset_pass": false,
+   "verdict": "rejected: basis<10 (4.1); basis<1%; spread>0.6x-basis"
   }
  ],
  "open": [],
@@ -105,15 +88,7 @@
     "entry_date": "2026-12-14",
     "basis": 16.4,
     "spread": 3.7,
-    "last_spread": 9.7,
-    "dte_exp": "2026-12-29"
-   },
-   {
-    "symbol": "ATHERENERG",
-    "entry_date": "2026-12-15",
-    "basis": 11.2,
-    "spread": 5.0,
-    "last_spread": 5.6,
+    "last_spread": 8.9,
     "dte_exp": "2026-12-29"
    },
    {
@@ -121,7 +96,7 @@
     "entry_date": "2026-12-18",
     "basis": 287.0,
     "spread": 111.0,
-    "last_spread": 165.0,
+    "last_spread": 227.0,
     "dte_exp": "2026-12-29"
    }
   ],
@@ -206,16 +181,25 @@
     "pnl": 0.0,
     "basis_at_entry": 191.0,
     "spread_at_entry": 74.0
+   },
+   {
+    "symbol": "ATHERENERG",
+    "entry_date": "2026-12-15",
+    "exit_date": "2026-12-23",
+    "reason": "convergence",
+    "pnl": -1575.0,
+    "basis_at_entry": 11.2,
+    "spread_at_entry": 5.0
    }
   ],
   "summary": {
-   "open": 3,
-   "closed": 9,
+   "open": 2,
+   "closed": 10,
    "wins": 5,
-   "losses": 4,
-   "win_rate": 55.6,
-   "pnl": -4840.0
+   "losses": 5,
+   "win_rate": 50.0,
+   "pnl": -6415.0
   }
  },
- "bhav_date": "2026-12-22"
+ "bhav_date": "2026-12-23"
 }

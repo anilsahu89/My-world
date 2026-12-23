@@ -13,29 +13,11 @@
    "spread": 3.7,
    "lot": 625,
    "preset": "R2 shadow",
-   "last_spot": 1263.7,
-   "last_curr": 1248.0,
-   "last_next": 1238.3,
-   "last_spread": 9.7,
-   "last_date": "2026-12-22"
-  },
-  {
-   "symbol": "ATHERENERG",
-   "entry_date": "2026-12-15",
-   "spot": 2061.0,
-   "curr_expiry": "2026-12-29",
-   "next_expiry": "2027-01-25",
-   "entry_curr": 2049.8,
-   "entry_next": 2044.8,
-   "basis": 11.2,
-   "spread": 5.0,
-   "lot": 375,
-   "preset": "R2 shadow",
-   "last_spot": 2160.0,
-   "last_curr": 2156.3,
-   "last_next": 2150.7,
-   "last_spread": 5.6,
-   "last_date": "2026-12-22"
+   "last_spot": 1248.0,
+   "last_curr": 1243.9,
+   "last_next": 1235.0,
+   "last_spread": 8.9,
+   "last_date": "2026-12-23"
   },
   {
    "symbol": "DIXON",
@@ -49,11 +31,11 @@
    "spread": 111.0,
    "lot": 50,
    "preset": "R2 shadow",
-   "last_spot": 12605.0,
-   "last_curr": 12524.0,
-   "last_next": 12359.0,
-   "last_spread": 165.0,
-   "last_date": "2026-12-22"
+   "last_spot": 12420.0,
+   "last_curr": 12386.0,
+   "last_next": 12159.0,
+   "last_spread": 227.0,
+   "last_date": "2026-12-23"
   }
  ],
  "closed": [
@@ -137,6 +119,15 @@
    "pnl": 0.0,
    "basis_at_entry": 191.0,
    "spread_at_entry": 74.0
+  },
+  {
+   "symbol": "ATHERENERG",
+   "entry_date": "2026-12-15",
+   "exit_date": "2026-12-23",
+   "reason": "convergence",
+   "pnl": -1575.0,
+   "basis_at_entry": 11.2,
+   "spread_at_entry": 5.0
   }
  ]
 }
