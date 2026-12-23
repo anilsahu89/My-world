@@ -1,6 +1,6 @@
 {
   "strategy": "hm-btc-gold",
-  "scanned_at": "2026-12-23 09:06:33 IST",
+  "scanned_at": "2026-12-24 03:03:18 IST",
   "status": "success",
   "signals": 0,
   "open": [
@@ -1195,24 +1195,24 @@
       [
         "BTC",
         "1h",
-        "2026-12-23 02:00",
-        61.3,
-        61.7,
-        60.8,
-        -0.3,
-        -3.27,
-        ""
+        "2026-12-23 20:00",
+        57.9,
+        51.8,
+        55.5,
+        6.1,
+        2.52,
+        "GAP-ANGLE-BUY"
       ],
       [
         "BTC",
         "daily",
-        "2026-12-21 00:00",
-        36.4,
-        32.8,
-        39.4,
-        3.6,
-        -0.19,
-        ""
+        "2026-12-22 00:00",
+        50.8,
+        34.7,
+        44.4,
+        16.1,
+        2.27,
+        "GAP-ANGLE-BUY"
       ],
       [
         "BTC",
@@ -1238,5 +1238,5 @@
       ]
     ]
   },
-  "text_report": "HM BTC/GOLD desk \u2014 Wed 23 Dec 2026 09:06\n\nBTC  1h      2026-12-23 02:00  RSI  61.3 red  61.7 green  60.8 gap   -0.3 ang  -3.27   \u26a0\nBTC  daily   2026-12-21 00:00  RSI  36.4 red  32.8 green  39.4 gap    3.6 ang  -0.19  \nBTC  weekly  2026-12-18 00:00  RSI  20.2 red  42.7 green  20.0 gap  -22.5 ang  -2.25  (state, not fresh)\nGOLD weekly  2026-12-18 00:00  RSI  35.6 red  38.4 green  37.0 gap   -2.8 ang   1.35  \n\n  BTC (1h): fast line touched RSI after separation \u2014 exhaustion warning\n\nOpen paper positions: 1\n  2026-10-09 00:00 GOLD weekly  GAP-ANGLE-SELL          SHORT @ 4216.3 (25,000)"
+  "text_report": "HM BTC/GOLD desk \u2014 Thu 24 Dec 2026 03:03\n\nBTC  1h      2026-12-23 20:00  RSI  57.9 red  51.8 green  55.5 gap    6.1 ang   2.52  (state, not fresh)\nBTC  daily   2026-12-22 00:00  RSI  50.8 red  34.7 green  44.4 gap   16.1 ang   2.27  (state, not fresh)\nBTC  weekly  2026-12-18 00:00  RSI  20.2 red  42.7 green  20.0 gap  -22.5 ang  -2.25  (state, not fresh)\nGOLD weekly  2026-12-18 00:00  RSI  35.6 red  38.4 green  37.0 gap   -2.8 ang   1.35  \n\nOpen paper positions: 1\n  2026-10-09 00:00 GOLD weekly  GAP-ANGLE-SELL          SHORT @ 4216.3 (25,000)"
 }
