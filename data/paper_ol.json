@@ -1,5 +1,5 @@
 {
- "updated_at": "23 Dec 2026 09:29:31 IST",
+ "updated_at": "23 Dec 2026 09:33:28 IST",
  "feed": "angel",
  "feed_note": "Angel SmartAPI live feed (cloud, no Mac)",
  "status": "RUNNING",
@@ -23,11 +23,42 @@
   "max_stop_pct": 1.5,
   "max_per_setup": 3
  },
- "vol_blocked": {},
+ "vol_blocked": {
+  "ol": {
+   "low_vol": 0,
+   "no_vol_data": 0
+  },
+  "oh": {
+   "low_vol": 31,
+   "no_vol_data": 0
+  }
+ },
  "trend_blocked": {},
- "vwap_blocked": {},
+ "vwap_blocked": {
+  "ol": 0,
+  "oh": 2
+ },
  "stop_blocked": {},
- "vol_audit": {},
+ "vol_audit": {
+  "ol": {},
+  "oh": {
+   "BLS": 4.4,
+   "TARIL": 1.64,
+   "HAVELLS": 1.33,
+   "LTFOODS": 1.28,
+   "PAGEIND": 0.95,
+   "OIL": 0.81,
+   "ASIANPAINT": 0.8,
+   "SPLPETRO": 0.75,
+   "ATHERENERG": 0.72,
+   "DABUR": 0.72,
+   "TRAVELFOOD": 0.62,
+   "SOBHA": 0.55,
+   "AARTIIND": 0.53,
+   "CROMPTON": 0.48,
+   "BHARTIHEXA": 0.46
+  }
+ },
  "engine_errors": [],
  "summary": {
   "open_count": 0,
