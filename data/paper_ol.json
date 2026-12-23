@@ -1,5 +1,5 @@
 {
- "updated_at": "23 Dec 2026 09:41:31 IST",
+ "updated_at": "23 Dec 2026 09:45:30 IST",
  "feed": "angel",
  "feed_note": "Angel SmartAPI live feed (cloud, no Mac)",
  "status": "RUNNING",
@@ -25,7 +25,7 @@
  },
  "vol_blocked": {
   "ol": {
-   "low_vol": 0,
+   "low_vol": 21,
    "no_vol_data": 0
   },
   "oh": {
@@ -38,9 +38,31 @@
   "ol": 0,
   "oh": 2
  },
- "stop_blocked": {},
+ "stop_blocked": {
+  "ol": {
+   "NATCOPHARM": 4.59,
+   "CGCL": 2.56
+  },
+  "oh": {}
+ },
  "vol_audit": {
-  "ol": {},
+  "ol": {
+   "CGCL": 16.59,
+   "NATCOPHARM": 16.49,
+   "ESCORTS": 5.11,
+   "ACC": 3.25,
+   "ACUTAAS": 2.46,
+   "PREMIERENE": 1.62,
+   "WELSPUNLIV": 1.13,
+   "MCX": 0.91,
+   "SIGNATURE": 0.91,
+   "LEMONTREE": 0.82,
+   "BAJFINANCE": 0.79,
+   "ONESOURCE": 0.79,
+   "CHALET": 0.75,
+   "GMRAIRPORT": 0.72,
+   "AJANTPHARM": 0.69
+  },
   "oh": {
    "BLS": 4.4,
    "TARIL": 1.64,
@@ -61,18 +83,42 @@
  },
  "engine_errors": [],
  "summary": {
-  "open_count": 0,
+  "open_count": 1,
   "closed_count": 303,
-  "trades_today": 0,
+  "trades_today": 1,
   "today_pnl": 0,
   "realized_total": -2582.18,
   "unrealized": 0,
   "wins": 132,
   "losses": 171,
   "win_rate": 43.6,
-  "days": 50
+  "days": 51
  },
- "open": [],
+ "open": [
+  {
+   "id": 310,
+   "date": "2026-12-23",
+   "setup": "ol",
+   "symbol": "PREMIERENE",
+   "side": "BUY",
+   "qty": 5,
+   "entry_time": "09:44:49",
+   "entry_price": 711.9,
+   "candle_stop": 701.25,
+   "sl_price": 694.24,
+   "exit_time": null,
+   "exit_price": null,
+   "reason": null,
+   "pnl": 0.0,
+   "feed": "angel",
+   "rules": "v3-17nov",
+   "vol_ratio": 1.62,
+   "stop_pct": 1.5,
+   "open_px": 701.25,
+   "ltp": 711.9,
+   "pnl_pct": 0.0
+  }
+ ],
  "closed": [
   {
    "id": 307,
@@ -5683,6 +5729,16 @@
    "wins": 1,
    "losses": 2,
    "pnl": -34.84,
+   "cum": -2582.18
+  },
+  {
+   "date": "2026-12-23",
+   "trades": 1,
+   "ol": 1,
+   "oh": 0,
+   "wins": 0,
+   "losses": 0,
+   "pnl": 0,
    "cum": -2582.18
   }
  ]

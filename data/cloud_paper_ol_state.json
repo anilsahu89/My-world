@@ -1,6 +1,6 @@
 {
  "version": 1,
- "next_id": 310,
+ "next_id": 311,
  "trades": [
   {
    "id": 1,
@@ -5491,6 +5491,28 @@
    "status": "CLOSED",
    "feed": "angel-f3",
    "drive_pct": 2.59
+  },
+  {
+   "id": 310,
+   "date": "2026-12-23",
+   "setup": "ol",
+   "symbol": "PREMIERENE",
+   "side": "BUY",
+   "qty": 5,
+   "entry_time": "09:44:49",
+   "entry_price": 711.9,
+   "candle_stop": 701.25,
+   "sl_price": 694.24,
+   "exit_time": null,
+   "exit_price": null,
+   "reason": null,
+   "pnl": null,
+   "status": "OPEN",
+   "feed": "angel",
+   "rules": "v3-17nov",
+   "vol_ratio": 1.62,
+   "stop_pct": 1.5,
+   "open_px": 701.25
   }
  ],
  "seeded": true,
@@ -5499,7 +5521,29 @@
  "vol_blocked": {
   "date": "2026-12-23",
   "ol": {
-   "low_vol": [],
+   "low_vol": [
+    "ADANIPOWER",
+    "ACMESOLAR",
+    "AJANTPHARM",
+    "BAJFINANCE",
+    "ATUL",
+    "CIEINDIA",
+    "CHALET",
+    "CDSL",
+    "GMRAIRPORT",
+    "ETERNAL",
+    "GAIL",
+    "GODREJPROP",
+    "IGL",
+    "LEMONTREE",
+    "ONESOURCE",
+    "PCBL",
+    "NEULANDLAB",
+    "MCX",
+    "SIGNATURE",
+    "VMM",
+    "WELSPUNLIV"
+   ],
    "no_vol_data": []
   },
   "oh": {
@@ -5542,7 +5586,35 @@
  },
  "vol_audit": {
   "date": "2026-12-23",
-  "ol": {},
+  "ol": {
+   "ACC": 3.25,
+   "ADANIPOWER": 0.37,
+   "ACUTAAS": 2.46,
+   "ACMESOLAR": 0.3,
+   "AJANTPHARM": 0.69,
+   "BAJFINANCE": 0.79,
+   "ATUL": 0.24,
+   "CIEINDIA": 0.11,
+   "CHALET": 0.75,
+   "CGCL": 16.59,
+   "CDSL": 0.58,
+   "GMRAIRPORT": 0.72,
+   "ESCORTS": 5.11,
+   "ETERNAL": 0.51,
+   "GAIL": 0.4,
+   "GODREJPROP": 0.6,
+   "IGL": 0.13,
+   "LEMONTREE": 0.82,
+   "NATCOPHARM": 16.49,
+   "ONESOURCE": 0.79,
+   "PCBL": 0.63,
+   "NEULANDLAB": 0.33,
+   "MCX": 0.91,
+   "PREMIERENE": 1.62,
+   "SIGNATURE": 0.91,
+   "VMM": 0.47,
+   "WELSPUNLIV": 1.13
+  },
   "oh": {
    "ABBOTINDIA": 0.29,
    "AARTIIND": 0.53,
@@ -5589,11 +5661,10 @@
   ]
  },
  "stop_blocked": {
-  "date": "2026-12-16",
+  "date": "2026-12-23",
   "ol": {
-   "BELRISE": 3.29,
-   "GLENMARK": 1.66,
-   "PARADEEP": 2.66
+   "CGCL": 2.56,
+   "NATCOPHARM": 4.59
   },
   "oh": {}
  },
