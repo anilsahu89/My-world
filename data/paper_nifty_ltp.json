@@ -1,6 +1,6 @@
 {
- "updated_at": "23 Dec 2026 19:31 IST",
- "bhav_date": "2026-12-23",
+ "updated_at": "24 Dec 2026 20:02 IST",
+ "bhav_date": "2026-12-24",
  "desk": "NIFTY Long-Term Premium",
  "status": "RUNNING",
  "strategy": {
@@ -11,55 +11,16 @@
   "source": "NK Stock Talk session 2026-10-03; rules doc NK_NIFTY_PREMIUM_RULES.md"
  },
  "levels": {
-  "spot": 25501.9,
-  "weekly_20sma": 24238.8,
-  "near_iv": 0.101,
+  "spot": 25305.2,
+  "weekly_20sma": 24226.5,
+  "near_iv": 0.095,
   "bias": "above 20W-SMA (call side)"
  },
  "board": [],
- "blocked": [],
- "open": [
-  {
-   "id": 20,
-   "side": "put",
-   "entry": "2026-12-21",
-   "days": 3,
-   "points": 23.4,
-   "structure": "calendar",
-   "far": {
-    "expiry": "2027-03-30",
-    "strike": 25500.0,
-    "qty": 65,
-    "entry": 470.45,
-    "mark": 493.1,
-    "exit": null,
-    "exit_date": null
-   },
-   "shorts": [
-    {
-     "expiry": "2026-12-29",
-     "strike": 25300.0,
-     "qty": 65,
-     "entry": 70.65,
-     "mark": 58.9,
-     "exit": null,
-     "exit_date": null
-    }
-   ],
-   "wings": [
-    {
-     "expiry": "2026-12-29",
-     "strike": 25100.0,
-     "qty": 65,
-     "entry": 35.15,
-     "mark": 24.15,
-     "exit": null,
-     "exit_date": null
-    }
-   ],
-   "rules": "v2"
-  }
+ "blocked": [
+  "no discount >= 5% (best 0% of 0 scanned)"
  ],
+ "open": [],
  "trades": [
   {
    "id": 2,
@@ -290,12 +251,12 @@
    "id": 20,
    "side": "put",
    "entry": "2026-12-21",
-   "exit": null,
-   "reason": null,
-   "points": null,
-   "pnl": null,
-   "pnl_net_est": null,
-   "costs": null,
+   "exit": "2026-12-24",
+   "reason": "TARGET",
+   "points": 82.6,
+   "pnl": 5369.0,
+   "pnl_net_est": 4342.49,
+   "costs": 1026.51,
    "rules": "v2",
    "qty": 65,
    "structure": "calendar",
@@ -330,35 +291,35 @@
  ],
  "summary": {
   "trades": 16,
-  "closed": 15,
-  "open": 1,
+  "closed": 16,
+  "open": 0,
   "this_month": 5,
-  "wins": 12,
-  "win_rate": 80.0,
-  "realized": 138498.75,
-  "unrealized": 1521.0,
-  "realized_gross": 138498.75,
-  "costs": 39934.89,
-  "realized_net_est": 98563.86,
-  "profit_factor_net_est": 5.56,
-  "profit_factor": 11.81,
+  "wins": 13,
+  "win_rate": 81.2,
+  "realized": 143867.75,
+  "unrealized": 0,
+  "realized_gross": 143867.75,
+  "costs": 40961.4,
+  "realized_net_est": 102906.35,
+  "profit_factor_net_est": 5.76,
+  "profit_factor": 12.23,
   "worst": -8606.25,
   "max_drawdown": -8606.25,
   "basis": "P&L as recorded on each trade (existing trades never rewritten); estimated costs shown separately. Trades flagged headline=false stay in the ledger and are listed under excluded_trades"
  },
  "summary_all": {
-  "closed": 19,
-  "wins": 12,
-  "win_rate": 63.2,
-  "realized": 57082.5,
-  "realized_gross": 57082.5,
-  "profit_factor": 1.61,
+  "closed": 20,
+  "wins": 13,
+  "win_rate": 65.0,
+  "realized": 62451.5,
+  "realized_gross": 62451.5,
+  "profit_factor": 1.66,
   "worst": -51322.5,
   "max_drawdown": -75341.25,
-  "costs": 50626.19,
-  "realized_net_est": 6456.31,
-  "win_rate_net_est": 57.9,
-  "profit_factor_net_est": 1.06
+  "costs": 51652.7,
+  "realized_net_est": 10798.8,
+  "win_rate_net_est": 60.0,
+  "profit_factor_net_est": 1.09
  },
  "summary_v1": {
   "closed": 15,
@@ -375,17 +336,17 @@
   "profit_factor_net_est": 5.56
  },
  "summary_v2": {
-  "closed": 0,
-  "wins": 0,
-  "win_rate": 0,
-  "realized": 0,
-  "realized_gross": 0,
+  "closed": 1,
+  "wins": 1,
+  "win_rate": 100.0,
+  "realized": 5369.0,
+  "realized_gross": 5369.0,
   "profit_factor": null,
-  "worst": 0,
+  "worst": 5369.0,
   "max_drawdown": 0.0,
-  "costs": 0,
-  "realized_net_est": 0,
-  "win_rate_net_est": 0,
+  "costs": 1026.51,
+  "realized_net_est": 4342.49,
+  "win_rate_net_est": 100.0,
   "profit_factor_net_est": null
  },
  "ledger_gaps": [],

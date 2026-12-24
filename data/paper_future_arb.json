@@ -1,5 +1,5 @@
 {
- "updated_at": "24 Dec 2026 19:47 IST",
+ "updated_at": "24 Dec 2026 20:02 IST",
  "desk": "Future Arbitrage",
  "status": "RUNNING",
  "preset": "r1",
@@ -9,55 +9,55 @@
  },
  "situation": [
   {
-   "symbol": "HCLTECH",
-   "spot": 1425.0,
-   "current": 1418.5,
-   "next": 1415.3,
-   "basis": 6.5,
-   "spread": 3.2,
-   "basis_pct": 0.46,
-   "spread_value": 1280,
+   "symbol": "BOSCHLTD",
+   "spot": 2900.0,
+   "current": 2865.0,
+   "next": 2830.0,
+   "basis": 35.0,
+   "spread": 35.0,
+   "basis_pct": 1.21,
+   "spread_value": 17500,
+   "lot": 500,
+   "vol_curr": 11136,
+   "vol_next": 14493,
+   "dte": 5,
+   "preset": "R1 relaxed",
+   "preset_pass": false,
+   "verdict": "rejected: spread>0.6x-basis; dte 5"
+  },
+  {
+   "symbol": "BDL",
+   "spot": 1119.8,
+   "current": 1114.4,
+   "next": 1111.3,
+   "basis": 5.4,
+   "spread": 3.1,
+   "basis_pct": 0.48,
+   "spread_value": 1318,
+   "lot": 425,
+   "vol_curr": 7696,
+   "vol_next": 7604,
+   "dte": 5,
+   "preset": "R1 relaxed",
+   "preset_pass": false,
+   "verdict": "rejected: basis<10 (5.4); basis<1%; dte 5"
+  },
+  {
+   "symbol": "COCHINSHIP",
+   "spot": 1065.0,
+   "current": 1061.6,
+   "next": 1054.7,
+   "basis": 3.4,
+   "spread": 6.9,
+   "basis_pct": 0.32,
+   "spread_value": 2760,
    "lot": 400,
-   "vol_curr": 12968,
-   "vol_next": 13097,
-   "dte": 6,
+   "vol_curr": 6263,
+   "vol_next": 6171,
+   "dte": 5,
    "preset": "R1 relaxed",
    "preset_pass": false,
-   "verdict": "rejected: basis<10 (6.5); basis<1%; dte 6"
-  },
-  {
-   "symbol": "GODFRYPHLP",
-   "spot": 1633.0,
-   "current": 1626.4,
-   "next": 1617.7,
-   "basis": 6.6,
-   "spread": 8.7,
-   "basis_pct": 0.4,
-   "spread_value": 2393,
-   "lot": 275,
-   "vol_curr": 3285,
-   "vol_next": 3089,
-   "dte": 6,
-   "preset": "R1 relaxed",
-   "preset_pass": false,
-   "verdict": "rejected: basis<10 (6.6); basis<1%; spread>0.6x-basis"
-  },
-  {
-   "symbol": "LODHA",
-   "spot": 1248.0,
-   "current": 1243.9,
-   "next": 1235.0,
-   "basis": 4.1,
-   "spread": 8.9,
-   "basis_pct": 0.33,
-   "spread_value": 5563,
-   "lot": 625,
-   "vol_curr": 5921,
-   "vol_next": 5576,
-   "dte": 6,
-   "preset": "R1 relaxed",
-   "preset_pass": false,
-   "verdict": "rejected: basis<10 (4.1); basis<1%; spread>0.6x-basis"
+   "verdict": "rejected: basis<10 (3.4); basis<1%; spread>0.6x-basis"
   }
  ],
  "open": [],
@@ -82,24 +82,7 @@
  "shadow": {
   "rule": "R2 shadow (exploratory): basis>=8 & >=0.4% of spot, spread<=0.8x basis, next-vol>=100, 5-21d to expiry \u00b7 same exits as the real book \u00b7 1 lot \u00b7 max 3 open \u00b7 tracked for rule learning only \u2014 not in the pilot equity",
   "entered_today": [],
-  "open": [
-   {
-    "symbol": "LODHA",
-    "entry_date": "2026-12-14",
-    "basis": 16.4,
-    "spread": 3.7,
-    "last_spread": 8.9,
-    "dte_exp": "2026-12-29"
-   },
-   {
-    "symbol": "DIXON",
-    "entry_date": "2026-12-18",
-    "basis": 287.0,
-    "spread": 111.0,
-    "last_spread": 227.0,
-    "dte_exp": "2026-12-29"
-   }
-  ],
+  "open": [],
   "closed": [
    {
     "symbol": "DIXON",
@@ -190,16 +173,34 @@
     "pnl": -1575.0,
     "basis_at_entry": 11.2,
     "spread_at_entry": 5.0
+   },
+   {
+    "symbol": "LODHA",
+    "entry_date": "2026-12-14",
+    "exit_date": "2026-12-24",
+    "reason": "convergence",
+    "pnl": 4875.0,
+    "basis_at_entry": 16.4,
+    "spread_at_entry": 3.7
+   },
+   {
+    "symbol": "DIXON",
+    "entry_date": "2026-12-18",
+    "exit_date": "2026-12-24",
+    "reason": "convergence",
+    "pnl": 7800.0,
+    "basis_at_entry": 287.0,
+    "spread_at_entry": 111.0
    }
   ],
   "summary": {
-   "open": 2,
-   "closed": 10,
-   "wins": 5,
+   "open": 0,
+   "closed": 12,
+   "wins": 7,
    "losses": 5,
-   "win_rate": 50.0,
-   "pnl": -6415.0
+   "win_rate": 58.3,
+   "pnl": 6260.0
   }
  },
- "bhav_date": "2026-12-23"
+ "bhav_date": "2026-12-24"
 }

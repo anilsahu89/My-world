@@ -1,5 +1,5 @@
 {
- "done_date": "2026-12-23",
+ "done_date": "2026-12-24",
  "trades": [
   {
    "id": 1,
@@ -800,8 +800,8 @@
    "id": 20,
    "side": "put",
    "entry_date": "2026-12-21",
-   "days_seen": 3,
-   "status": "OPEN",
+   "days_seen": 4,
+   "status": "CLOSED",
    "spot_entry": 25576.25,
    "iv_near_entry": 0.147,
    "discount_at_entry": 0.128,
@@ -813,9 +813,9 @@
     "strike": 25500.0,
     "qty": 65,
     "entry": 470.45,
-    "mark": 493.1,
-    "exit": null,
-    "exit_date": null
+    "mark": 587.8,
+    "exit": 587.8,
+    "exit_date": "2026-12-24"
    },
    "shorts": [
     {
@@ -823,9 +823,9 @@
      "strike": 25300.0,
      "qty": 65,
      "entry": 70.65,
-     "mark": 58.9,
-     "exit": null,
-     "exit_date": null
+     "mark": 108.9,
+     "exit": 108.9,
+     "exit_date": "2026-12-24"
     }
    ],
    "wings": [
@@ -834,22 +834,22 @@
      "strike": 25100.0,
      "qty": 65,
      "entry": 35.15,
-     "mark": 24.15,
-     "exit": null,
-     "exit_date": null
+     "mark": 38.65,
+     "exit": 38.65,
+     "exit_date": "2026-12-24"
     }
    ],
-   "pnl": null,
-   "points": null,
-   "exit_reason": null
+   "pnl": 5369.0,
+   "points": 82.6,
+   "exit_reason": "TARGET",
+   "exit_date": "2026-12-24",
+   "exit_spot": 25305.25,
+   "costs": 1026.51,
+   "pnl_net": 4342.49
   }
  ],
  "next_id": 21,
  "spot_history": [
-  [
-   "2026-12-03",
-   25700.5
-  ],
   [
    "2026-12-04",
    25766.45
@@ -905,6 +905,10 @@
   [
    "2026-12-23",
    25501.949999999997
+  ],
+  [
+   "2026-12-24",
+   25305.25
   ]
  ]
 }

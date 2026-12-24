@@ -1,43 +1,6 @@
 {
  "version": 1,
- "open": [
-  {
-   "symbol": "LODHA",
-   "entry_date": "2026-12-14",
-   "spot": 1259.2,
-   "curr_expiry": "2026-12-29",
-   "next_expiry": "2027-01-25",
-   "entry_curr": 1242.8,
-   "entry_next": 1239.1,
-   "basis": 16.4,
-   "spread": 3.7,
-   "lot": 625,
-   "preset": "R2 shadow",
-   "last_spot": 1248.0,
-   "last_curr": 1243.9,
-   "last_next": 1235.0,
-   "last_spread": 8.9,
-   "last_date": "2026-12-23"
-  },
-  {
-   "symbol": "DIXON",
-   "entry_date": "2026-12-18",
-   "spot": 12942.0,
-   "curr_expiry": "2026-12-29",
-   "next_expiry": "2027-01-25",
-   "entry_curr": 12655.0,
-   "entry_next": 12544.0,
-   "basis": 287.0,
-   "spread": 111.0,
-   "lot": 50,
-   "preset": "R2 shadow",
-   "last_spot": 12420.0,
-   "last_curr": 12386.0,
-   "last_next": 12159.0,
-   "last_spread": 227.0,
-   "last_date": "2026-12-23"
-  }
- ],
+ "open": [],
  "closed": [
   {
    "symbol": "DIXON",
@@ -128,6 +91,24 @@
    "pnl": -1575.0,
    "basis_at_entry": 11.2,
    "spread_at_entry": 5.0
+  },
+  {
+   "symbol": "LODHA",
+   "entry_date": "2026-12-14",
+   "exit_date": "2026-12-24",
+   "reason": "convergence",
+   "pnl": 4875.0,
+   "basis_at_entry": 16.4,
+   "spread_at_entry": 3.7
+  },
+  {
+   "symbol": "DIXON",
+   "entry_date": "2026-12-18",
+   "exit_date": "2026-12-24",
+   "reason": "convergence",
+   "pnl": 7800.0,
+   "basis_at_entry": 287.0,
+   "spread_at_entry": 111.0
   }
  ]
 }
