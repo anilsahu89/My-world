@@ -1,9 +1,9 @@
 {
- "updated_at": "23 Dec 2026 15:07:01 IST",
+ "updated_at": "24 Dec 2026 09:20:47 IST",
  "feed": "angel",
  "feed_note": "Angel SmartAPI live feed (cloud, no Mac)",
  "status": "RUNNING",
- "today": "2026-12-23",
+ "today": "2026-12-24",
  "strategy": {
   "rule": "first 5-min candle O=L -> BUY / O=H -> SELL (v3 17 Nov: entries 09:30-09:45 only, RVOL >= 1.5, top-3 per setup, candle stop <= 1.5% away), ₹10,000/stock",
   "sl": "primary: 5-min candle CLOSE below opening low (long) / above opening high (short) | backstop: 0.5% beyond day low/high",
@@ -23,70 +23,17 @@
   "max_stop_pct": 1.5,
   "max_per_setup": 3
  },
- "vol_blocked": {
-  "ol": {
-   "low_vol": 21,
-   "no_vol_data": 0
-  },
-  "oh": {
-   "low_vol": 32,
-   "no_vol_data": 0
-  }
- },
+ "vol_blocked": {},
  "trend_blocked": {},
- "vwap_blocked": {
-  "ol": 0,
-  "oh": 2
- },
- "stop_blocked": {
-  "ol": {
-   "NATCOPHARM": 4.59,
-   "CGCL": 2.56
-  },
-  "oh": {}
- },
- "vol_audit": {
-  "ol": {
-   "CGCL": 16.59,
-   "NATCOPHARM": 16.49,
-   "ESCORTS": 5.11,
-   "ACC": 3.25,
-   "ACUTAAS": 2.46,
-   "PREMIERENE": 1.62,
-   "WELSPUNLIV": 1.13,
-   "MCX": 0.91,
-   "SIGNATURE": 0.91,
-   "LEMONTREE": 0.82,
-   "BAJFINANCE": 0.79,
-   "ONESOURCE": 0.79,
-   "CHALET": 0.75,
-   "GMRAIRPORT": 0.72,
-   "AJANTPHARM": 0.69
-  },
-  "oh": {
-   "BLS": 4.4,
-   "TARIL": 1.64,
-   "HAVELLS": 1.33,
-   "LTFOODS": 1.28,
-   "SPLPETRO": 1.03,
-   "TRAVELFOOD": 0.99,
-   "PAGEIND": 0.95,
-   "OIL": 0.81,
-   "ASIANPAINT": 0.8,
-   "ATHERENERG": 0.75,
-   "DABUR": 0.73,
-   "SOBHA": 0.69,
-   "AARTIIND": 0.53,
-   "CROMPTON": 0.53,
-   "BHARTIHEXA": 0.46
-  }
- },
+ "vwap_blocked": {},
+ "stop_blocked": {},
+ "vol_audit": {},
  "engine_errors": [],
  "summary": {
   "open_count": 0,
   "closed_count": 304,
-  "trades_today": 1,
-  "today_pnl": -43.0,
+  "trades_today": 0,
+  "today_pnl": 0,
   "realized_total": -2625.18,
   "unrealized": 0,
   "wins": 132,
