@@ -1,9 +1,9 @@
 {
- "fetched_at": "2026-12-24 16:26:08",
- "latest_date": "2026-12-23",
+ "fetched_at": "2026-12-24 17:30:30",
+ "latest_date": "2026-12-24",
  "universe_count": 197,
  "shorts_count": 0,
- "longs_count": 6,
+ "longs_count": 8,
  "shorts": [],
  "longs": [
   {
@@ -43,6 +43,23 @@
   {
    "kind": "bb",
    "type": "LONG",
+   "symbol": "M&MFIN",
+   "entry_price": 257.4,
+   "sl_price": 253.6,
+   "target_price": 265.0,
+   "rr": 2.0,
+   "wick_pct": 72,
+   "vol_multiple": 4.4,
+   "rsi": 20,
+   "rsi_pass": false,
+   "primary_range": 7.6,
+   "primary_date": "2026-12-22",
+   "alert_date": "2026-12-23",
+   "score": 32.4
+  },
+  {
+   "kind": "bb",
+   "type": "LONG",
    "symbol": "SUPREMEIND",
    "entry_price": 2940.8,
    "sl_price": 2912.0,
@@ -73,6 +90,23 @@
    "primary_date": "2026-12-17",
    "alert_date": "2026-12-18",
    "score": 29.4
+  },
+  {
+   "kind": "bb",
+   "type": "LONG",
+   "symbol": "OIL",
+   "entry_price": 418.5,
+   "sl_price": 412.05,
+   "target_price": 431.4,
+   "rr": 2.0,
+   "wick_pct": 72,
+   "vol_multiple": 1.7,
+   "rsi": 36,
+   "rsi_pass": false,
+   "primary_range": 12.9,
+   "primary_date": "2026-12-22",
+   "alert_date": "2026-12-23",
+   "score": 27.1
   },
   {
    "kind": "bb",
