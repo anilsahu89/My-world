@@ -476,11 +476,11 @@
    "booked": 0.0,
    "avg_count": 0,
    "trail": false,
-   "sessions": 4,
+   "sessions": 5,
    "exit": null,
    "reason": null,
    "pnl": null,
-   "mark": 1247.5999755859375,
+   "mark": 1231.800048828125,
    "note": "BB squeeze rank 2% blast on d bars"
   },
   {
@@ -498,11 +498,11 @@
    "booked": 0.0,
    "avg_count": 0,
    "trail": false,
-   "sessions": 4,
+   "sessions": 5,
    "exit": null,
    "reason": null,
    "pnl": null,
-   "mark": 541.1500244140625,
+   "mark": 532.2000122070312,
    "note": "BB squeeze rank 11% blast on d bars"
   },
   {
@@ -520,11 +520,11 @@
    "booked": 0.0,
    "avg_count": 0,
    "trail": false,
-   "sessions": 3,
+   "sessions": 4,
    "exit": null,
    "reason": null,
    "pnl": null,
-   "mark": 1582.0999755859375,
+   "mark": 1563.699951171875,
    "note": "BB squeeze rank 12% blast on d bars"
   },
   {
@@ -564,11 +564,11 @@
    "booked": 0.0,
    "avg_count": 0,
    "trail": false,
-   "sessions": 2,
+   "sessions": 3,
    "exit": null,
    "reason": null,
    "pnl": null,
-   "mark": 2670.89990234375,
+   "mark": 2620.0,
    "note": "RSI9 73 V-turn above rising SMA20"
   },
   {
@@ -586,11 +586,11 @@
    "booked": 0.0,
    "avg_count": 0,
    "trail": false,
-   "sessions": 2,
+   "sessions": 3,
    "exit": null,
    "reason": null,
    "pnl": null,
-   "mark": 2217.89990234375,
+   "mark": 2250.60009765625,
    "note": "RSI9 75 V-turn above rising SMA20"
   },
   {
@@ -608,11 +608,11 @@
    "booked": 0.0,
    "avg_count": 0,
    "trail": false,
-   "sessions": 1,
+   "sessions": 2,
    "exit": null,
    "reason": null,
    "pnl": null,
-   "mark": 4694.10009765625,
+   "mark": 4543.7998046875,
    "note": "RSI9 63 V-turn above rising SMA20"
   },
   {
@@ -621,23 +621,23 @@
    "symbol": "MANKIND",
    "setup": "QM-BBd",
    "side": "BUY",
-   "status": "PENDING",
+   "status": "OPEN",
    "ref_close": 2840.0,
-   "entry_date": null,
-   "qty": null,
-   "entry": null,
-   "invested": null,
+   "entry_date": "2026-12-24",
+   "qty": 2.0,
+   "entry": 2851.39990234375,
+   "invested": 5702.8,
    "booked": 0.0,
    "avg_count": 0,
    "trail": false,
-   "sessions": 0,
+   "sessions": 1,
    "exit": null,
    "reason": null,
    "pnl": null,
-   "mark": null,
+   "mark": 2810.0,
    "note": "BB squeeze rank 14% blast on d bars"
   }
  ],
- "done_date": "2026-12-23",
+ "done_date": "2026-12-24",
  "circuit_breaker": false
 }
