@@ -1,6 +1,6 @@
 {
   "strategy": "hm-btc-gold",
-  "scanned_at": "2026-12-25 09:06:14 IST",
+  "scanned_at": "2026-12-26 03:06:13 IST",
   "status": "success",
   "signals": 0,
   "open": [
@@ -1195,24 +1195,24 @@
       [
         "BTC",
         "1h",
-        "2026-12-25 02:00",
-        63.4,
-        68.7,
-        65.8,
-        -5.3,
-        -0.22,
+        "2026-12-25 20:00",
+        42.3,
+        56.2,
+        43.5,
+        -13.9,
+        0.04,
         ""
       ],
       [
         "BTC",
         "daily",
-        "2026-12-23 00:00",
-        46.9,
-        36.2,
-        46.4,
-        10.6,
-        1.79,
-        "GAP-ANGLE-BUY-SUB50"
+        "2026-12-24 00:00",
+        55.5,
+        38.4,
+        51.8,
+        17.0,
+        6.36,
+        "GAP-ANGLE-BUY"
       ],
       [
         "BTC",
@@ -1238,5 +1238,5 @@
       ]
     ]
   },
-  "text_report": "HM BTC/GOLD desk \u2014 Fri 25 Dec 2026 09:06\n\nBTC  1h      2026-12-25 02:00  RSI  63.4 red  68.7 green  65.8 gap   -5.3 ang  -0.22  \nBTC  daily   2026-12-23 00:00  RSI  46.9 red  36.2 green  46.4 gap   10.6 ang   1.79  (state, not fresh) \u26a0\nBTC  weekly  2026-12-18 00:00  RSI  20.2 red  42.7 green  20.0 gap  -22.5 ang  -2.25  (state, not fresh)\nGOLD weekly  2026-12-18 00:00  RSI  35.6 red  38.4 green  37.0 gap   -2.8 ang   1.35  \n\n  BTC (daily): fast line touched RSI after separation \u2014 exhaustion warning\n\nOpen paper positions: 1\n  2026-10-09 00:00 GOLD weekly  GAP-ANGLE-SELL          SHORT @ 4216.3 (25,000)"
+  "text_report": "HM BTC/GOLD desk \u2014 Sat 26 Dec 2026 03:06\n\nBTC  1h      2026-12-25 20:00  RSI  42.3 red  56.2 green  43.5 gap  -13.9 ang   0.04  \nBTC  daily   2026-12-24 00:00  RSI  55.5 red  38.4 green  51.8 gap   17.0 ang   6.36  (state, not fresh)\nBTC  weekly  2026-12-18 00:00  RSI  20.2 red  42.7 green  20.0 gap  -22.5 ang  -2.25  (state, not fresh)\nGOLD weekly  2026-12-18 00:00  RSI  35.6 red  38.4 green  37.0 gap   -2.8 ang   1.35  \n\nOpen paper positions: 1\n  2026-10-09 00:00 GOLD weekly  GAP-ANGLE-SELL          SHORT @ 4216.3 (25,000)"
 }
