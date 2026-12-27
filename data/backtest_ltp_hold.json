@@ -12,7 +12,7 @@
   ],
   "lot": 65,
   "lots": 1,
-  "generated": "2026-12-27T15:42:24"
+  "generated": "2026-12-27T15:49:54"
  },
  "variants": {
   "4": {
@@ -30,7 +30,7 @@
     "win_rate_net_est": 55.6,
     "profit_factor_net_est": 3.4,
     "hold": "4",
-    "avg_net": 5513.0,
+    "avg_net": 3506.0,
     "avg_points": 47.4,
     "avg_sessions": 3.3,
     "exit_reasons": {
@@ -518,7 +518,7 @@
     "win_rate_net_est": 66.7,
     "profit_factor_net_est": 2.89,
     "hold": "7",
-    "avg_net": 6622.0,
+    "avg_net": 4377.0,
     "avg_points": 59.7,
     "avg_sessions": 4.3,
     "exit_reasons": {
@@ -802,7 +802,7 @@
     "win_rate_net_est": 58.8,
     "profit_factor_net_est": 4.39,
     "hold": "8",
-    "avg_net": 7600.0,
+    "avg_net": 5572.0,
     "avg_points": 69.3,
     "avg_sessions": 4.6,
     "exit_reasons": {
@@ -1120,7 +1120,7 @@
     "win_rate_net_est": 73.7,
     "profit_factor_net_est": 5.07,
     "hold": "w",
-    "avg_net": 7401.0,
+    "avg_net": 5393.0,
     "avg_points": 70.9,
     "avg_sessions": 4.4,
     "exit_reasons": {

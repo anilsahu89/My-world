@@ -2,12 +2,12 @@
 
 Window 2026-09-15 → 2026-12-27 · 69 sessions with data (5 missing) · 1 lot = 65 qty · net of estimated costs
 
-| Hold (sessions; w = live 6-8 window) | Trades | Win % | Gross ₹ | Costs ₹ | **Net ₹** | Net/trade ₹ | PF | Worst ₹ | Max DD ₹ | Avg pts | Exits |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| 4 | 27 | 77.8 | 148,844 | 54,180 | **148,844** | 5,513 | 9.3 | -8,600 | -8,600 | 47.4 | {'TIME': 15, 'MOMENTUM': 4, 'TARGET': 8} |
-| 7 | 15 | 80.0 | 99,323 | 33,672 | **99,323** | 6,622 | 6.03 | -7,927 | -10,137 | 59.7 | {'TIME': 6, 'TARGET': 7, 'MOMENTUM': 2} |
-| 8 | 17 | 82.4 | 129,197 | 34,478 | **129,197** | 7,600 | 9.12 | -7,520 | -9,633 | 69.3 | {'TIME': 6, 'MOMENTUM': 3, 'TARGET': 8} |
-| 6-8 window | 19 | 89.5 | 140,618 | 38,148 | **140,618** | 7,401 | 11.6 | -7,520 | -7,520 | 70.9 | {'TIME': 4, 'TIME_EXPIRY': 4, 'MOMENTUM': 3, 'TARGET': 8} |
+| Hold (sessions; w = live 6-8 window) | Trades | Win % | Gross ₹ | Est. costs ₹ | **Net of est. costs ₹** | Net/trade ₹ | PF gross | PF net | Worst (gross) ₹ | Max DD (gross) ₹ | Avg lots | Avg pts | Exits |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 4 | 27 | 77.8 | 148,844 | 54,180 | **94,663** | 3,506 | 9.3 | 3.4 | -8,600 | -8,600 | 1.81 | 47.4 | {'TIME': 15, 'MOMENTUM': 4, 'TARGET': 8} |
+| 7 | 15 | 80.0 | 99,323 | 33,672 | **65,651** | 4,377 | 6.03 | 2.89 | -7,927 | -10,137 | 1.93 | 59.7 | {'TIME': 6, 'TARGET': 7, 'MOMENTUM': 2} |
+| 8 | 17 | 82.4 | 129,197 | 34,478 | **94,720** | 5,572 | 9.12 | 4.39 | -7,520 | -9,633 | 1.71 | 69.3 | {'TIME': 6, 'MOMENTUM': 3, 'TARGET': 8} |
+| 6-8 window | 19 | 89.5 | 140,618 | 38,148 | **102,470** | 5,393 | 11.6 | 5.07 | -7,520 | -7,520 | 1.74 | 70.9 | {'TIME': 4, 'TIME_EXPIRY': 4, 'MOMENTUM': 3, 'TARGET': 8} |
 
 Per-variant trades are in data/backtest_ltp_hold.json.
 
