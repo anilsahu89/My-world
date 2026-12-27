@@ -1,5 +1,5 @@
 {
- "updated_at": "28 Dec 2026 04:28:52 IST",
+ "updated_at": "28 Dec 2026 04:29:31 IST",
  "desk": "NIFTY Scalp Monitor",
  "rule": "First-3 Morning Drive + VWAP Station Bounce (15-min, index ATM options, paper \u00b7 premium = delta approx 0.5 \u00d7 65 \u00d7 2 lots) \u00b7 entry 09:50-14:15 \u00b7 +70pt-class targets (1.5R / 2R) \u00b7 tactical VWAP exit \u00b7 re-entry + once-daily reversal \u00b7 square-off 15:20 \u00b7 2-loss day stop",
  "decisions": [],
@@ -22,7 +22,7 @@
    "qty_btc": 0.022495,
    "notional_inr": 100000.0,
    "status": "OPEN",
-   "opened": "2026-12-28 04:28:52.218864+05:30"
+   "opened": "2026-12-28 04:29:30.575933+05:30"
   },
   "decisions": [
    {
@@ -221,7 +221,7 @@
     "detail": "CHANDELIER @ 49736 -> -1.02% (\u20b9-1,024)"
    },
    {
-    "time": "28 Dec 04:28",
+    "time": "28 Dec 04:29",
     "decision": "ENTRY",
     "detail": "SHORT @ 49394 (notional \u20b91L \u2248 0.022495 BTC)"
    }
