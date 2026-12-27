@@ -418,25 +418,11 @@ def _mark(tr, opts, day):
 
 
 def choose_lots(trades, month_net, discount, far_price, credit):
-    """v2.2 sizing. Base 1 lot; +1 if the discount is >= 10%; +1 if the hedged
-    short earns a real net credit. Back to 1 lot after a stop / two losses in a
-    row / a losing month. Then clipped by a risk budget and an outlay cap.
-    Returns (lots, reasons)."""
-    closed = [t for t in trades if t.get("status") == "CLOSED" and t.get("rules") == "v2"]
-    last = closed[-2:]
-    healthy = month_net >= 0 and not (
-        (last and last[-1].get("exit_reason") == "STOP")
-        or (len(last) == 2 and all((t.get("pnl") or 0) <= 0 for t in last)))
-    lots, why = 1, ["base 1"]
-    if not healthy:
-        return 1, ["1 lot: throttled (losing month, stop or 2 losses in a row)"]
-    if discount >= SIZE_DISCOUNT_MIN:
-        lots += 1
-        why.append(f"+1 discount {discount:.0%} >= {SIZE_DISCOUNT_MIN:.0%}")
-    if credit is not None and credit >= SIZE_CREDIT_MIN:
-        lots += 1
-        why.append(f"+1 hedged credit {credit:.0f} pts >= {SIZE_CREDIT_MIN:.0f}")
-    lots = min(lots, MAX_LOTS)
+    """v2.3 sizing (27 Dec 2026, owner): take MAX_LOTS (3) on every entry whenever
+    the capital allocation allows it - stop-risk <= RISK_PER_TRADE of CAPITAL and
+    far-leg outlay <= MAX_OUTLAY of CAPITAL - otherwise step down. The monthly
+    loss limit still blocks new entries. Returns (lots, reasons)."""
+    lots, why = MAX_LOTS, [f"{MAX_LOTS} lots (owner rule)"]
     while lots > 1 and lots * LOT_SIZE * HARD_STOP_PTS > RISK_PER_TRADE * CAPITAL:
         lots -= 1
         why.append("-1 risk budget")
@@ -791,7 +777,7 @@ def snapshot(state, board, spot, iv, wk_spot, wk20, bias, blocked, bhav_date):
                      "S4 regime switch (7 Nov replay): when the NIFTY spot 3-day return "
                      "> +1.5% (trending rally) the desk enters the FAR LEG ONLY — the "
                      "Nov 2-6 -75k came from call calendars re-entered daily into a rally. "
-                     "v2.2 sizing: 1-3 lots of 65 on Rs 5L (base 1; +1 discount >= 10%; +1 hedged credit >= 40 pts; back to 1 after a stop/2 losses/losing month; stop-risk <= 3% of capital). v1 history: 3 x 75. P&L as recorded; estimated costs shown separately."),
+                     "v2.3 sizing: 3 lots of 65 on every entry while the Rs 5L allocation allows (stop-risk <= 3% of capital, far-leg outlay <= 40%); steps down if a cap binds. v1 history: 3 x 75. P&L as recorded; estimated costs shown separately."),
             "exits": (f"target +{TARGET_PTS:.0f} pts · hold {TIME_STOP_MIN}-{TIME_STOP_DAYS} sessions (exit at first short-roll day from session {TIME_STOP_MIN}) · "
                       f"momentum exit on close through the short strike +/-{MOMENTUM_BUFFER:.0f} pt buffer · "
                       "expired shorts rolled to the next weekly (keep selling)"),

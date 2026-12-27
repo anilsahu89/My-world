@@ -629,7 +629,7 @@ main h3 .collapse-btn {
       "BUY the discounted far expiry (≤5% OTM) + SELL the nearest weekly (premium ≥ ₹40) hedged with a +200-pt wing · " +
       "+70-pt target · 6–8 session hold (from session 6 exit at the first short-roll day, max 8, never held into an expiry) · close-through-short = cost exit · −70-pt hard stop · shorts rolled the session before expiry · max 10/month · " +
       "<strong>S4 regime switch:</strong> 3-day NIFTY return &gt; +1.5% ⇒ FAR-ONLY entry (no short leg) · " +
-      "<strong>v2 rules from 15 Dec:</strong> 65-qty lot, 1–3 lots by rule (₹5L capital), monthly loss limit · all trades ever taken are shown (none deleted)";
+      "<strong>v2 rules from 15 Dec:</strong> 65-qty lot, 3 lots while ₹5L capital allows, monthly loss limit · all trades ever taken are shown (none deleted)";
     el.classList.remove("flash");
     var op = d.open || [];
     set("ltpOpen", op.length ? (op[0].side.toUpperCase() + " · " +
@@ -706,7 +706,7 @@ main h3 .collapse-btn {
       " → est. net " + inr(s.realized_net_est) + " · profit factor " + (s.profit_factor != null ? s.profit_factor : "—") +
       " · worst trade " + inr(s.worst) + " · max drawdown " + inr(s.max_drawdown) +
       " &nbsp;|&nbsp; v1 rules (3×75): " + (v1.closed || 0) + " trades, " + (v1.win_rate || 0) + "% WR, " + inr(v1.realized) +
-      " &nbsp;|&nbsp; v2 rules (1–3×65, hedged, 6–8 session hold): " + (v2.closed || 0) + " trades, " + (v2.win_rate || 0) + "% WR, " + inr(v2.realized) +
+      " &nbsp;|&nbsp; v2 rules (3×65, hedged, 6–8 session hold): " + (v2.closed || 0) + " trades, " + (v2.win_rate || 0) + "% WR, " + inr(v2.realized) +
       (v2.closed ? "" : " — new trades start here") +
       ((d.ledger_gaps || []).length ? " &nbsp;|&nbsp; ⚠️ missing trade ids " + esc(d.ledger_gaps.join(", ")) : ""));
     if (!cl.length) {
