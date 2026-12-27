@@ -45,13 +45,15 @@ def trading_days(start: date, end: date):
         d += timedelta(days=1)
 
 
-def run_variant(ltp, days, chains, hold, tmp: Path):
+def run_variant(ltp, days, chains, hold, tmp: Path, max_lots=None):
+    if max_lots is not None:           # sizing cap: 1 = flat 1 lot, 3 = live v2.2 sizing
+        ltp.MAX_LOTS = int(max_lots)
     if hold == "w":                    # the live v2.1 rule: 6-8 session window
         ltp.TIME_STOP_MIN, ltp.TIME_STOP_DAYS = 6, 8
     else:                              # flat N-session time-stop (window guard off)
         ltp.TIME_STOP_MIN, ltp.TIME_STOP_DAYS = 10 ** 6, int(hold)
-    ltp.STATE_FILE = tmp / f"state_{hold}.json"
-    ltp.SNAPSHOT_FILE = tmp / f"snap_{hold}.json"
+    ltp.STATE_FILE = tmp / f"state_{hold}_{max_lots}.json"
+    ltp.SNAPSHOT_FILE = tmp / f"snap_{hold}_{max_lots}.json"
     for f in (ltp.STATE_FILE, ltp.SNAPSHOT_FILE):
         if f.exists():
             f.unlink()
@@ -79,7 +81,7 @@ def describe(ltp, state, hold):
             "reason": t["exit_reason"], "sessions_held": t.get("days_seen"),
             "far": f'{t["far"]["expiry"]} {t["far"]["strike"]:.0f}',
             "discount": round(t.get("discount_at_entry", 0), 3),
-            "rolls": max(0, len(t["shorts"]) - 1),
+            "rolls": max(0, len(t["shorts"]) - 1), "lots": t.get("lots", 1),
             "points": t.get("points"), "gross": t["pnl"],
             "costs": ltp.est_costs(t), "net": ltp.net_pnl(t)})
     opens = [t for t in trades if t["status"] == "OPEN"]
@@ -107,7 +109,7 @@ def write_report(res, meta):
          "|---|---|---|---|---|---|---|---|---|---|---|---|"]
     for h, r in res.items():
         s = r["summary"]
-        label = "6-8 window" if h == "w" else h
+        label = h.replace("w", "6-8 window") if str(h).startswith("w") else h
         L.append(f"| {label} | {s['closed']} | {s['win_rate']} | {s['realized_gross']:,.0f} | {s['costs']:,.0f} | "
                  f"**{s['realized']:,.0f}** | {s['avg_net']:,.0f} | {s['profit_factor']} | {s['worst']:,.0f} | "
                  f"{s['max_drawdown']:,.0f} | {s['avg_points']} | {s['exit_reasons']} |")
@@ -124,6 +126,7 @@ def main(argv=None, ltp=None, chain_fn=None):
     ap.add_argument("--start", default="2026-09-15")
     ap.add_argument("--end", default=date.today().isoformat())
     ap.add_argument("--holds", default="4,7,8,w")
+    ap.add_argument("--maxlots", default="", help="e.g. 1,3 -> compare flat 1 lot vs sizing up to 3")
     a = ap.parse_args(argv)
     ltp = ltp or load_engine()
     start, end = date.fromisoformat(a.start), date.fromisoformat(a.end)
@@ -147,11 +150,16 @@ def main(argv=None, ltp=None, chain_fn=None):
         return 2
     tmp = Path(tempfile.mkdtemp())
     res = {}
-    for h in [x.strip() for x in a.holds.split(",")]:
-        st = run_variant(ltp, days, chains, h, tmp)
-        res[h] = describe(ltp, st, h)
-        s = res[h]["summary"]
-        print(f"hold {h}: trades {s['closed']} win {s['win_rate']}% net {s['realized']:,.0f} PF {s['profit_factor']}", flush=True)
+    mls = [x.strip() for x in a.maxlots.split(",") if x.strip()] or [None]
+    combos = [(h.strip(), ml) for h in a.holds.split(",") for ml in mls]
+    for h, ml in combos:
+        key = h if ml is None else f"{h}@{ml}lot"
+        st = run_variant(ltp, days, chains, h, tmp, ml)
+        res[key] = describe(ltp, st, h)
+        s = res[key]["summary"]
+        rows_ = res[key]["trades"]
+        s["avg_lots"] = round(sum(r["lots"] for r in rows_) / len(rows_), 2) if rows_ else 0
+        print(f"hold {key}: trades {s['closed']} win {s['win_rate']}% net {s['realized']:,.0f} PF {s['profit_factor']}", flush=True)
     meta = {"start": a.start, "end": a.end, "days_with_data": len(chains), "missing": missing,
             "lot": ltp.LOT_SIZE, "lots": ltp.LOTS, "generated": datetime.now().isoformat(timespec="seconds")}
     OUT_JSON.write_text(json.dumps({"meta": meta, "variants": {str(k): v for k, v in res.items()}}, indent=1) + "\n")

@@ -99,13 +99,21 @@ FAR_MONEYNESS_MAX = 1.05  # far strike within 5% of spot (replay: every
                           # long leg cannot hedge the shorts through a gap)
 MAX_TRADES_MONTH = 10
 LOT_SIZE = 65             # NSE Nifty lot since 30 Dec 2025 (was 75)
-LOTS = 1                  # v2: 1 lot until the book has 50+ trades (v1 was 3 x 75 = 225)
+# ---- position sizing (v2.2, 27 Dec 2026): capital Rs 5 lakh -> 1 to 3 lots ----
+CAPITAL = 500000.0        # paper capital allocated to this desk
+MAX_LOTS = 3              # hard ceiling
+RISK_PER_TRADE = 0.03     # nominal stop-out loss per trade <= 3% of capital (Rs 15,000)
+MAX_OUTLAY = 0.40         # far-leg premium outlay <= 40% of capital
+SIZE_DISCOUNT_MIN = 0.10  # +1 lot when the far option's discount is >= 10%
+SIZE_CREDIT_MIN = 40.0    # +1 lot when the hedged short earns >= 40 pts net credit
+SLIP_PER_EXTRA_LOT = 1.5  # ASSUMPTION: extra far-leg slippage (pts/order) per extra lot
+LOTS = 1                  # base size (and the size used after a loss / in drawdown)
 QTY = LOT_SIZE * LOTS
 WING_WIDTH = 200.0        # v2: long wing this many pts beyond the short, same expiry
 MIN_SHORT_PREMIUM = 40.0  # v2: Rs - below this the short earns nothing for its gap risk
 MIN_NET_CREDIT = 25.0     # v2: short minus wing, pts
 MIN_SHORT_DTE = 2         # v2: never sell a weekly that expires tomorrow/today
-MONTH_LOSS_LIMIT = -12000.0   # v2: realized NET Rs in a calendar month -> no new entries
+MONTH_LOSS_LIMIT = -0.025 * 500000.0   # -Rs 12,500 (2.5% of capital): realized NET Rs in a month -> no new entries
 # cost model (paper P&L is reported net of these)
 BROKERAGE = 20.0          # per executed order
 EXCH_FEE = 0.0003553      # NSE options turnover charge on premium
@@ -409,6 +417,35 @@ def _mark(tr, opts, day):
                 s["mark"] = opts[k2]["close"]
 
 
+def choose_lots(trades, month_net, discount, far_price, credit):
+    """v2.2 sizing. Base 1 lot; +1 if the discount is >= 10%; +1 if the hedged
+    short earns a real net credit. Back to 1 lot after a stop / two losses in a
+    row / a losing month. Then clipped by a risk budget and an outlay cap.
+    Returns (lots, reasons)."""
+    closed = [t for t in trades if t.get("status") == "CLOSED" and t.get("rules") == "v2"]
+    last = closed[-2:]
+    healthy = month_net >= 0 and not (
+        (last and last[-1].get("exit_reason") == "STOP")
+        or (len(last) == 2 and all((t.get("pnl") or 0) <= 0 for t in last)))
+    lots, why = 1, ["base 1"]
+    if not healthy:
+        return 1, ["1 lot: throttled (losing month, stop or 2 losses in a row)"]
+    if discount >= SIZE_DISCOUNT_MIN:
+        lots += 1
+        why.append(f"+1 discount {discount:.0%} >= {SIZE_DISCOUNT_MIN:.0%}")
+    if credit is not None and credit >= SIZE_CREDIT_MIN:
+        lots += 1
+        why.append(f"+1 hedged credit {credit:.0f} pts >= {SIZE_CREDIT_MIN:.0f}")
+    lots = min(lots, MAX_LOTS)
+    while lots > 1 and lots * LOT_SIZE * HARD_STOP_PTS > RISK_PER_TRADE * CAPITAL:
+        lots -= 1
+        why.append("-1 risk budget")
+    while lots > 1 and lots * LOT_SIZE * far_price > MAX_OUTLAY * CAPITAL:
+        lots -= 1
+        why.append("-1 outlay cap")
+    return lots, why
+
+
 def _leg_cost(entry, exit_, qty, long_leg, slip):
     """Estimated frictions for one closed leg (entry + exit orders)."""
     if exit_ is None:
@@ -426,7 +463,9 @@ def est_costs(tr) -> float:
     """Brokerage + exchange + STT + GST + stamp + slippage for a closed trade.
     Estimated the same way for v1 and v2 trades so the book is comparable."""
     far = tr["far"]
-    c = _leg_cost(far["entry"], far.get("exit"), far["qty"], True, SLIP_FAR)
+    lots = tr.get("lots", 1) if tr.get("rules") == "v2" else 1
+    c = _leg_cost(far["entry"], far.get("exit"), far["qty"], True,
+                  SLIP_FAR + SLIP_PER_EXTRA_LOT * (lots - 1))
     for s in tr["shorts"]:
         c += _leg_cost(s["entry"], s.get("exit"), s["qty"], False, SLIP_NEAR)
     for w in tr.get("wings", []):
@@ -662,19 +701,24 @@ def run_day() -> dict:
                     blocked.append(f"no hedged weekly short with premium >= Rs "
                                    f"{MIN_SHORT_PREMIUM:.0f} and net credit >= {MIN_NET_CREDIT:.0f}")
                 else:
+                    credit = (leg[2] - leg[4]) if leg else None
+                    lots, why = choose_lots(trades, month_net, best["discount"],
+                                            best["price"], credit)
+                    qty_e = LOT_SIZE * lots
                     tr = dict(
                         id=state.get("next_id", 1), side=want,
                         entry_date=bhav_date, days_seen=1, status="OPEN",
                         spot_entry=spot, iv_near_entry=round(iv, 3),
                         discount_at_entry=best["discount"],
                         structure=structure, rules="v2", lot_size=LOT_SIZE,
+                        lots=lots, sizing=why, capital=CAPITAL,
                         far=dict(expiry=best["expiry"], strike=best["strike"],
-                                 qty=QTY, entry=best["price"], mark=best["price"],
+                                 qty=qty_e, entry=best["price"], mark=best["price"],
                                  exit=None, exit_date=None),
-                        shorts=([dict(expiry=leg[0], strike=leg[1], qty=QTY * SHORT_MULT,
+                        shorts=([dict(expiry=leg[0], strike=leg[1], qty=qty_e * SHORT_MULT,
                                       entry=leg[2], mark=leg[2], exit=None,
                                       exit_date=None)] if leg else []),
-                        wings=([dict(expiry=leg[0], strike=leg[3], qty=QTY,
+                        wings=([dict(expiry=leg[0], strike=leg[3], qty=qty_e,
                                      entry=leg[4], mark=leg[4], exit=None,
                                      exit_date=None)] if leg else []),
                         pnl=None, points=None, exit_reason=None)
@@ -747,7 +791,7 @@ def snapshot(state, board, spot, iv, wk_spot, wk20, bias, blocked, bhav_date):
                      "S4 regime switch (7 Nov replay): when the NIFTY spot 3-day return "
                      "> +1.5% (trending rally) the desk enters the FAR LEG ONLY — the "
                      "Nov 2-6 -75k came from call calendars re-entered daily into a rally. "
-                     "v2: 1 lot of 65 (v1 history: 3 x 75). P&L as recorded; estimated costs shown separately."),
+                     "v2.2 sizing: 1-3 lots of 65 on Rs 5L (base 1; +1 discount >= 10%; +1 hedged credit >= 40 pts; back to 1 after a stop/2 losses/losing month; stop-risk <= 3% of capital). v1 history: 3 x 75. P&L as recorded; estimated costs shown separately."),
             "exits": (f"target +{TARGET_PTS:.0f} pts · hold {TIME_STOP_MIN}-{TIME_STOP_DAYS} sessions (exit at first short-roll day from session {TIME_STOP_MIN}) · "
                       f"momentum exit on close through the short strike +/-{MOMENTUM_BUFFER:.0f} pt buffer · "
                       "expired shorts rolled to the next weekly (keep selling)"),
@@ -767,7 +811,8 @@ def snapshot(state, board, spot, iv, wk_spot, wk20, bias, blocked, bhav_date):
                   "days": t["days_seen"], "points": round(_trade_points(t), 1),
                   "structure": t.get("structure", "calendar"),
                   "far": t["far"], "shorts": t["shorts"],
-                  "wings": t.get("wings", []), "rules": t.get("rules", "v1")}
+                  "wings": t.get("wings", []), "rules": t.get("rules", "v1"),
+                  "lots": t.get("lots"), "sizing": t.get("sizing")}
                  for t in opens],
         "trades": [{"id": t["id"], "side": t["side"], "entry": t["entry_date"],
                     "exit": t.get("exit_date"), "reason": t.get("exit_reason"),
@@ -776,7 +821,7 @@ def snapshot(state, board, spot, iv, wk_spot, wk20, bias, blocked, bhav_date):
                     "pnl_net_est": net_pnl(t) if t["status"] == "CLOSED" else None,
                     "costs": est_costs(t) if t["status"] == "CLOSED" else None,
                     "rules": t.get("rules", "v1"),
-                    "qty": t["far"]["qty"],
+                    "qty": t["far"]["qty"], "lots": t.get("lots"),
                     "structure": t.get("structure", "calendar"),
                     "discount_at_entry": t.get("discount_at_entry")}
                    for t in trades[-40:] if t.get("headline", True)],
