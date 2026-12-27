@@ -94,7 +94,7 @@ def describe(ltp, state, hold):
     reasons = {}
     for r in rows:
         reasons[r["reason"]] = reasons.get(r["reason"], 0) + 1
-    s.update(hold=hold, avg_net=round(s["realized"] / len(rows), 0) if rows else 0,
+    s.update(hold=hold, avg_net=round(s["realized_net_est"] / len(rows), 0) if rows else 0,
              avg_points=round(sum(r["points"] for r in rows) / len(rows), 1) if rows else 0,
              avg_sessions=round(sum(r["sessions_held"] or 0 for r in rows) / len(rows), 1) if rows else 0,
              exit_reasons=reasons)
@@ -105,14 +105,15 @@ def write_report(res, meta):
     L = ["# LTP v2 hold-length backtest", "",
          f"Window {meta['start']} → {meta['end']} · {meta['days_with_data']} sessions with data "
          f"({len(meta['missing'])} missing) · 1 lot = 65 qty · net of estimated costs", "",
-         "| Hold (sessions; w = live 6-8 window) | Trades | Win % | Gross ₹ | Costs ₹ | **Net ₹** | Net/trade ₹ | PF | Worst ₹ | Max DD ₹ | Avg pts | Exits |",
-         "|---|---|---|---|---|---|---|---|---|---|---|---|"]
+         "| Hold (sessions; w = live 6-8 window) | Trades | Win % | Gross ₹ | Est. costs ₹ | **Net of est. costs ₹** | Net/trade ₹ | PF gross | PF net | Worst (gross) ₹ | Max DD (gross) ₹ | Avg lots | Avg pts | Exits |",
+         "|---|---|---|---|---|---|---|---|---|---|---|---|---|---|"]
     for h, r in res.items():
         s = r["summary"]
         label = h.replace("w", "6-8 window") if str(h).startswith("w") else h
         L.append(f"| {label} | {s['closed']} | {s['win_rate']} | {s['realized_gross']:,.0f} | {s['costs']:,.0f} | "
-                 f"**{s['realized']:,.0f}** | {s['avg_net']:,.0f} | {s['profit_factor']} | {s['worst']:,.0f} | "
-                 f"{s['max_drawdown']:,.0f} | {s['avg_points']} | {s['exit_reasons']} |")
+                 f"**{s['realized_net_est']:,.0f}** | {s['avg_net']:,.0f} | {s['profit_factor']} | "
+                 f"{s['profit_factor_net_est']} | {s['worst']:,.0f} | "
+                 f"{s['max_drawdown']:,.0f} | {s.get('avg_lots', 1)} | {s['avg_points']} | {s['exit_reasons']} |")
     L += ["", "Per-variant trades are in data/backtest_ltp_hold.json.", "",
           "Caveats: end-of-day prices only; slippage/costs are the engine's assumptions; "
           "small sample; 'w' is the live v2.1 rule (exit at the first short-roll day from session 6, never later than session 8).", ""]
@@ -159,7 +160,7 @@ def main(argv=None, ltp=None, chain_fn=None):
         s = res[key]["summary"]
         rows_ = res[key]["trades"]
         s["avg_lots"] = round(sum(r["lots"] for r in rows_) / len(rows_), 2) if rows_ else 0
-        print(f"hold {key}: trades {s['closed']} win {s['win_rate']}% net {s['realized']:,.0f} PF {s['profit_factor']}", flush=True)
+        print(f"hold {key}: trades {s['closed']} win {s['win_rate']}% gross {s['realized']:,.0f} net_est {s['realized_net_est']:,.0f} PF {s['profit_factor']}", flush=True)
     meta = {"start": a.start, "end": a.end, "days_with_data": len(chains), "missing": missing,
             "lot": ltp.LOT_SIZE, "lots": ltp.LOTS, "generated": datetime.now().isoformat(timespec="seconds")}
     OUT_JSON.write_text(json.dumps({"meta": meta, "variants": {str(k): v for k, v in res.items()}}, indent=1) + "\n")

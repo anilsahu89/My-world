@@ -50,6 +50,6 @@ jobs:
           git add data/backtest_ltp_hold.json data/backtest_ltp_hold.md
           git commit -m "backtest: LTP v2 hold-length results" || exit 0
           for i in 1 2 3 4 5; do
-            git pull --rebase origin main && git push origin main && break
+            git pull --rebase -X theirs origin main && git push origin main && break
             sleep 6
           done
