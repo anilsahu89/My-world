@@ -1,9 +1,9 @@
 {
- "fetched_at": "2026-12-25 23:20:47",
- "latest_date": "2026-12-24",
+ "fetched_at": "2026-12-28 17:23:48",
+ "latest_date": "2026-12-28",
  "universe_count": 197,
  "shorts_count": 0,
- "longs_count": 8,
+ "longs_count": 6,
  "shorts": [],
  "longs": [
   {
@@ -60,23 +60,6 @@
   {
    "kind": "bb",
    "type": "LONG",
-   "symbol": "SUPREMEIND",
-   "entry_price": 2940.8,
-   "sl_price": 2912.0,
-   "target_price": 2998.4,
-   "rr": 2.0,
-   "wick_pct": 54,
-   "vol_multiple": 4.5,
-   "rsi": 28,
-   "rsi_pass": false,
-   "primary_range": 57.6,
-   "primary_date": "2026-12-16",
-   "alert_date": "2026-12-17",
-   "score": 31.7
-  },
-  {
-   "kind": "bb",
-   "type": "LONG",
    "symbol": "SAIL",
    "entry_price": 157.17,
    "sl_price": 156.07,
@@ -124,23 +107,6 @@
    "primary_date": "2026-12-21",
    "alert_date": "2026-12-22",
    "score": 26.8
-  },
-  {
-   "kind": "bb",
-   "type": "LONG",
-   "symbol": "RELIANCE",
-   "entry_price": 1244.0,
-   "sl_price": 1226.25,
-   "target_price": 1279.5,
-   "rr": 2.0,
-   "wick_pct": 69,
-   "vol_multiple": 1.6,
-   "rsi": 10,
-   "rsi_pass": false,
-   "primary_range": 35.5,
-   "primary_date": "2026-12-16",
-   "alert_date": "2026-12-17",
-   "score": 26.7
   }
  ]
 }
