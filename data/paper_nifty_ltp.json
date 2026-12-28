@@ -1,26 +1,190 @@
 {
- "updated_at": "24 Dec 2026 20:02 IST",
- "bhav_date": "2026-12-24",
+ "updated_at": "28 Dec 2026 19:31 IST",
+ "bhav_date": "2026-12-28",
  "desk": "NIFTY Long-Term Premium",
  "status": "RUNNING",
  "strategy": {
-  "rule": "NK sir (video SMky9fADQZw): BUY the discounted far-expiry NIFTY option (fair value from near-month IV), SELL nearer-weekly premium against it \u2014 buyer at discount + seller at price. Discounted CALL -> 1:2 ratio (profits if market falls OR rises; only fast momentum hurts). Discounted PUT -> spread. Shorts 1:1 and (v2, 15 Dec) HEDGED with a +200-pt long wing, premium >= Rs40, never carried into expiry day. S4 regime switch (7 Nov replay): when the NIFTY spot 3-day return > +1.5% (trending rally) the desk enters the FAR LEG ONLY \u2014 the Nov 2-6 -75k came from call calendars re-entered daily into a rally. v2: 1 lot of 65 (v1 history: 3 x 75). P&L as recorded; estimated costs shown separately.",
+  "rule": "NK sir (video SMky9fADQZw): BUY the discounted far-expiry NIFTY option (fair value from near-month IV), SELL nearer-weekly premium against it \u2014 buyer at discount + seller at price. Discounted CALL -> 1:2 ratio (profits if market falls OR rises; only fast momentum hurts). Discounted PUT -> spread. Shorts 1:1 and (v2, 15 Dec) HEDGED with a +200-pt long wing, premium >= Rs40, never carried into expiry day. S4 regime switch (7 Nov replay): when the NIFTY spot 3-day return > +1.5% (trending rally) the desk enters the FAR LEG ONLY \u2014 the Nov 2-6 -75k came from call calendars re-entered daily into a rally. v2.3 sizing: 3 lots of 65 on every entry while the Rs 5L allocation allows (stop-risk <= 3% of capital, far-leg outlay <= 40%); steps down if a cap binds. v1 history: 3 x 75. P&L as recorded; estimated costs shown separately.",
   "exits": "target +70 pts \u00b7 hold 6-8 sessions (exit at first short-roll day from session 6) \u00b7 momentum exit on close through the short strike +/-25 pt buffer \u00b7 expired shorts rolled to the next weekly (keep selling)",
-  "caps": "max 10 trades/month \u00b7 1 open structure \u00b7 signal: discount >= 5% \u00b7 month net-loss limit Rs 12,000",
+  "caps": "max 10 trades/month \u00b7 1 open structure \u00b7 signal: discount >= 5% \u00b7 month net-loss limit Rs 12,500",
   "cadence": "EOD bhavcopy marks (intraday fills approximated by closes)",
   "source": "NK Stock Talk session 2026-10-03; rules doc NK_NIFTY_PREMIUM_RULES.md"
  },
  "levels": {
-  "spot": 25305.2,
-  "weekly_20sma": 24226.5,
-  "near_iv": 0.095,
+  "spot": 25368.8,
+  "weekly_20sma": 24277.7,
+  "near_iv": 0.138,
   "bias": "above 20W-SMA (call side)"
  },
- "board": [],
- "blocked": [
-  "no discount >= 5% (best 0% of 0 scanned)"
+ "board": [
+  {
+   "expiry": "2027-02-23",
+   "strike": 26600.0,
+   "opt": "CE",
+   "dte": 57,
+   "price": 179.2,
+   "vol": 729,
+   "fair": 205.9,
+   "discount": 0.13,
+   "edge_pts": 26.7,
+   "own_iv": 0.129
+  },
+  {
+   "expiry": "2027-02-23",
+   "strike": 26550.0,
+   "opt": "CE",
+   "dte": 57,
+   "price": 192.75,
+   "vol": 99,
+   "fair": 218.0,
+   "discount": 0.116,
+   "edge_pts": 25.2,
+   "own_iv": 0.13
+  },
+  {
+   "expiry": "2027-02-23",
+   "strike": 26500.0,
+   "opt": "CE",
+   "dte": 57,
+   "price": 205.8,
+   "vol": 7082,
+   "fair": 230.6,
+   "discount": 0.108,
+   "edge_pts": 24.8,
+   "own_iv": 0.13
+  },
+  {
+   "expiry": "2027-02-23",
+   "strike": 26450.0,
+   "opt": "CE",
+   "dte": 57,
+   "price": 217.6,
+   "vol": 27,
+   "fair": 243.8,
+   "discount": 0.107,
+   "edge_pts": 26.2,
+   "own_iv": 0.13
+  },
+  {
+   "expiry": "2027-02-23",
+   "strike": 26400.0,
+   "opt": "CE",
+   "dte": 57,
+   "price": 233.4,
+   "vol": 773,
+   "fair": 257.5,
+   "discount": 0.094,
+   "edge_pts": 24.1,
+   "own_iv": 0.131
+  },
+  {
+   "expiry": "2027-02-23",
+   "strike": 26350.0,
+   "opt": "CE",
+   "dte": 57,
+   "price": 248.3,
+   "vol": 40,
+   "fair": 271.8,
+   "discount": 0.086,
+   "edge_pts": 23.5,
+   "own_iv": 0.131
+  },
+  {
+   "expiry": "2027-02-23",
+   "strike": 25950.0,
+   "opt": "PE",
+   "dte": 57,
+   "price": 672.5,
+   "vol": 25,
+   "fair": 727.8,
+   "discount": 0.076,
+   "edge_pts": 55.3,
+   "own_iv": 0.123
+  },
+  {
+   "expiry": "2027-02-23",
+   "strike": 26000.0,
+   "opt": "PE",
+   "dte": 57,
+   "price": 700.05,
+   "vol": 5584,
+   "fair": 757.9,
+   "discount": 0.076,
+   "edge_pts": 57.9,
+   "own_iv": 0.123
+  },
+  {
+   "expiry": "2027-02-23",
+   "strike": 26300.0,
+   "opt": "CE",
+   "dte": 57,
+   "price": 264.85,
+   "vol": 646,
+   "fair": 286.7,
+   "discount": 0.076,
+   "edge_pts": 21.8,
+   "own_iv": 0.132
+  },
+  {
+   "expiry": "2027-02-23",
+   "strike": 25800.0,
+   "opt": "PE",
+   "dte": 57,
+   "price": 594.55,
+   "vol": 249,
+   "fair": 641.6,
+   "discount": 0.073,
+   "edge_pts": 47.0,
+   "own_iv": 0.126
+  }
  ],
- "open": [],
+ "blocked": [],
+ "open": [
+  {
+   "id": 21,
+   "side": "call",
+   "entry": "2026-12-28",
+   "days": 1,
+   "points": 0.0,
+   "structure": "calendar",
+   "far": {
+    "expiry": "2027-02-23",
+    "strike": 26600.0,
+    "qty": 195,
+    "entry": 179.2,
+    "mark": 179.2,
+    "exit": null,
+    "exit_date": null
+   },
+   "shorts": [
+    {
+     "expiry": "2027-01-05",
+     "strike": 25650.0,
+     "qty": 195,
+     "entry": 77.1,
+     "mark": 77.1,
+     "exit": null,
+     "exit_date": null
+    }
+   ],
+   "wings": [
+    {
+     "expiry": "2027-01-05",
+     "strike": 25850.0,
+     "qty": 195,
+     "entry": 32.4,
+     "mark": 32.4,
+     "exit": null,
+     "exit_date": null
+    }
+   ],
+   "rules": "v2",
+   "lots": 3,
+   "sizing": [
+    "3 lots (owner rule)"
+   ]
+  }
+ ],
  "trades": [
   {
    "id": 2,
@@ -34,6 +198,7 @@
    "costs": 3062.46,
    "rules": "v1",
    "qty": 225,
+   "lots": null,
    "structure": "calendar",
    "discount_at_entry": 0.099
   },
@@ -49,6 +214,7 @@
    "costs": 2495.85,
    "rules": "v1",
    "qty": 225,
+   "lots": null,
    "structure": "calendar",
    "discount_at_entry": 0.158
   },
@@ -64,6 +230,7 @@
    "costs": 2769.97,
    "rules": "v1",
    "qty": 225,
+   "lots": null,
    "structure": "calendar",
    "discount_at_entry": 0.494
   },
@@ -79,6 +246,7 @@
    "costs": 2553.72,
    "rules": "v1",
    "qty": 225,
+   "lots": null,
    "structure": "calendar",
    "discount_at_entry": 0.125
   },
@@ -94,6 +262,7 @@
    "costs": 2209.93,
    "rules": "v1",
    "qty": 225,
+   "lots": null,
    "structure": "calendar",
    "discount_at_entry": 0.577
   },
@@ -109,6 +278,7 @@
    "costs": 2483.89,
    "rules": "v1",
    "qty": 225,
+   "lots": null,
    "structure": "calendar",
    "discount_at_entry": 0.456
   },
@@ -124,6 +294,7 @@
    "costs": 2448.7,
    "rules": "v1",
    "qty": 225,
+   "lots": null,
    "structure": "calendar",
    "discount_at_entry": 0.152
   },
@@ -139,6 +310,7 @@
    "costs": 2565.19,
    "rules": "v1",
    "qty": 225,
+   "lots": null,
    "structure": "calendar",
    "discount_at_entry": 0.236
   },
@@ -154,6 +326,7 @@
    "costs": 2632.95,
    "rules": "v1",
    "qty": 225,
+   "lots": null,
    "structure": "calendar",
    "discount_at_entry": 0.288
   },
@@ -169,6 +342,7 @@
    "costs": 2525.8,
    "rules": "v1",
    "qty": 225,
+   "lots": null,
    "structure": "calendar",
    "discount_at_entry": 0.289
   },
@@ -184,6 +358,7 @@
    "costs": 2712.72,
    "rules": "v1",
    "qty": 225,
+   "lots": null,
    "structure": "calendar",
    "discount_at_entry": 0.484
   },
@@ -199,6 +374,7 @@
    "costs": 2592.36,
    "rules": "v1",
    "qty": 225,
+   "lots": null,
    "structure": "calendar",
    "discount_at_entry": 0.143
   },
@@ -214,6 +390,7 @@
    "costs": 2705.94,
    "rules": "v1",
    "qty": 225,
+   "lots": null,
    "structure": "calendar",
    "discount_at_entry": 0.386
   },
@@ -229,6 +406,7 @@
    "costs": 2706.51,
    "rules": "v1",
    "qty": 225,
+   "lots": null,
    "structure": "calendar",
    "discount_at_entry": 0.209
   },
@@ -244,6 +422,7 @@
    "costs": 3468.9,
    "rules": "v1",
    "qty": 225,
+   "lots": null,
    "structure": "calendar",
    "discount_at_entry": 0.375
   },
@@ -259,8 +438,25 @@
    "costs": 1026.51,
    "rules": "v2",
    "qty": 65,
+   "lots": null,
    "structure": "calendar",
    "discount_at_entry": 0.128
+  },
+  {
+   "id": 21,
+   "side": "call",
+   "entry": "2026-12-28",
+   "exit": null,
+   "reason": null,
+   "points": null,
+   "pnl": null,
+   "pnl_net_est": null,
+   "costs": null,
+   "rules": "v2",
+   "qty": 195,
+   "lots": 3,
+   "structure": "calendar",
+   "discount_at_entry": 0.13
   }
  ],
  "excluded_trades": [
@@ -290,14 +486,14 @@
   }
  ],
  "summary": {
-  "trades": 16,
+  "trades": 17,
   "closed": 16,
-  "open": 0,
-  "this_month": 5,
+  "open": 1,
+  "this_month": 6,
   "wins": 13,
   "win_rate": 81.2,
   "realized": 143867.75,
-  "unrealized": 0,
+  "unrealized": 0.0,
   "realized_gross": 143867.75,
   "costs": 40961.4,
   "realized_net_est": 102906.35,

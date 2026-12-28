@@ -1,5 +1,5 @@
 {
- "done_date": "2026-12-24",
+ "done_date": "2026-12-28",
  "trades": [
   {
    "id": 1,
@@ -846,14 +846,62 @@
    "exit_spot": 25305.25,
    "costs": 1026.51,
    "pnl_net": 4342.49
+  },
+  {
+   "id": 21,
+   "side": "call",
+   "entry_date": "2026-12-28",
+   "days_seen": 1,
+   "status": "OPEN",
+   "spot_entry": 25368.8,
+   "iv_near_entry": 0.138,
+   "discount_at_entry": 0.13,
+   "structure": "calendar",
+   "rules": "v2",
+   "lot_size": 65,
+   "lots": 3,
+   "sizing": [
+    "3 lots (owner rule)"
+   ],
+   "capital": 500000.0,
+   "far": {
+    "expiry": "2027-02-23",
+    "strike": 26600.0,
+    "qty": 195,
+    "entry": 179.2,
+    "mark": 179.2,
+    "exit": null,
+    "exit_date": null
+   },
+   "shorts": [
+    {
+     "expiry": "2027-01-05",
+     "strike": 25650.0,
+     "qty": 195,
+     "entry": 77.1,
+     "mark": 77.1,
+     "exit": null,
+     "exit_date": null
+    }
+   ],
+   "wings": [
+    {
+     "expiry": "2027-01-05",
+     "strike": 25850.0,
+     "qty": 195,
+     "entry": 32.4,
+     "mark": 32.4,
+     "exit": null,
+     "exit_date": null
+    }
+   ],
+   "pnl": null,
+   "points": null,
+   "exit_reason": null
   }
  ],
- "next_id": 21,
+ "next_id": 22,
  "spot_history": [
-  [
-   "2026-12-04",
-   25766.45
-  ],
   [
    "2026-12-07",
    25879.699999999997
@@ -909,6 +957,10 @@
   [
    "2026-12-24",
    25305.25
+  ],
+  [
+   "2026-12-28",
+   25368.8
   ]
  ]
 }
