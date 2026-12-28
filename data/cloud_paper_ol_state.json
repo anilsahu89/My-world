@@ -1,6 +1,6 @@
 {
  "version": 1,
- "next_id": 311,
+ "next_id": 314,
  "trades": [
   {
    "id": 1,
@@ -5516,10 +5516,64 @@
    "mark_1200": 715.4,
    "mark_1230": 712.0,
    "mark_1300": 713.0
+  },
+  {
+   "id": 311,
+   "date": "2026-12-28",
+   "setup": "f3",
+   "symbol": "TENNIND",
+   "side": "BUY",
+   "qty": 1,
+   "entry_time": "12:20:10",
+   "entry_price": 517.5,
+   "sl_price": 456.51,
+   "exit_time": null,
+   "exit_price": null,
+   "reason": null,
+   "pnl": null,
+   "status": "OPEN",
+   "feed": "angel-f3",
+   "drive_pct": 8.9
+  },
+  {
+   "id": 312,
+   "date": "2026-12-28",
+   "setup": "f3",
+   "symbol": "SRF",
+   "side": "BUY",
+   "qty": 1,
+   "entry_time": "12:20:10",
+   "entry_price": 2464.7,
+   "sl_price": 2384.12,
+   "exit_time": null,
+   "exit_price": null,
+   "reason": null,
+   "pnl": null,
+   "status": "OPEN",
+   "feed": "angel-f3",
+   "drive_pct": 2.45
+  },
+  {
+   "id": 313,
+   "date": "2026-12-28",
+   "setup": "f3",
+   "symbol": "ENDURANCE",
+   "side": "BUY",
+   "qty": 1,
+   "entry_time": "12:20:10",
+   "entry_price": 2945.0,
+   "sl_price": 2833.76,
+   "exit_time": null,
+   "exit_price": null,
+   "reason": null,
+   "pnl": null,
+   "status": "OPEN",
+   "feed": "angel-f3",
+   "drive_pct": 2.43
   }
  ],
  "seeded": true,
- "f3_done_date": "2026-12-25",
+ "f3_done_date": "2026-12-28",
  "reentry_watch": [],
  "vol_blocked": {
   "date": "2026-12-23",
