@@ -1,16 +1,16 @@
 {
  "date": "2026-12-28",
- "updated_at": "28 Dec 2026 10:14:11 IST",
+ "updated_at": "28 Dec 2026 10:31:41 IST",
  "desk": "Intraday HM",
  "rule": "Intraday HM — HTF bias (weekly+daily) then 1H entry. BUY: weekly&daily BUY → 1H momentum. SELL: weekly&daily SELL → 1H sell-zone. EOD 15:15 · SL 3×1H · 1.5R · RSI86/HM-FLIP. ₹10k · max 5 · max 3/day · NSE-200.",
  "book": {
   "capital": 100000.0,
-  "open": 3,
-  "invested": 28492.1,
-  "realized": -1049.27,
+  "open": 2,
+  "invested": 18514.6,
+  "realized": -1204.2,
   "wins": 29,
-  "losses": 51,
-  "win_rate": 36.2
+  "losses": 52,
+  "win_rate": 35.8
  },
  "signals": [
   {
@@ -22,13 +22,6 @@
   },
   {
    "symbol": "ADANIENT",
-   "side": "SELL",
-   "weekly": "SELL-MOMENTUM",
-   "daily": "SELL-MOMENTUM",
-   "setup": "IHM-SELL"
-  },
-  {
-   "symbol": "ABCAPITAL",
    "side": "SELL",
    "weekly": "SELL-MOMENTUM",
    "daily": "SELL-MOMENTUM",
@@ -60,8 +53,9 @@
    "htf_weekly": "SELL-MOMENTUM",
    "htf_daily": "SELL-MOMENTUM",
    "notes": "HTF SELL-MOMENTUM/SELL-MOMENTUM → 1H IHM-SELL",
-   "ltp": 949.5,
-   "live_pnl": 0.0
+   "ltp": 952.3,
+   "live_pnl": -28.0,
+   "live_pct": -0.29
   },
   {
    "id": 82,
@@ -86,63 +80,12 @@
    "htf_weekly": "SELL-MOMENTUM",
    "htf_daily": "SELL-MOMENTUM",
    "notes": "HTF SELL-MOMENTUM/SELL-MOMENTUM → 1H IHM-SELL",
-   "ltp": 2254.9,
-   "live_pnl": 0.0
-  },
-  {
-   "id": 83,
-   "symbol": "ABCAPITAL",
-   "side": "SELL",
-   "setup": "IHM-SELL",
-   "signal_date": "2026-12-28",
-   "entry_date": "2026-12-28",
-   "entry_time": "10:14",
-   "entry": 399.1,
-   "qty": 25,
-   "invested": 9977.5,
-   "rsi_entry": 38.7,
-   "sl": 405.06,
-   "tgt": 390.16,
-   "status": "OPEN",
-   "exit_date": "",
-   "exit_time": "",
-   "exit": 0.0,
-   "reason": "",
-   "pnl": 0.0,
-   "htf_weekly": "SELL-MOMENTUM",
-   "htf_daily": "SELL-MOMENTUM",
-   "notes": "HTF SELL-MOMENTUM/SELL-MOMENTUM → 1H IHM-SELL",
-   "ltp": 399.1,
-   "live_pnl": 0.0
+   "ltp": 2274.0,
+   "live_pnl": -76.4,
+   "live_pct": -0.85
   }
  ],
  "closed": [
-  {
-   "id": 1,
-   "symbol": "AUBANK",
-   "side": "SELL",
-   "setup": "IHM-SELL",
-   "signal_date": "2026-10-16",
-   "entry_date": "2026-10-16",
-   "entry_time": "09:59",
-   "entry": 982.0,
-   "qty": 10,
-   "invested": 9820.0,
-   "rsi_entry": 31.8,
-   "sl": 1005.41,
-   "tgt": 946.89,
-   "status": "CLOSED",
-   "exit_date": "2026-10-21",
-   "exit_time": "21:12",
-   "exit": 954.0,
-   "reason": "EOD",
-   "pnl": 250.54,
-   "htf_weekly": "SELL-MOMENTUM",
-   "htf_daily": "SELL",
-   "notes": "HTF SELL-MOMENTUM/SELL → 1H IHM-SELL",
-   "ltp": 954.0,
-   "live_pnl": 280.0
-  },
   {
    "id": 2,
    "symbol": "DMART",
@@ -2273,7 +2216,34 @@
    "ltp": 1145.0,
    "live_pnl": 0.0,
    "live_pct": 0.0
+  },
+  {
+   "id": 83,
+   "symbol": "ABCAPITAL",
+   "side": "SELL",
+   "setup": "IHM-SELL",
+   "signal_date": "2026-12-28",
+   "entry_date": "2026-12-28",
+   "entry_time": "10:14",
+   "entry": 399.1,
+   "qty": 25,
+   "invested": 9977.5,
+   "rsi_entry": 38.7,
+   "sl": 405.06,
+   "tgt": 390.16,
+   "status": "CLOSED",
+   "exit_date": "2026-12-28",
+   "exit_time": "10:31",
+   "exit": 404.1,
+   "reason": "HM-FLIP",
+   "pnl": -154.93,
+   "htf_weekly": "SELL-MOMENTUM",
+   "htf_daily": "SELL-MOMENTUM",
+   "notes": "HTF SELL-MOMENTUM/SELL-MOMENTUM → 1H IHM-SELL",
+   "ltp": 404.1,
+   "live_pnl": -125.0,
+   "live_pct": -1.25
   }
  ],
- "entered_this_run": 3
+ "entered_this_run": 0
 }
