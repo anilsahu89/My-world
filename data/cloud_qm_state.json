@@ -1,6 +1,6 @@
 {
  "version": 1,
- "next_id": 45,
+ "next_id": 46,
  "trades": [
   {
    "id": 17,
@@ -476,11 +476,11 @@
    "booked": 0.0,
    "avg_count": 0,
    "trail": false,
-   "sessions": 6,
+   "sessions": 7,
    "exit": null,
    "reason": null,
    "pnl": null,
-   "mark": 1231.800048828125,
+   "mark": 1235.0,
    "note": "BB squeeze rank 2% blast on d bars"
   },
   {
@@ -498,11 +498,11 @@
    "booked": 0.0,
    "avg_count": 0,
    "trail": false,
-   "sessions": 6,
+   "sessions": 7,
    "exit": null,
    "reason": null,
    "pnl": null,
-   "mark": 532.2000122070312,
+   "mark": 523.1500244140625,
    "note": "BB squeeze rank 11% blast on d bars"
   },
   {
@@ -520,11 +520,11 @@
    "booked": 0.0,
    "avg_count": 0,
    "trail": false,
-   "sessions": 5,
+   "sessions": 6,
    "exit": null,
    "reason": null,
    "pnl": null,
-   "mark": 1563.699951171875,
+   "mark": 1591.5,
    "note": "BB squeeze rank 12% blast on d bars"
   },
   {
@@ -564,11 +564,11 @@
    "booked": 0.0,
    "avg_count": 0,
    "trail": false,
-   "sessions": 4,
+   "sessions": 5,
    "exit": null,
    "reason": null,
    "pnl": null,
-   "mark": 2620.0,
+   "mark": 2647.60009765625,
    "note": "RSI9 73 V-turn above rising SMA20"
   },
   {
@@ -586,11 +586,11 @@
    "booked": 0.0,
    "avg_count": 0,
    "trail": false,
-   "sessions": 4,
+   "sessions": 5,
    "exit": null,
    "reason": null,
    "pnl": null,
-   "mark": 2250.60009765625,
+   "mark": 2218.0,
    "note": "RSI9 75 V-turn above rising SMA20"
   },
   {
@@ -608,11 +608,11 @@
    "booked": 0.0,
    "avg_count": 0,
    "trail": false,
-   "sessions": 3,
+   "sessions": 4,
    "exit": null,
    "reason": null,
    "pnl": null,
-   "mark": 4543.7998046875,
+   "mark": 4497.5,
    "note": "RSI9 63 V-turn above rising SMA20"
   },
   {
@@ -630,14 +630,36 @@
    "booked": 0.0,
    "avg_count": 0,
    "trail": false,
-   "sessions": 2,
+   "sessions": 3,
    "exit": null,
    "reason": null,
    "pnl": null,
-   "mark": 2810.0,
+   "mark": 2840.800048828125,
    "note": "BB squeeze rank 14% blast on d bars"
+  },
+  {
+   "id": 45,
+   "signal_date": "2026-12-28",
+   "symbol": "MARICO",
+   "setup": "QM-HM",
+   "side": "BUY",
+   "status": "PENDING",
+   "ref_close": 958.4,
+   "entry_date": null,
+   "qty": null,
+   "entry": null,
+   "invested": null,
+   "booked": 0.0,
+   "avg_count": 0,
+   "trail": false,
+   "sessions": 0,
+   "exit": null,
+   "reason": null,
+   "pnl": null,
+   "mark": null,
+   "note": "RSI9 59 V-turn above rising SMA20"
   }
  ],
- "done_date": "2026-12-25",
+ "done_date": "2026-12-28",
  "circuit_breaker": false
 }

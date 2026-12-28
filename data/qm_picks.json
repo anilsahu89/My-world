@@ -1,11 +1,48 @@
 {
- "date": "2026-12-25",
- "updated_at": "25 Dec 2026 17:27:02 IST",
+ "date": "2026-12-28",
+ "updated_at": "28 Dec 2026 17:27:11 IST",
  "nifty_gate": {
   "hm_buy_state": false,
   "above_sma20": false,
   "note": "informational only — entry gates removed 1 Oct (RS-50 is the filter)"
  },
  "rule": "QM entry families: HM-buy (RSI9>55 V-turn, NIFTY in HM buy state) · 52-week closing high (vol ≥1.5x) · BB Blast squeeze on daily/weekly/monthly (NIFTY > SMA20) · 50-day return must beat NIFTY (RS-50 gate) · NIFTY-500 · ₹5cr turnover · entries capped 2/day by the desk",
- "signals": []
+ "signals": [
+  {
+   "sym": "MARICO",
+   "setup": "QM-HM",
+   "rsi": 59.4,
+   "note": "RSI9 59 V-turn above rising SMA20",
+   "close": 958.4,
+   "date": "2026-12-28",
+   "rs50": 1.224
+  },
+  {
+   "sym": "HINDPETRO",
+   "setup": "QM-HM",
+   "rsi": 59.7,
+   "note": "RSI9 60 V-turn above rising SMA20",
+   "close": 393.95,
+   "date": "2026-12-28",
+   "rs50": 1.197
+  },
+  {
+   "sym": "ENGINERSIN",
+   "setup": "QM-52W",
+   "rsi": 77.8,
+   "note": "new 52w closing high 341.1, vol 1.6x",
+   "close": 341.15,
+   "date": "2026-12-28",
+   "rs50": 1.182
+  },
+  {
+   "sym": "AEGISVOPAK",
+   "setup": "QM-52W",
+   "rsi": 74.2,
+   "note": "new 52w closing high 324.2, vol 1.6x",
+   "close": 324.2,
+   "date": "2026-12-28",
+   "rs50": 1.146
+  }
+ ]
 }
