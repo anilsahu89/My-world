@@ -16,8 +16,13 @@
    "r_multiple": 0.0,
    "lots": 2,
    "lot_qty": 65,
-   "status": "OPEN",
-   "structure": "trend-continuation"
+   "status": "CLOSED",
+   "structure": "trend-continuation",
+   "exit_bar": 21,
+   "exit_reason": "TIME-NO1R",
+   "exit_idx": 25340.7,
+   "pnl_pts": 6.1,
+   "pnl": 399.7
   }
  ],
  "decisions": [
@@ -25,6 +30,11 @@
    "time": "11:02:36",
    "decision": "ENTRY",
    "detail": "FIRST3 stack @ 25334.6 SL 25163.6 TGT 25591.1"
+  },
+  {
+   "time": "14:46:24",
+   "decision": "EXIT",
+   "detail": "NIFTY ATM CE TIME-NO1R @ 25340.7 -> +6.1 pts"
   }
  ],
  "day": "2026-12-28",
