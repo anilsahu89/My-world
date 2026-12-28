@@ -3,9 +3,9 @@
  "next_id": 32,
  "trades": [],
  "decisions": [],
- "day": "2026-12-25",
+ "day": "2026-12-28",
  "day_losses": 0,
- "done_date": "2026-12-25",
+ "done_date": "2026-12-28",
  "btc": {
   "position": {
    "side": "SHORT",
@@ -1261,7 +1261,7 @@
    }
   ],
   "peak": 50231.5,
-  "trough": 48468.08984375
+  "trough": 48296.55859375
  },
  "reversal_used": true
 }
