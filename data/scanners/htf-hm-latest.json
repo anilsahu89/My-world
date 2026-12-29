@@ -1,20 +1,121 @@
 {
- "date": "2026-12-28",
- "updated_at": "28 Dec 2026 17:27:13 IST",
+ "date": "2026-12-29",
+ "updated_at": "29 Dec 2026 10:21:19 IST",
  "desk": "Intraday HM",
  "rule": "Intraday HM — HTF bias (weekly+daily) then 1H entry. BUY: weekly&daily BUY → 1H momentum. SELL: weekly&daily SELL → 1H sell-zone. EOD 15:15 · SL 3×1H · 1.5R · RSI86/HM-FLIP. ₹10k · max 5 · max 3/day · NSE-200.",
  "book": {
   "capital": 100000.0,
-  "open": 0,
-  "invested": 0,
+  "open": 3,
+  "invested": 28513.88,
   "realized": -1364.25,
   "wins": 29,
   "losses": 54,
   "win_rate": 34.9
  },
- "signals": [],
+ "signals": [
+  {
+   "symbol": "HINDZINC",
+   "side": "SELL",
+   "weekly": "SELL-MOMENTUM",
+   "daily": "SELL-MOMENTUM",
+   "setup": "IHM-SELL"
+  },
+  {
+   "symbol": "NMDC",
+   "side": "SELL",
+   "weekly": "SELL-MOMENTUM",
+   "daily": "SELL-MOMENTUM",
+   "setup": "IHM-SELL"
+  },
+  {
+   "symbol": "PIIND",
+   "side": "SELL",
+   "weekly": "SELL-MOMENTUM",
+   "daily": "SELL-MOMENTUM",
+   "setup": "IHM-SELL"
+  }
+ ],
  "monthly_watchlist": [],
- "open": [],
+ "open": [
+  {
+   "id": 84,
+   "symbol": "HINDZINC",
+   "side": "SELL",
+   "setup": "IHM-SELL",
+   "signal_date": "2026-12-29",
+   "entry_date": "2026-12-29",
+   "entry_time": "10:20",
+   "entry": 529.15,
+   "qty": 18,
+   "invested": 9524.7,
+   "rsi_entry": 47.0,
+   "sl": 532.41,
+   "tgt": 524.26,
+   "status": "OPEN",
+   "exit_date": "",
+   "exit_time": "",
+   "exit": 0.0,
+   "reason": "",
+   "pnl": 0.0,
+   "htf_weekly": "SELL-MOMENTUM",
+   "htf_daily": "SELL-MOMENTUM",
+   "notes": "HTF SELL-MOMENTUM/SELL-MOMENTUM → 1H IHM-SELL",
+   "ltp": 529.15,
+   "live_pnl": 0.0
+  },
+  {
+   "id": 85,
+   "symbol": "NMDC",
+   "side": "SELL",
+   "setup": "IHM-SELL",
+   "signal_date": "2026-12-29",
+   "entry_date": "2026-12-29",
+   "entry_time": "10:20",
+   "entry": 64.92,
+   "qty": 154,
+   "invested": 9997.68,
+   "rsi_entry": 42.5,
+   "sl": 65.3,
+   "tgt": 64.35,
+   "status": "OPEN",
+   "exit_date": "",
+   "exit_time": "",
+   "exit": 0.0,
+   "reason": "",
+   "pnl": 0.0,
+   "htf_weekly": "SELL-MOMENTUM",
+   "htf_daily": "SELL-MOMENTUM",
+   "notes": "HTF SELL-MOMENTUM/SELL-MOMENTUM → 1H IHM-SELL",
+   "ltp": 64.92,
+   "live_pnl": 0.0
+  },
+  {
+   "id": 86,
+   "symbol": "PIIND",
+   "side": "SELL",
+   "setup": "IHM-SELL",
+   "signal_date": "2026-12-29",
+   "entry_date": "2026-12-29",
+   "entry_time": "10:20",
+   "entry": 1284.5,
+   "qty": 7,
+   "invested": 8991.5,
+   "rsi_entry": 45.1,
+   "sl": 1295.59,
+   "tgt": 1267.87,
+   "status": "OPEN",
+   "exit_date": "",
+   "exit_time": "",
+   "exit": 0.0,
+   "reason": "",
+   "pnl": 0.0,
+   "htf_weekly": "SELL-MOMENTUM",
+   "htf_daily": "SELL-MOMENTUM",
+   "notes": "HTF SELL-MOMENTUM/SELL-MOMENTUM → 1H IHM-SELL",
+   "ltp": 1284.5,
+   "live_pnl": 0.0
+  }
+ ],
  "closed": [
   {
    "id": 4,
@@ -2177,5 +2278,5 @@
    "live_pct": -1.25
   }
  ],
- "entered_this_run": 0
+ "entered_this_run": 3
 }
