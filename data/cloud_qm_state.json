@@ -476,11 +476,11 @@
    "booked": 0.0,
    "avg_count": 0,
    "trail": false,
-   "sessions": 7,
+   "sessions": 8,
    "exit": null,
    "reason": null,
    "pnl": null,
-   "mark": 1235.0,
+   "mark": 1220.199951171875,
    "note": "BB squeeze rank 2% blast on d bars"
   },
   {
@@ -498,11 +498,11 @@
    "booked": 0.0,
    "avg_count": 0,
    "trail": false,
-   "sessions": 7,
+   "sessions": 8,
    "exit": null,
    "reason": null,
    "pnl": null,
-   "mark": 523.1500244140625,
+   "mark": 518.4000244140625,
    "note": "BB squeeze rank 11% blast on d bars"
   },
   {
@@ -520,11 +520,11 @@
    "booked": 0.0,
    "avg_count": 0,
    "trail": false,
-   "sessions": 6,
+   "sessions": 7,
    "exit": null,
    "reason": null,
    "pnl": null,
-   "mark": 1591.5,
+   "mark": 1606.4000244140625,
    "note": "BB squeeze rank 12% blast on d bars"
   },
   {
@@ -564,11 +564,11 @@
    "booked": 0.0,
    "avg_count": 0,
    "trail": false,
-   "sessions": 5,
+   "sessions": 6,
    "exit": null,
    "reason": null,
    "pnl": null,
-   "mark": 2647.60009765625,
+   "mark": 2671.0,
    "note": "RSI9 73 V-turn above rising SMA20"
   },
   {
@@ -586,11 +586,11 @@
    "booked": 0.0,
    "avg_count": 0,
    "trail": false,
-   "sessions": 5,
+   "sessions": 6,
    "exit": null,
    "reason": null,
    "pnl": null,
-   "mark": 2218.0,
+   "mark": 2240.0,
    "note": "RSI9 75 V-turn above rising SMA20"
   },
   {
@@ -608,11 +608,11 @@
    "booked": 0.0,
    "avg_count": 0,
    "trail": false,
-   "sessions": 4,
+   "sessions": 5,
    "exit": null,
    "reason": null,
    "pnl": null,
-   "mark": 4497.5,
+   "mark": 4492.7001953125,
    "note": "RSI9 63 V-turn above rising SMA20"
   },
   {
@@ -630,11 +630,11 @@
    "booked": 0.0,
    "avg_count": 0,
    "trail": false,
-   "sessions": 3,
+   "sessions": 4,
    "exit": null,
    "reason": null,
    "pnl": null,
-   "mark": 2840.800048828125,
+   "mark": 2828.0,
    "note": "BB squeeze rank 14% blast on d bars"
   },
   {
@@ -643,23 +643,23 @@
    "symbol": "MARICO",
    "setup": "QM-HM",
    "side": "BUY",
-   "status": "PENDING",
+   "status": "OPEN",
    "ref_close": 958.4,
-   "entry_date": null,
-   "qty": null,
-   "entry": null,
-   "invested": null,
+   "entry_date": "2026-12-29",
+   "qty": 5.0,
+   "entry": 951.2000122070312,
+   "invested": 4756.0,
    "booked": 0.0,
    "avg_count": 0,
    "trail": false,
-   "sessions": 0,
+   "sessions": 1,
    "exit": null,
    "reason": null,
    "pnl": null,
-   "mark": null,
+   "mark": 944.3499755859375,
    "note": "RSI9 59 V-turn above rising SMA20"
   }
  ],
- "done_date": "2026-12-28",
+ "done_date": "2026-12-29",
  "circuit_breaker": false
 }
