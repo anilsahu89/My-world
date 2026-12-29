@@ -1,25 +1,18 @@
 {
  "date": "2026-12-29",
- "updated_at": "29 Dec 2026 14:33:03 IST",
+ "updated_at": "29 Dec 2026 15:00:35 IST",
  "desk": "Intraday HM",
  "rule": "Intraday HM — HTF bias (weekly+daily) then 1H entry. BUY: weekly&daily BUY → 1H momentum. SELL: weekly&daily SELL → 1H sell-zone. EOD 15:15 · SL 3×1H · 1.5R · RSI86/HM-FLIP. ₹10k · max 5 · max 3/day · NSE-200.",
  "book": {
   "capital": 100000.0,
-  "open": 2,
-  "invested": 18989.18,
-  "realized": -1304.8,
-  "wins": 30,
+  "open": 1,
+  "invested": 8991.5,
+  "realized": -1247.01,
+  "wins": 31,
   "losses": 54,
-  "win_rate": 35.7
+  "win_rate": 36.5
  },
  "signals": [
-  {
-   "symbol": "NMDC",
-   "side": "SELL",
-   "weekly": "SELL-MOMENTUM",
-   "daily": "SELL-MOMENTUM",
-   "setup": "IHM-SELL"
-  },
   {
    "symbol": "PIIND",
    "side": "SELL",
@@ -30,33 +23,6 @@
  ],
  "monthly_watchlist": [],
  "open": [
-  {
-   "id": 85,
-   "symbol": "NMDC",
-   "side": "SELL",
-   "setup": "IHM-SELL",
-   "signal_date": "2026-12-29",
-   "entry_date": "2026-12-29",
-   "entry_time": "10:20",
-   "entry": 64.92,
-   "qty": 154,
-   "invested": 9997.68,
-   "rsi_entry": 42.5,
-   "sl": 65.3,
-   "tgt": 64.35,
-   "status": "OPEN",
-   "exit_date": "",
-   "exit_time": "",
-   "exit": 0.0,
-   "reason": "",
-   "pnl": 0.0,
-   "htf_weekly": "SELL-MOMENTUM",
-   "htf_daily": "SELL-MOMENTUM",
-   "notes": "HTF SELL-MOMENTUM/SELL-MOMENTUM → 1H IHM-SELL",
-   "ltp": 64.46,
-   "live_pnl": 70.84,
-   "live_pct": 0.71
-  },
   {
    "id": 86,
    "symbol": "PIIND",
@@ -80,39 +46,12 @@
    "htf_weekly": "SELL-MOMENTUM",
    "htf_daily": "SELL-MOMENTUM",
    "notes": "HTF SELL-MOMENTUM/SELL-MOMENTUM → 1H IHM-SELL",
-   "ltp": 1274.0,
-   "live_pnl": 73.5,
-   "live_pct": 0.82
+   "ltp": 1274.5,
+   "live_pnl": 70.0,
+   "live_pct": 0.78
   }
  ],
  "closed": [
-  {
-   "id": 5,
-   "symbol": "LT",
-   "side": "BUY",
-   "setup": "IHM-BUY",
-   "signal_date": "2026-11-19",
-   "entry_date": "2026-11-19",
-   "entry_time": "11:01",
-   "entry": 4165.9,
-   "qty": 2,
-   "invested": 8331.8,
-   "rsi_entry": 53.3,
-   "sl": 4103.78,
-   "tgt": 4259.09,
-   "status": "CLOSED",
-   "exit_date": "2026-11-19",
-   "exit_time": "17:34",
-   "exit": 4211.0,
-   "reason": "EOD",
-   "pnl": 65.2,
-   "htf_weekly": "BUY-MOMENTUM",
-   "htf_daily": "BUY-MOMENTUM",
-   "notes": "HTF BUY-MOMENTUM/BUY-MOMENTUM → 1H IHM-BUY",
-   "ltp": 4211.0,
-   "live_pnl": 90.2,
-   "live_pct": 1.08
-  },
   {
    "id": 6,
    "symbol": "SBILIFE",
@@ -2245,6 +2184,33 @@
    "ltp": 524.3,
    "live_pnl": 87.3,
    "live_pct": 0.92
+  },
+  {
+   "id": 85,
+   "symbol": "NMDC",
+   "side": "SELL",
+   "setup": "IHM-SELL",
+   "signal_date": "2026-12-29",
+   "entry_date": "2026-12-29",
+   "entry_time": "10:20",
+   "entry": 64.92,
+   "qty": 154,
+   "invested": 9997.68,
+   "rsi_entry": 42.5,
+   "sl": 65.3,
+   "tgt": 64.35,
+   "status": "CLOSED",
+   "exit_date": "2026-12-29",
+   "exit_time": "15:00",
+   "exit": 64.35,
+   "reason": "TGT",
+   "pnl": 57.79,
+   "htf_weekly": "SELL-MOMENTUM",
+   "htf_daily": "SELL-MOMENTUM",
+   "notes": "HTF SELL-MOMENTUM/SELL-MOMENTUM → 1H IHM-SELL",
+   "ltp": 64.41,
+   "live_pnl": 78.54,
+   "live_pct": 0.79
   }
  ],
  "entered_this_run": 0
