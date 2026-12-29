@@ -2308,18 +2308,18 @@
    "rsi_entry": 45.1,
    "sl": 1295.59,
    "tgt": 1267.87,
-   "status": "OPEN",
-   "exit_date": "",
-   "exit_time": "",
-   "exit": 0.0,
-   "reason": "",
-   "pnl": 0.0,
+   "status": "CLOSED",
+   "exit_date": "2026-12-29",
+   "exit_time": "17:28",
+   "exit": 1272.4,
+   "reason": "EOD",
+   "pnl": 57.73,
    "htf_weekly": "SELL-MOMENTUM",
    "htf_daily": "SELL-MOMENTUM",
    "notes": "HTF SELL-MOMENTUM/SELL-MOMENTUM → 1H IHM-SELL",
-   "ltp": 1274.5,
-   "live_pnl": 70.0,
-   "live_pct": 0.78
+   "ltp": 1272.4,
+   "live_pnl": 84.7,
+   "live_pct": 0.94
   }
  ]
 }
