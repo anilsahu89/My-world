@@ -1,41 +1,7 @@
 {
- "date": "2026-12-28",
- "scanned_at": "15:06:36",
+ "date": "2026-12-29",
+ "scanned_at": "12:21:51",
  "rule": "day's first 3 hourly candles same-side, each closing above the previous HIGH -> BUY | SL = candle-1 low - 0.5% | square-off 15:00 | NIFTY-gated | cutoff 13:30",
  "max_trades": 3,
- "signals": [
-  {
-   "symbol": "TENNIND",
-   "drive_pct": 8.9,
-   "qty": 1,
-   "entry": 517.5,
-   "sl": 456.51,
-   "status": "CLOSED",
-   "exit": 523.8,
-   "reason": "EOD",
-   "pnl": 6.3
-  },
-  {
-   "symbol": "SRF",
-   "drive_pct": 2.45,
-   "qty": 1,
-   "entry": 2464.7,
-   "sl": 2384.12,
-   "status": "CLOSED",
-   "exit": 2460.8,
-   "reason": "EOD",
-   "pnl": -3.9
-  },
-  {
-   "symbol": "ENDURANCE",
-   "drive_pct": 2.43,
-   "qty": 1,
-   "entry": 2945.0,
-   "sl": 2833.76,
-   "status": "CLOSED",
-   "exit": 2993.5,
-   "reason": "EOD",
-   "pnl": 48.5
-  }
- ]
+ "signals": []
 }
