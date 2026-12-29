@@ -1,6 +1,6 @@
 {
- "updated_at": "28 Dec 2026 19:31 IST",
- "bhav_date": "2026-12-28",
+ "updated_at": "29 Dec 2026 20:49 IST",
+ "bhav_date": "2026-12-29",
  "desk": "NIFTY Long-Term Premium",
  "status": "RUNNING",
  "strategy": {
@@ -11,148 +11,27 @@
   "source": "NK Stock Talk session 2026-10-03; rules doc NK_NIFTY_PREMIUM_RULES.md"
  },
  "levels": {
-  "spot": 25368.8,
-  "weekly_20sma": 24277.7,
-  "near_iv": 0.138,
+  "spot": 25281.8,
+  "weekly_20sma": 24271.9,
+  "near_iv": 0.113,
   "bias": "above 20W-SMA (call side)"
  },
- "board": [
-  {
-   "expiry": "2027-02-23",
-   "strike": 26600.0,
-   "opt": "CE",
-   "dte": 57,
-   "price": 179.2,
-   "vol": 729,
-   "fair": 205.9,
-   "discount": 0.13,
-   "edge_pts": 26.7,
-   "own_iv": 0.129
-  },
-  {
-   "expiry": "2027-02-23",
-   "strike": 26550.0,
-   "opt": "CE",
-   "dte": 57,
-   "price": 192.75,
-   "vol": 99,
-   "fair": 218.0,
-   "discount": 0.116,
-   "edge_pts": 25.2,
-   "own_iv": 0.13
-  },
-  {
-   "expiry": "2027-02-23",
-   "strike": 26500.0,
-   "opt": "CE",
-   "dte": 57,
-   "price": 205.8,
-   "vol": 7082,
-   "fair": 230.6,
-   "discount": 0.108,
-   "edge_pts": 24.8,
-   "own_iv": 0.13
-  },
-  {
-   "expiry": "2027-02-23",
-   "strike": 26450.0,
-   "opt": "CE",
-   "dte": 57,
-   "price": 217.6,
-   "vol": 27,
-   "fair": 243.8,
-   "discount": 0.107,
-   "edge_pts": 26.2,
-   "own_iv": 0.13
-  },
-  {
-   "expiry": "2027-02-23",
-   "strike": 26400.0,
-   "opt": "CE",
-   "dte": 57,
-   "price": 233.4,
-   "vol": 773,
-   "fair": 257.5,
-   "discount": 0.094,
-   "edge_pts": 24.1,
-   "own_iv": 0.131
-  },
-  {
-   "expiry": "2027-02-23",
-   "strike": 26350.0,
-   "opt": "CE",
-   "dte": 57,
-   "price": 248.3,
-   "vol": 40,
-   "fair": 271.8,
-   "discount": 0.086,
-   "edge_pts": 23.5,
-   "own_iv": 0.131
-  },
-  {
-   "expiry": "2027-02-23",
-   "strike": 25950.0,
-   "opt": "PE",
-   "dte": 57,
-   "price": 672.5,
-   "vol": 25,
-   "fair": 727.8,
-   "discount": 0.076,
-   "edge_pts": 55.3,
-   "own_iv": 0.123
-  },
-  {
-   "expiry": "2027-02-23",
-   "strike": 26000.0,
-   "opt": "PE",
-   "dte": 57,
-   "price": 700.05,
-   "vol": 5584,
-   "fair": 757.9,
-   "discount": 0.076,
-   "edge_pts": 57.9,
-   "own_iv": 0.123
-  },
-  {
-   "expiry": "2027-02-23",
-   "strike": 26300.0,
-   "opt": "CE",
-   "dte": 57,
-   "price": 264.85,
-   "vol": 646,
-   "fair": 286.7,
-   "discount": 0.076,
-   "edge_pts": 21.8,
-   "own_iv": 0.132
-  },
-  {
-   "expiry": "2027-02-23",
-   "strike": 25800.0,
-   "opt": "PE",
-   "dte": 57,
-   "price": 594.55,
-   "vol": 249,
-   "fair": 641.6,
-   "discount": 0.073,
-   "edge_pts": 47.0,
-   "own_iv": 0.126
-  }
- ],
+ "board": [],
  "blocked": [],
  "open": [
   {
    "id": 21,
    "side": "call",
    "entry": "2026-12-28",
-   "days": 1,
-   "points": 0.0,
+   "days": 2,
+   "points": -1.0,
    "structure": "calendar",
    "far": {
     "expiry": "2027-02-23",
     "strike": 26600.0,
     "qty": 195,
     "entry": 179.2,
-    "mark": 179.2,
+    "mark": 156.7,
     "exit": null,
     "exit_date": null
    },
@@ -162,7 +41,7 @@
      "strike": 25650.0,
      "qty": 195,
      "entry": 77.1,
-     "mark": 77.1,
+     "mark": 37.85,
      "exit": null,
      "exit_date": null
     }
@@ -173,7 +52,7 @@
      "strike": 25850.0,
      "qty": 195,
      "entry": 32.4,
-     "mark": 32.4,
+     "mark": 14.65,
      "exit": null,
      "exit_date": null
     }
@@ -493,7 +372,7 @@
   "wins": 13,
   "win_rate": 81.2,
   "realized": 143867.75,
-  "unrealized": 0.0,
+  "unrealized": -195.0,
   "realized_gross": 143867.75,
   "costs": 40961.4,
   "realized_net_est": 102906.35,
