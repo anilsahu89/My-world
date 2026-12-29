@@ -1,108 +1,11 @@
 {
  "version": 1,
  "next_id": 35,
- "trades": [
-  {
-   "id": 32,
-   "setup": "FIRST3",
-   "side": "CE",
-   "symbol": "NIFTY ATM CE",
-   "entry_date": "2026-12-28",
-   "entry_bar": 6,
-   "entry_idx": 25334.55,
-   "stop_idx": 25163.55,
-   "target_idx": 25591.05,
-   "driver_low": 25163.55078125,
-   "r_multiple": 0.0,
-   "lots": 2,
-   "lot_qty": 65,
-   "status": "CLOSED",
-   "structure": "trend-continuation",
-   "exit_bar": 21,
-   "exit_reason": "TIME-NO1R",
-   "exit_idx": 25340.7,
-   "pnl_pts": 6.1,
-   "pnl": 399.7
-  },
-  {
-   "id": 33,
-   "setup": "VWAPBOUNCE",
-   "side": "CE",
-   "symbol": "NIFTY ATM CE",
-   "entry_date": "2026-12-28",
-   "entry_bar": 6,
-   "entry_idx": 25358.4,
-   "stop_idx": 25158.55,
-   "target_idx": 25758.1,
-   "r_multiple": 0.0,
-   "lots": 2,
-   "lot_qty": 65,
-   "status": "CLOSED",
-   "structure": "trend-pullback",
-   "exit_bar": 11,
-   "exit_reason": "TACTICAL-VWAP",
-   "exit_idx": 25258.9,
-   "pnl_pts": -99.5,
-   "pnl": -6467.47
-  },
-  {
-   "id": 34,
-   "setup": "VWAPBOUNCE",
-   "side": "PE",
-   "symbol": "NIFTY ATM PE",
-   "entry_date": "2026-12-28",
-   "entry_bar": 13,
-   "entry_idx": 25302.6,
-   "stop_idx": 25317.55,
-   "target_idx": 25272.7,
-   "r_multiple": 0.0,
-   "lots": 1,
-   "lot_qty": 65,
-   "status": "CLOSED",
-   "structure": "trend-pullback",
-   "reversal": true,
-   "exit_bar": 14,
-   "exit_reason": "TACTICAL-VWAP",
-   "exit_idx": 25308.75,
-   "pnl_pts": -6.2,
-   "pnl": -399.75
-  }
- ],
- "decisions": [
-  {
-   "time": "11:02:36",
-   "decision": "ENTRY",
-   "detail": "FIRST3 stack @ 25334.6 SL 25163.6 TGT 25591.1"
-  },
-  {
-   "time": "14:46:24",
-   "decision": "EXIT",
-   "detail": "NIFTY ATM CE TIME-NO1R @ 25340.7 -> +6.1 pts"
-  },
-  {
-   "time": "14:49:46",
-   "decision": "ENTRY",
-   "detail": "VWAP bounce @ 25358.4 SL 25158.6 TGT 25758.1"
-  },
-  {
-   "time": "14:49:46",
-   "decision": "EXIT",
-   "detail": "NIFTY ATM CE TACTICAL-VWAP @ 25258.9 -> -99.5 pts"
-  },
-  {
-   "time": "14:49:46",
-   "decision": "REVERSAL",
-   "detail": "trend flip -> PE @ 25302.6 (half size)"
-  },
-  {
-   "time": "14:49:46",
-   "decision": "EXIT",
-   "detail": "NIFTY ATM PE TACTICAL-VWAP @ 25308.8 -> -6.2 pts"
-  }
- ],
- "day": "2026-12-28",
- "day_losses": 2,
- "done_date": "2026-12-28",
+ "trades": [],
+ "decisions": [],
+ "day": "2026-12-29",
+ "day_losses": 0,
+ "done_date": "2026-12-29",
  "btc": {
   "position": null,
   "trades": [
