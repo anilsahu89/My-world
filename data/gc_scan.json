@@ -1,7 +1,24 @@
 {
- "updated_at": "30 Dec 2026 19:20:41 IST",
+ "updated_at": "30 Dec 2026 19:25:43 IST",
  "engine": "cloud gc desk (GitHub Actions relay — no Mac needed)",
  "markets": [
+  {
+   "symbol": "GOLD",
+   "yahoo": "GC=F",
+   "session": "2026-12-30",
+   "open": 3565.800048828125,
+   "high": 3583.0,
+   "low": 3531.699951171875,
+   "ltp": 3540.60009765625,
+   "chg_pct": -0.71,
+   "minutes_since_open": null,
+   "entry_window_open": false,
+   "ol": false,
+   "oh": false,
+   "position": null,
+   "square_off": "22:30",
+   "capital_usd": 60.0
+  },
   {
    "symbol": "BTC",
    "yahoo": "BTC-USD",
@@ -9,8 +26,8 @@
    "open": 48029.25,
    "high": 48913.3515625,
    "low": 47649.359375,
-   "ltp": 48663.28125,
-   "chg_pct": 1.32,
+   "ltp": 48680.25,
+   "chg_pct": 1.36,
    "minutes_since_open": null,
    "entry_window_open": false,
    "ol": false,
