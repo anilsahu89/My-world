@@ -1,6 +1,6 @@
 {
- "updated_at": "29 Dec 2026 20:49 IST",
- "bhav_date": "2026-12-29",
+ "updated_at": "30 Dec 2026 20:31 IST",
+ "bhav_date": "2026-12-30",
  "desk": "NIFTY Long-Term Premium",
  "status": "RUNNING",
  "strategy": {
@@ -11,27 +11,40 @@
   "source": "NK Stock Talk session 2026-10-03; rules doc NK_NIFTY_PREMIUM_RULES.md"
  },
  "levels": {
-  "spot": 25281.8,
-  "weekly_20sma": 24271.9,
-  "near_iv": 0.113,
+  "spot": 25146.2,
+  "weekly_20sma": 24262.1,
+  "near_iv": 0.117,
   "bias": "above 20W-SMA (call side)"
  },
- "board": [],
+ "board": [
+  {
+   "expiry": "2027-03-30",
+   "strike": 24950.0,
+   "opt": "PE",
+   "dte": 90,
+   "price": 306.4,
+   "vol": 37,
+   "fair": 328.1,
+   "discount": 0.066,
+   "edge_pts": 21.7,
+   "own_iv": 0.112
+  }
+ ],
  "blocked": [],
  "open": [
   {
    "id": 21,
    "side": "call",
    "entry": "2026-12-28",
-   "days": 2,
-   "points": -1.0,
+   "days": 3,
+   "points": -18.3,
    "structure": "calendar",
    "far": {
     "expiry": "2027-02-23",
     "strike": 26600.0,
     "qty": 195,
     "entry": 179.2,
-    "mark": 156.7,
+    "mark": 128.4,
     "exit": null,
     "exit_date": null
    },
@@ -41,7 +54,7 @@
      "strike": 25650.0,
      "qty": 195,
      "entry": 77.1,
-     "mark": 37.85,
+     "mark": 22.35,
      "exit": null,
      "exit_date": null
     }
@@ -52,7 +65,7 @@
      "strike": 25850.0,
      "qty": 195,
      "entry": 32.4,
-     "mark": 14.65,
+     "mark": 10.15,
      "exit": null,
      "exit_date": null
     }
@@ -372,7 +385,7 @@
   "wins": 13,
   "win_rate": 81.2,
   "realized": 143867.75,
-  "unrealized": -195.0,
+  "unrealized": -3568.5,
   "realized_gross": 143867.75,
   "costs": 40961.4,
   "realized_net_est": 102906.35,
