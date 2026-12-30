@@ -1,16 +1,16 @@
 {
- "updated_at": "31 Dec 2026 04:49:27 IST",
+ "updated_at": "31 Dec 2026 05:04:31 IST",
  "engine": "cloud gc desk (GitHub Actions relay — no Mac needed)",
  "markets": [
   {
    "symbol": "BTC",
    "yahoo": "BTC-USD",
    "session": "2026-12-30",
-   "open": 48029.26171875,
-   "high": 49834.671875,
-   "low": 47649.73046875,
-   "ltp": 49741.25,
-   "chg_pct": 3.56,
+   "open": 48029.25,
+   "high": 49900.0,
+   "low": 47649.359375,
+   "ltp": 49764.171875,
+   "chg_pct": 3.61,
    "minutes_since_open": null,
    "entry_window_open": false,
    "ol": false,
