@@ -1,6 +1,6 @@
 {
  "version": 1,
- "next_id": 87,
+ "next_id": 89,
  "trades": [
   {
    "id": 1,
@@ -2320,6 +2320,58 @@
    "ltp": 1272.4,
    "live_pnl": 84.7,
    "live_pct": 0.94
+  },
+  {
+   "id": 87,
+   "symbol": "TATAINVEST",
+   "side": "SELL",
+   "setup": "IHM-SELL",
+   "signal_date": "2026-12-30",
+   "entry_date": "2026-12-30",
+   "entry_time": "10:19",
+   "entry": 567.15,
+   "qty": 17,
+   "invested": 9641.55,
+   "rsi_entry": 32.9,
+   "sl": 575.7,
+   "tgt": 554.33,
+   "status": "OPEN",
+   "exit_date": "",
+   "exit_time": "",
+   "exit": 0.0,
+   "reason": "",
+   "pnl": 0.0,
+   "htf_weekly": "SELL-MOMENTUM",
+   "htf_daily": "SELL-MOMENTUM",
+   "notes": "HTF SELL-MOMENTUM/SELL-MOMENTUM → 1H IHM-SELL",
+   "ltp": 567.15,
+   "live_pnl": 0.0
+  },
+  {
+   "id": 88,
+   "symbol": "VEDL",
+   "side": "SELL",
+   "setup": "IHM-SELL",
+   "signal_date": "2026-12-30",
+   "entry_date": "2026-12-30",
+   "entry_time": "10:19",
+   "entry": 222.79,
+   "qty": 44,
+   "invested": 9802.76,
+   "rsi_entry": 48.9,
+   "sl": 226.43,
+   "tgt": 217.33,
+   "status": "OPEN",
+   "exit_date": "",
+   "exit_time": "",
+   "exit": 0.0,
+   "reason": "",
+   "pnl": 0.0,
+   "htf_weekly": "SELL-MOMENTUM",
+   "htf_daily": "SELL-MOMENTUM",
+   "notes": "HTF SELL-MOMENTUM/SELL-MOMENTUM → 1H IHM-SELL",
+   "ltp": 222.79,
+   "live_pnl": 0.0
   }
  ]
 }
