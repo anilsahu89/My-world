@@ -1,16 +1,16 @@
 {
  "date": "2026-12-30",
- "updated_at": "30 Dec 2026 13:01:23 IST",
+ "updated_at": "30 Dec 2026 13:31:25 IST",
  "desk": "Intraday HM",
  "rule": "Intraday HM — HTF bias (weekly+daily) then 1H entry. BUY: weekly&daily BUY → 1H momentum. SELL: weekly&daily SELL → 1H sell-zone. EOD 15:15 · SL 3×1H · 1.5R · RSI86/HM-FLIP. ₹10k · max 5 · max 3/day · NSE-200.",
  "book": {
   "capital": 100000.0,
-  "open": 3,
-  "invested": 28894.91,
-  "realized": -1189.28,
-  "wins": 32,
+  "open": 2,
+  "invested": 19444.31,
+  "realized": -1011.65,
+  "wins": 33,
   "losses": 54,
-  "win_rate": 37.2
+  "win_rate": 37.9
  },
  "signals": [
   {
@@ -22,13 +22,6 @@
   },
   {
    "symbol": "VEDL",
-   "side": "SELL",
-   "weekly": "SELL-MOMENTUM",
-   "daily": "SELL-MOMENTUM",
-   "setup": "IHM-SELL"
-  },
-  {
-   "symbol": "APLAPOLLO",
    "side": "SELL",
    "weekly": "SELL-MOMENTUM",
    "daily": "SELL-MOMENTUM",
@@ -60,9 +53,9 @@
    "htf_weekly": "SELL-MOMENTUM",
    "htf_daily": "SELL-MOMENTUM",
    "notes": "HTF SELL-MOMENTUM/SELL-MOMENTUM → 1H IHM-SELL",
-   "ltp": 556.85,
-   "live_pnl": 175.1,
-   "live_pct": 1.82
+   "ltp": 556.0,
+   "live_pnl": 189.55,
+   "live_pct": 1.97
   },
   {
    "id": 88,
@@ -87,66 +80,12 @@
    "htf_weekly": "SELL-MOMENTUM",
    "htf_daily": "SELL-MOMENTUM",
    "notes": "HTF SELL-MOMENTUM/SELL-MOMENTUM → 1H IHM-SELL",
-   "ltp": 218.84,
-   "live_pnl": 173.8,
-   "live_pct": 1.77
-  },
-  {
-   "id": 89,
-   "symbol": "APLAPOLLO",
-   "side": "SELL",
-   "setup": "IHM-SELL",
-   "signal_date": "2026-12-30",
-   "entry_date": "2026-12-30",
-   "entry_time": "10:33",
-   "entry": 1575.1,
-   "qty": 6,
-   "invested": 9450.6,
-   "rsi_entry": 17.4,
-   "sl": 1597.99,
-   "tgt": 1540.77,
-   "status": "OPEN",
-   "exit_date": "",
-   "exit_time": "",
-   "exit": 0.0,
-   "reason": "",
-   "pnl": 0.0,
-   "htf_weekly": "SELL-MOMENTUM",
-   "htf_daily": "SELL-MOMENTUM",
-   "notes": "HTF SELL-MOMENTUM/SELL-MOMENTUM → 1H IHM-SELL",
-   "ltp": 1548.7,
-   "live_pnl": 158.4,
-   "live_pct": 1.68
+   "ltp": 218.01,
+   "live_pnl": 210.32,
+   "live_pct": 2.15
   }
  ],
  "closed": [
-  {
-   "id": 7,
-   "symbol": "ASTRAL",
-   "side": "SELL",
-   "setup": "IHM-SELL",
-   "signal_date": "2026-11-20",
-   "entry_date": "2026-11-20",
-   "entry_time": "10:19",
-   "entry": 1241.4,
-   "qty": 8,
-   "invested": 9931.2,
-   "rsi_entry": 44.1,
-   "sl": 1256.91,
-   "tgt": 1218.14,
-   "status": "CLOSED",
-   "exit_date": "2026-11-20",
-   "exit_time": "12:02",
-   "exit": 1246.9,
-   "reason": "HM-FLIP",
-   "pnl": -73.79,
-   "htf_weekly": "SELL-MOMENTUM",
-   "htf_daily": "SELL-MOMENTUM",
-   "notes": "HTF SELL-MOMENTUM/SELL-MOMENTUM → 1H IHM-SELL",
-   "ltp": 1246.9,
-   "live_pnl": -44.0,
-   "live_pct": -0.44
-  },
   {
    "id": 8,
    "symbol": "COALINDIA",
@@ -2279,6 +2218,33 @@
    "ltp": 1272.4,
    "live_pnl": 84.7,
    "live_pct": 0.94
+  },
+  {
+   "id": 89,
+   "symbol": "APLAPOLLO",
+   "side": "SELL",
+   "setup": "IHM-SELL",
+   "signal_date": "2026-12-30",
+   "entry_date": "2026-12-30",
+   "entry_time": "10:33",
+   "entry": 1575.1,
+   "qty": 6,
+   "invested": 9450.6,
+   "rsi_entry": 17.4,
+   "sl": 1597.99,
+   "tgt": 1540.77,
+   "status": "CLOSED",
+   "exit_date": "2026-12-30",
+   "exit_time": "13:31",
+   "exit": 1540.77,
+   "reason": "TGT",
+   "pnl": 177.63,
+   "htf_weekly": "SELL-MOMENTUM",
+   "htf_daily": "SELL-MOMENTUM",
+   "notes": "HTF SELL-MOMENTUM/SELL-MOMENTUM → 1H IHM-SELL",
+   "ltp": 1541.4,
+   "live_pnl": 202.2,
+   "live_pct": 2.14
   }
  ],
  "entered_this_run": 0
