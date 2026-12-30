@@ -1,6 +1,6 @@
 {
  "version": 1,
- "next_id": 89,
+ "next_id": 90,
  "trades": [
   {
    "id": 1,
@@ -2344,8 +2344,9 @@
    "htf_weekly": "SELL-MOMENTUM",
    "htf_daily": "SELL-MOMENTUM",
    "notes": "HTF SELL-MOMENTUM/SELL-MOMENTUM → 1H IHM-SELL",
-   "ltp": 567.15,
-   "live_pnl": 0.0
+   "ltp": 566.8,
+   "live_pnl": 5.95,
+   "live_pct": 0.06
   },
   {
    "id": 88,
@@ -2370,7 +2371,34 @@
    "htf_weekly": "SELL-MOMENTUM",
    "htf_daily": "SELL-MOMENTUM",
    "notes": "HTF SELL-MOMENTUM/SELL-MOMENTUM → 1H IHM-SELL",
-   "ltp": 222.79,
+   "ltp": 222.33,
+   "live_pnl": 20.24,
+   "live_pct": 0.21
+  },
+  {
+   "id": 89,
+   "symbol": "APLAPOLLO",
+   "side": "SELL",
+   "setup": "IHM-SELL",
+   "signal_date": "2026-12-30",
+   "entry_date": "2026-12-30",
+   "entry_time": "10:33",
+   "entry": 1575.1,
+   "qty": 6,
+   "invested": 9450.6,
+   "rsi_entry": 17.4,
+   "sl": 1597.99,
+   "tgt": 1540.77,
+   "status": "OPEN",
+   "exit_date": "",
+   "exit_time": "",
+   "exit": 0.0,
+   "reason": "",
+   "pnl": 0.0,
+   "htf_weekly": "SELL-MOMENTUM",
+   "htf_daily": "SELL-MOMENTUM",
+   "notes": "HTF SELL-MOMENTUM/SELL-MOMENTUM → 1H IHM-SELL",
+   "ltp": 1575.1,
    "live_pnl": 0.0
   }
  ]
