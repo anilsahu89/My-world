@@ -1,5 +1,5 @@
 {
- "updated_at": "29 Dec 2026 17:28:32 IST",
+ "updated_at": "30 Dec 2026 17:26:45 IST",
  "rule": "QM (Quantity Model, NK's 'Trading as a Business'): signals from HM-buy / 52W-high / BB-Blast(d,w,m) on NIFTY-500 · ₹5k (5% of ₹1L) lots · max 2 new/day · +12% book half & trail at cost · RSI9≥86 exit all · hard stop −7% (STOP7), max 8 open · 50%-blocked circuit breaker",
  "note": "Daily-bar desk, scans after 17:30 IST. Position sizing is the edge — fills at next open.",
  "summary": {
@@ -10,7 +10,7 @@
   "losses": 7,
   "win_rate": 63.2,
   "realized": 1972.44,
-  "unrealized": -602.35,
+  "unrealized": -870.05,
   "invested": 39660.0,
   "circuit_breaker": false
  },
@@ -30,12 +30,12 @@
    "booked": 0.0,
    "avg_count": 0,
    "trail": false,
-   "sessions": 8,
-   "mark": 1220.199951171875,
+   "sessions": 9,
+   "mark": 1225.800048828125,
    "exit": null,
    "reason": null,
    "exit_date": null,
-   "pnl": -159.6,
+   "pnl": -137.2,
    "note": "BB squeeze rank 2% blast on d bars"
   },
   {
@@ -53,12 +53,12 @@
    "booked": 0.0,
    "avg_count": 0,
    "trail": false,
-   "sessions": 8,
-   "mark": 518.4000244140625,
+   "sessions": 9,
+   "mark": 525.5499877929688,
    "exit": null,
    "reason": null,
    "exit_date": null,
-   "pnl": -194.4,
+   "pnl": -130.05,
    "note": "BB squeeze rank 11% blast on d bars"
   },
   {
@@ -76,12 +76,12 @@
    "booked": 0.0,
    "avg_count": 0,
    "trail": false,
-   "sessions": 7,
-   "mark": 1606.4000244140625,
+   "sessions": 8,
+   "mark": 1596.199951171875,
    "exit": null,
    "reason": null,
    "exit_date": null,
-   "pnl": -10.8,
+   "pnl": -41.4,
    "note": "BB squeeze rank 12% blast on d bars"
   },
   {
@@ -99,12 +99,12 @@
    "booked": 0.0,
    "avg_count": 0,
    "trail": false,
-   "sessions": 6,
-   "mark": 2671.0,
+   "sessions": 7,
+   "mark": 2639.0,
    "exit": null,
    "reason": null,
    "exit_date": null,
-   "pnl": -118.0,
+   "pnl": -182.0,
    "note": "RSI9 73 V-turn above rising SMA20"
   },
   {
@@ -122,12 +122,12 @@
    "booked": 0.0,
    "avg_count": 0,
    "trail": false,
-   "sessions": 6,
-   "mark": 2240.0,
+   "sessions": 7,
+   "mark": 2230.0,
    "exit": null,
    "reason": null,
    "exit_date": null,
-   "pnl": 183.8,
+   "pnl": 163.8,
    "note": "RSI9 75 V-turn above rising SMA20"
   },
   {
@@ -145,12 +145,12 @@
    "booked": 0.0,
    "avg_count": 0,
    "trail": false,
-   "sessions": 5,
-   "mark": 4492.7001953125,
+   "sessions": 6,
+   "mark": 4450.10009765625,
    "exit": null,
    "reason": null,
    "exit_date": null,
-   "pnl": -222.3,
+   "pnl": -264.9,
    "note": "RSI9 63 V-turn above rising SMA20"
   },
   {
@@ -168,12 +168,12 @@
    "booked": 0.0,
    "avg_count": 0,
    "trail": false,
-   "sessions": 4,
-   "mark": 2828.0,
+   "sessions": 5,
+   "mark": 2775.0,
    "exit": null,
    "reason": null,
    "exit_date": null,
-   "pnl": -46.8,
+   "pnl": -152.8,
    "note": "BB squeeze rank 14% blast on d bars"
   },
   {
@@ -191,12 +191,12 @@
    "booked": 0.0,
    "avg_count": 0,
    "trail": false,
-   "sessions": 1,
-   "mark": 944.3499755859375,
+   "sessions": 2,
+   "mark": 926.0999755859375,
    "exit": null,
    "reason": null,
    "exit_date": null,
-   "pnl": -34.25,
+   "pnl": -125.5,
    "note": "RSI9 59 V-turn above rising SMA20"
   }
  ],

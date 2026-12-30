@@ -1,6 +1,6 @@
 {
- "date": "2026-12-29",
- "updated_at": "29 Dec 2026 17:28:32 IST",
+ "date": "2026-12-30",
+ "updated_at": "30 Dec 2026 17:26:45 IST",
  "nifty_gate": {
   "hm_buy_state": false,
   "above_sma20": false,
@@ -9,49 +9,175 @@
  "rule": "QM entry families: HM-buy (RSI9>55 V-turn, NIFTY in HM buy state) · 52-week closing high (vol ≥1.5x) · BB Blast squeeze on daily/weekly/monthly (NIFTY > SMA20) · 50-day return must beat NIFTY (RS-50 gate) · NIFTY-500 · ₹5cr turnover · entries capped 2/day by the desk",
  "signals": [
   {
-   "sym": "DIVISLAB",
+   "sym": "CPPLUS",
    "setup": "QM-BBd",
-   "rsi": 62.7,
-   "note": "BB squeeze rank 15% blast on d bars",
-   "close": 13253.0,
-   "date": "2026-12-29",
-   "rs50": 1.469
+   "rsi": 69.3,
+   "note": "BB squeeze rank 0% blast on d bars",
+   "close": 4720.5,
+   "date": "2026-12-30",
+   "rs50": 1.149
   },
   {
-   "sym": "360ONE",
+   "sym": "GLAND",
    "setup": "QM-BBd",
-   "rsi": 57.9,
-   "note": "BB squeeze rank 16% blast on d bars",
-   "close": 1295.0,
-   "date": "2026-12-29",
-   "rs50": 1.218
+   "rsi": 58.7,
+   "note": "BB squeeze rank 14% blast on d bars",
+   "close": 3370.9,
+   "date": "2026-12-30",
+   "rs50": 1.099
   },
   {
-   "sym": "KALYANKJIL",
+   "sym": "GRASIM",
    "setup": "QM-BBd",
-   "rsi": 58.4,
-   "note": "BB squeeze rank 15% blast on d bars",
-   "close": 726.0,
-   "date": "2026-12-29",
-   "rs50": 1.287
+   "rsi": 56.9,
+   "note": "BB squeeze rank 9% blast on d bars",
+   "close": 3176.0,
+   "date": "2026-12-30",
+   "rs50": 1.101
   },
   {
-   "sym": "BLS",
+   "sym": "POLICYBZR",
+   "setup": "QM-BBd",
+   "rsi": 61.9,
+   "note": "BB squeeze rank 0% blast on d bars",
+   "close": 1272.0,
+   "date": "2026-12-30",
+   "rs50": 1.178
+  },
+  {
+   "sym": "JYOTICNC",
+   "setup": "QM-BBd",
+   "rsi": 72.9,
+   "note": "BB squeeze rank 0% blast on d bars",
+   "close": 1204.5,
+   "date": "2026-12-30",
+   "rs50": 1.23
+  },
+  {
+   "sym": "LENSKART",
+   "setup": "QM-BBd",
+   "rsi": 67.3,
+   "note": "BB squeeze rank 0% blast on d bars",
+   "close": 745.0,
+   "date": "2026-12-30",
+   "rs50": 1.159
+  },
+  {
+   "sym": "LENSKART",
    "setup": "QM-HM",
-   "rsi": 71.3,
-   "note": "RSI9 71 V-turn above rising SMA20",
-   "close": 276.49,
-   "date": "2026-12-29",
-   "rs50": 1.256
+   "rsi": 67.3,
+   "note": "RSI9 67 V-turn above rising SMA20",
+   "close": 745.0,
+   "date": "2026-12-30",
+   "rs50": 1.159
+  },
+  {
+   "sym": "NYKAA",
+   "setup": "QM-HM",
+   "rsi": 62.0,
+   "note": "RSI9 62 V-turn above rising SMA20",
+   "close": 383.8,
+   "date": "2026-12-30",
+   "rs50": 1.134
+  },
+  {
+   "sym": "CRAFTSMAN",
+   "setup": "QM-52W",
+   "rsi": 75.5,
+   "note": "new 52w closing high 14193.0, vol 2.9x",
+   "close": 14193.0,
+   "date": "2026-12-30",
+   "rs50": 1.297
   },
   {
    "sym": "DIVISLAB",
    "setup": "QM-52W",
-   "rsi": 62.7,
-   "note": "new 52w closing high 13253.0, vol 1.5x",
-   "close": 13253.0,
-   "date": "2026-12-29",
-   "rs50": 1.469
+   "rsi": 83.4,
+   "note": "new 52w closing high 13290.0, vol 3.7x",
+   "close": 13290.0,
+   "date": "2026-12-30",
+   "rs50": 1.472
+  },
+  {
+   "sym": "CPPLUS",
+   "setup": "QM-52W",
+   "rsi": 69.3,
+   "note": "new 52w closing high 4720.5, vol 6.2x",
+   "close": 4720.5,
+   "date": "2026-12-30",
+   "rs50": 1.149
+  },
+  {
+   "sym": "GLENMARK",
+   "setup": "QM-52W",
+   "rsi": 79.0,
+   "note": "new 52w closing high 3412.5, vol 1.9x",
+   "close": 3412.5,
+   "date": "2026-12-30",
+   "rs50": 1.516
+  },
+  {
+   "sym": "PHOENIXLTD",
+   "setup": "QM-52W",
+   "rsi": 64.0,
+   "note": "new 52w closing high 2402.3, vol 4.9x",
+   "close": 2402.3,
+   "date": "2026-12-30",
+   "rs50": 1.253
+  },
+  {
+   "sym": "SUNPHARMA",
+   "setup": "QM-52W",
+   "rsi": 76.6,
+   "note": "new 52w closing high 2206.2, vol 1.5x",
+   "close": 2206.2,
+   "date": "2026-12-30",
+   "rs50": 1.251
+  },
+  {
+   "sym": "AEGISLOG",
+   "setup": "QM-52W",
+   "rsi": 90.0,
+   "note": "new 52w closing high 1618.6, vol 1.9x",
+   "close": 1618.6,
+   "date": "2026-12-30",
+   "rs50": 1.147
+  },
+  {
+   "sym": "JYOTICNC",
+   "setup": "QM-52W",
+   "rsi": 72.9,
+   "note": "new 52w closing high 1204.5, vol 2.8x",
+   "close": 1204.5,
+   "date": "2026-12-30",
+   "rs50": 1.23
+  },
+  {
+   "sym": "SONACOMS",
+   "setup": "QM-52W",
+   "rsi": 68.6,
+   "note": "new 52w closing high 1034.0, vol 2.8x",
+   "close": 1034.0,
+   "date": "2026-12-30",
+   "rs50": 1.291
+  },
+  {
+   "sym": "LENSKART",
+   "setup": "QM-52W",
+   "rsi": 67.3,
+   "note": "new 52w closing high 745.0, vol 3.7x",
+   "close": 745.0,
+   "date": "2026-12-30",
+   "rs50": 1.159
+  },
+  {
+   "sym": "BIOCON",
+   "setup": "QM-52W",
+   "rsi": 72.4,
+   "note": "new 52w closing high 448.4, vol 1.7x",
+   "close": 448.4,
+   "date": "2026-12-30",
+   "rs50": 1.274
   }
  ]
 }
