@@ -1,9 +1,9 @@
 {
- "fetched_at": "2026-12-31 00:01:37",
- "latest_date": "2026-12-30",
+ "fetched_at": "2026-12-31 16:47:05",
+ "latest_date": "2026-12-31",
  "universe_count": 197,
  "shorts_count": 0,
- "longs_count": 7,
+ "longs_count": 6,
  "shorts": [],
  "longs": [
   {
@@ -89,23 +89,6 @@
    "primary_range": 63.4,
    "primary_date": "2026-12-24",
    "alert_date": "2026-12-28",
-   "score": 26.8
-  },
-  {
-   "kind": "bb",
-   "type": "LONG",
-   "symbol": "RECLTD",
-   "entry_price": 278.35,
-   "sl_price": 275.53,
-   "target_price": 284.0,
-   "rr": 2.0,
-   "wick_pct": 75,
-   "vol_multiple": 1.5,
-   "rsi": 23,
-   "rsi_pass": false,
-   "primary_range": 5.65,
-   "primary_date": "2026-12-21",
-   "alert_date": "2026-12-22",
    "score": 26.8
   },
   {
