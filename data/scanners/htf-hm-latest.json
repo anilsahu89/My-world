@@ -1,20 +1,121 @@
 {
- "date": "2026-12-30",
- "updated_at": "30 Dec 2026 17:26:47 IST",
+ "date": "2026-12-31",
+ "updated_at": "31 Dec 2026 10:15:55 IST",
  "desk": "Intraday HM",
  "rule": "Intraday HM — HTF bias (weekly+daily) then 1H entry. BUY: weekly&daily BUY → 1H momentum. SELL: weekly&daily SELL → 1H sell-zone. EOD 15:15 · SL 3×1H · 1.5R · RSI86/HM-FLIP. ₹10k · max 5 · max 3/day · NSE-200.",
  "book": {
   "capital": 100000.0,
-  "open": 0,
-  "invested": 0,
+  "open": 3,
+  "invested": 27064.2,
   "realized": -611.8,
   "wins": 35,
   "losses": 54,
   "win_rate": 39.3
  },
- "signals": [],
+ "signals": [
+  {
+   "symbol": "GODREJPROP",
+   "side": "SELL",
+   "weekly": "SELL",
+   "daily": "SELL-MOMENTUM",
+   "setup": "IHM-SELL"
+  },
+  {
+   "symbol": "MUTHOOTFIN",
+   "side": "SELL",
+   "weekly": "SELL-MOMENTUM",
+   "daily": "SELL-MOMENTUM",
+   "setup": "IHM-SELL"
+  },
+  {
+   "symbol": "SBILIFE",
+   "side": "SELL",
+   "weekly": "SELL-MOMENTUM",
+   "daily": "SELL-MOMENTUM",
+   "setup": "IHM-SELL"
+  }
+ ],
  "monthly_watchlist": [],
- "open": [],
+ "open": [
+  {
+   "id": 90,
+   "symbol": "GODREJPROP",
+   "side": "SELL",
+   "setup": "IHM-SELL",
+   "signal_date": "2026-12-31",
+   "entry_date": "2026-12-31",
+   "entry_time": "10:15",
+   "entry": 1747.3,
+   "qty": 5,
+   "invested": 8736.5,
+   "rsi_entry": 42.3,
+   "sl": 1777.55,
+   "tgt": 1701.93,
+   "status": "OPEN",
+   "exit_date": "",
+   "exit_time": "",
+   "exit": 0.0,
+   "reason": "",
+   "pnl": 0.0,
+   "htf_weekly": "SELL",
+   "htf_daily": "SELL-MOMENTUM",
+   "notes": "HTF SELL/SELL-MOMENTUM → 1H IHM-SELL",
+   "ltp": 1747.3,
+   "live_pnl": 0.0
+  },
+  {
+   "id": 91,
+   "symbol": "MUTHOOTFIN",
+   "side": "SELL",
+   "setup": "IHM-SELL",
+   "signal_date": "2026-12-31",
+   "entry_date": "2026-12-31",
+   "entry_time": "10:15",
+   "entry": 2429.8,
+   "qty": 4,
+   "invested": 9719.2,
+   "rsi_entry": 45.1,
+   "sl": 2444.88,
+   "tgt": 2407.18,
+   "status": "OPEN",
+   "exit_date": "",
+   "exit_time": "",
+   "exit": 0.0,
+   "reason": "",
+   "pnl": 0.0,
+   "htf_weekly": "SELL-MOMENTUM",
+   "htf_daily": "SELL-MOMENTUM",
+   "notes": "HTF SELL-MOMENTUM/SELL-MOMENTUM → 1H IHM-SELL",
+   "ltp": 2429.8,
+   "live_pnl": 0.0
+  },
+  {
+   "id": 92,
+   "symbol": "SBILIFE",
+   "side": "SELL",
+   "setup": "IHM-SELL",
+   "signal_date": "2026-12-31",
+   "entry_date": "2026-12-31",
+   "entry_time": "10:15",
+   "entry": 1721.7,
+   "qty": 5,
+   "invested": 8608.5,
+   "rsi_entry": 44.2,
+   "sl": 1730.75,
+   "tgt": 1708.12,
+   "status": "OPEN",
+   "exit_date": "",
+   "exit_time": "",
+   "exit": 0.0,
+   "reason": "",
+   "pnl": 0.0,
+   "htf_weekly": "SELL-MOMENTUM",
+   "htf_daily": "SELL-MOMENTUM",
+   "notes": "HTF SELL-MOMENTUM/SELL-MOMENTUM → 1H IHM-SELL",
+   "ltp": 1721.7,
+   "live_pnl": 0.0
+  }
+ ],
  "closed": [
   {
    "id": 10,
@@ -2177,5 +2278,5 @@
    "live_pct": 2.14
   }
  ],
- "entered_this_run": 0
+ "entered_this_run": 3
 }
