@@ -1,5 +1,5 @@
 {
- "updated_at": "01 Jan 2027 12:18:29 IST",
+ "updated_at": "01 Jan 2027 12:22:15 IST",
  "feed": "angel",
  "feed_note": "Angel SmartAPI live feed (cloud, no Mac)",
  "status": "RUNNING",
@@ -30,18 +30,76 @@
  "vol_audit": {},
  "engine_errors": [],
  "summary": {
-  "open_count": 0,
+  "open_count": 3,
   "closed_count": 307,
-  "trades_today": 0,
+  "trades_today": 3,
   "today_pnl": 0,
   "realized_total": -2574.28,
   "unrealized": 0,
   "wins": 134,
   "losses": 173,
   "win_rate": 43.6,
-  "days": 52
+  "days": 53
  },
- "open": [],
+ "open": [
+  {
+   "id": 314,
+   "date": "2027-01-01",
+   "setup": "f3",
+   "symbol": "AFFLE",
+   "side": "BUY",
+   "qty": 1,
+   "entry_time": "12:21:31",
+   "entry_price": 1667.2,
+   "sl_price": 1524.04,
+   "exit_time": null,
+   "exit_price": null,
+   "reason": null,
+   "pnl": 0.0,
+   "feed": "angel-f3",
+   "drive_pct": 6.28,
+   "ltp": 1667.2,
+   "pnl_pct": 0.0
+  },
+  {
+   "id": 315,
+   "date": "2027-01-01",
+   "setup": "f3",
+   "symbol": "ANGELONE",
+   "side": "BUY",
+   "qty": 7,
+   "entry_time": "12:21:31",
+   "entry_price": 396.45,
+   "sl_price": 382.18,
+   "exit_time": null,
+   "exit_price": null,
+   "reason": null,
+   "pnl": 0.0,
+   "feed": "angel-f3",
+   "drive_pct": 2.75,
+   "ltp": 396.45,
+   "pnl_pct": 0.0
+  },
+  {
+   "id": 316,
+   "date": "2027-01-01",
+   "setup": "f3",
+   "symbol": "LAURUSLABS",
+   "side": "BUY",
+   "qty": 1,
+   "entry_time": "12:21:31",
+   "entry_price": 2713.0,
+   "sl_price": 2602.02,
+   "exit_time": null,
+   "exit_price": null,
+   "reason": null,
+   "pnl": 0.0,
+   "feed": "angel-f3",
+   "drive_pct": 2.21,
+   "ltp": 2713.0,
+   "pnl_pct": 0.0
+  }
+ ],
  "closed": [
   {
    "id": 311,
@@ -5744,6 +5802,16 @@
    "wins": 2,
    "losses": 1,
    "pnl": 50.9,
+   "cum": -2574.28
+  },
+  {
+   "date": "2027-01-01",
+   "trades": 3,
+   "ol": 0,
+   "oh": 0,
+   "wins": 0,
+   "losses": 0,
+   "pnl": 0,
    "cum": -2574.28
   }
  ]

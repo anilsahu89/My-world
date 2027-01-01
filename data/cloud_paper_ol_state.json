@@ -1,6 +1,6 @@
 {
  "version": 1,
- "next_id": 314,
+ "next_id": 317,
  "trades": [
   {
    "id": 1,
@@ -5570,10 +5570,64 @@
    "status": "CLOSED",
    "feed": "angel-f3",
    "drive_pct": 2.43
+  },
+  {
+   "id": 314,
+   "date": "2027-01-01",
+   "setup": "f3",
+   "symbol": "AFFLE",
+   "side": "BUY",
+   "qty": 1,
+   "entry_time": "12:21:31",
+   "entry_price": 1667.2,
+   "sl_price": 1524.04,
+   "exit_time": null,
+   "exit_price": null,
+   "reason": null,
+   "pnl": null,
+   "status": "OPEN",
+   "feed": "angel-f3",
+   "drive_pct": 6.28
+  },
+  {
+   "id": 315,
+   "date": "2027-01-01",
+   "setup": "f3",
+   "symbol": "ANGELONE",
+   "side": "BUY",
+   "qty": 7,
+   "entry_time": "12:21:31",
+   "entry_price": 396.45,
+   "sl_price": 382.18,
+   "exit_time": null,
+   "exit_price": null,
+   "reason": null,
+   "pnl": null,
+   "status": "OPEN",
+   "feed": "angel-f3",
+   "drive_pct": 2.75
+  },
+  {
+   "id": 316,
+   "date": "2027-01-01",
+   "setup": "f3",
+   "symbol": "LAURUSLABS",
+   "side": "BUY",
+   "qty": 1,
+   "entry_time": "12:21:31",
+   "entry_price": 2713.0,
+   "sl_price": 2602.02,
+   "exit_time": null,
+   "exit_price": null,
+   "reason": null,
+   "pnl": null,
+   "status": "OPEN",
+   "feed": "angel-f3",
+   "drive_pct": 2.21
   }
  ],
  "seeded": true,
- "f3_done_date": "2026-12-31",
+ "f3_done_date": "2027-01-01",
  "reentry_watch": [],
  "vol_blocked": {
   "date": "2026-12-23",
