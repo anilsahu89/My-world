@@ -1,15 +1,15 @@
 {
- "updated_at": "31 Dec 2026 17:07:18 IST",
+ "updated_at": "01 Jan 2027 20:52:05 IST",
  "overall": "stale",
  "checks": [
   {
    "id": "relay",
    "label": "Market poller / relay",
-   "status": "stale",
-   "detail": "board age 122m via paper_gc (limit 25m)",
-   "needs_fix": true,
+   "status": "ok",
+   "detail": "board ok (2.0m via paper_gc)",
+   "needs_fix": false,
    "fix": "relay",
-   "age_sec": 7301.2,
+   "age_sec": 118.1,
    "source": "paper_gc"
   },
   {
@@ -27,9 +27,9 @@
    "label": "Intraday O=L/O=H + F3",
    "path": "data/paper_ol.json",
    "status": "ok",
-   "age_min": 121.7,
-   "updated_at": "31 Dec 2026 15:05:36 IST",
-   "detail": "ok age=122m",
+   "age_min": 343.3,
+   "updated_at": "01 Jan 2027 15:08:47 IST",
+   "detail": "ok age=343m",
    "needs_fix": false,
    "fix": "nse",
    "open_count": 0
@@ -38,32 +38,34 @@
    "id": "gc",
    "label": "Gold / BTC (GC desk)",
    "path": "data/paper_gc.json",
-   "status": "stale",
-   "age_min": 121.7,
-   "updated_at": "31 Dec 2026 15:05:37 IST",
-   "detail": "stale 122m (limit 35m in live window)",
-   "needs_fix": true,
-   "fix": "gc"
+   "status": "ok",
+   "age_min": 2.0,
+   "updated_at": "01 Jan 2027 20:50:07 IST",
+   "detail": "ok age=2m",
+   "needs_fix": false,
+   "fix": "gc",
+   "open_count": 0
   },
   {
    "id": "btc_theta",
    "label": "BTC Theta",
    "path": "data/paper_btc_theta.json",
-   "status": "stale",
-   "age_min": 121.7,
-   "updated_at": "31 Dec 2026 15:05:37 IST",
-   "detail": "stale 122m (limit 35m in live window)",
-   "needs_fix": true,
-   "fix": "btc_theta"
+   "status": "ok",
+   "age_min": 7.0,
+   "updated_at": "01 Jan 2027 20:45:03 IST",
+   "detail": "ok age=7m",
+   "needs_fix": false,
+   "fix": "btc_theta",
+   "open_count": 0
   },
   {
    "id": "qm",
    "label": "QM Swing",
    "path": "data/paper_qm.json",
    "status": "stale",
-   "age_min": 1420.6,
-   "updated_at": "30 Dec 2026 17:26:45 IST",
-   "detail": "stale 1421m (limit 90m in live window)",
+   "age_min": 206.2,
+   "updated_at": "01 Jan 2027 17:25:51 IST",
+   "detail": "stale 206m (limit 90m in live window)",
    "needs_fix": true,
    "fix": "qm"
   },
@@ -71,22 +73,21 @@
    "id": "swing",
    "label": "Candle Swing",
    "path": "data/swing_picks.json",
-   "status": "ok",
-   "age_min": 1420.8,
-   "updated_at": "30 Dec 2026 17:26:31 IST",
-   "detail": "ok age=1421m",
-   "needs_fix": false,
-   "fix": "swing",
-   "open_count": 5
+   "status": "stale",
+   "age_min": 1644.2,
+   "updated_at": "31 Dec 2026 17:27:52 IST",
+   "detail": "stale 1644m (limit 90m in live window)",
+   "needs_fix": true,
+   "fix": "swing"
   },
   {
    "id": "ltp",
    "label": "NIFTY Long-Term Premium",
    "path": "data/paper_nifty_ltp.json",
    "status": "ok",
-   "age_min": 1236.3,
-   "updated_at": "30 Dec 2026 20:31 IST",
-   "detail": "ok age=1236m",
+   "age_min": 7.1,
+   "updated_at": "01 Jan 2027 20:45 IST",
+   "detail": "ok age=7m",
    "needs_fix": false,
    "fix": "ltp",
    "open_count": 1
@@ -96,9 +97,9 @@
    "label": "Future Arbitrage",
    "path": "data/paper_future_arb.json",
    "status": "ok",
-   "age_min": 1206.3,
-   "updated_at": "30 Dec 2026 21:01 IST",
-   "detail": "ok age=1206m",
+   "age_min": 7.1,
+   "updated_at": "01 Jan 2027 20:45 IST",
+   "detail": "ok age=7m",
    "needs_fix": false,
    "fix": "arb",
    "open_count": 0
@@ -106,24 +107,14 @@
  ],
  "fixes": [
   {
-   "id": "relay",
-   "result": "maybe_start_poller() called",
-   "reason": "board age 122m via paper_gc (limit 25m)"
-  },
-  {
-   "id": "gc",
-   "result": "gc tick ok",
-   "reason": "stale 122m (limit 35m in live window)"
-  },
-  {
-   "id": "btc_theta",
-   "result": "btc_theta tick ok",
-   "reason": "stale 122m (limit 35m in live window)"
-  },
-  {
    "id": "qm",
    "result": "qm run_day ok",
-   "reason": "stale 1421m (limit 90m in live window)"
+   "reason": "stale 206m (limit 90m in live window)"
+  },
+  {
+   "id": "swing",
+   "result": "swing run_day ok",
+   "reason": "stale 1644m (limit 90m in live window)"
   }
  ],
  "check_only": false
