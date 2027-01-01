@@ -1,20 +1,121 @@
 {
- "date": "2026-12-31",
- "updated_at": "31 Dec 2026 17:27:56 IST",
+ "date": "2027-01-01",
+ "updated_at": "01 Jan 2027 10:14:36 IST",
  "desk": "Intraday HM",
  "rule": "Intraday HM — HTF bias (weekly+daily) then 1H entry. BUY: weekly&daily BUY → 1H momentum. SELL: weekly&daily SELL → 1H sell-zone. EOD 15:15 · SL 3×1H · 1.5R · RSI86/HM-FLIP. ₹10k · max 5 · max 3/day · NSE-200.",
  "book": {
   "capital": 100000.0,
-  "open": 0,
-  "invested": 0,
+  "open": 3,
+  "invested": 28971.8,
   "realized": -698.3,
   "wins": 36,
   "losses": 56,
   "win_rate": 39.1
  },
- "signals": [],
+ "signals": [
+  {
+   "symbol": "APLAPOLLO",
+   "side": "SELL",
+   "weekly": "SELL-MOMENTUM",
+   "daily": "SELL-MOMENTUM",
+   "setup": "IHM-SELL"
+  },
+  {
+   "symbol": "ASTRAL",
+   "side": "SELL",
+   "weekly": "SELL-MOMENTUM",
+   "daily": "SELL-MOMENTUM",
+   "setup": "IHM-SELL"
+  },
+  {
+   "symbol": "AXISBANK",
+   "side": "BUY",
+   "weekly": "BUY-MOMENTUM",
+   "daily": "BUY",
+   "setup": "IHM-BUY"
+  }
+ ],
  "monthly_watchlist": [],
- "open": [],
+ "open": [
+  {
+   "id": 93,
+   "symbol": "APLAPOLLO",
+   "side": "SELL",
+   "setup": "IHM-SELL",
+   "signal_date": "2027-01-01",
+   "entry_date": "2027-01-01",
+   "entry_time": "10:14",
+   "entry": 1548.6,
+   "qty": 6,
+   "invested": 9291.6,
+   "rsi_entry": 32.7,
+   "sl": 1576.15,
+   "tgt": 1507.28,
+   "status": "OPEN",
+   "exit_date": "",
+   "exit_time": "",
+   "exit": 0.0,
+   "reason": "",
+   "pnl": 0.0,
+   "htf_weekly": "SELL-MOMENTUM",
+   "htf_daily": "SELL-MOMENTUM",
+   "notes": "HTF SELL-MOMENTUM/SELL-MOMENTUM → 1H IHM-SELL",
+   "ltp": 1548.6,
+   "live_pnl": 0.0
+  },
+  {
+   "id": 94,
+   "symbol": "ASTRAL",
+   "side": "SELL",
+   "setup": "IHM-SELL",
+   "signal_date": "2027-01-01",
+   "entry_date": "2027-01-01",
+   "entry_time": "10:14",
+   "entry": 1090.8,
+   "qty": 9,
+   "invested": 9817.2,
+   "rsi_entry": 29.6,
+   "sl": 1106.71,
+   "tgt": 1066.94,
+   "status": "OPEN",
+   "exit_date": "",
+   "exit_time": "",
+   "exit": 0.0,
+   "reason": "",
+   "pnl": 0.0,
+   "htf_weekly": "SELL-MOMENTUM",
+   "htf_daily": "SELL-MOMENTUM",
+   "notes": "HTF SELL-MOMENTUM/SELL-MOMENTUM → 1H IHM-SELL",
+   "ltp": 1090.8,
+   "live_pnl": 0.0
+  },
+  {
+   "id": 95,
+   "symbol": "AXISBANK",
+   "side": "BUY",
+   "setup": "IHM-BUY",
+   "signal_date": "2027-01-01",
+   "entry_date": "2027-01-01",
+   "entry_time": "10:14",
+   "entry": 1409.0,
+   "qty": 7,
+   "invested": 9863.0,
+   "rsi_entry": 64.7,
+   "sl": 1385.72,
+   "tgt": 1443.92,
+   "status": "OPEN",
+   "exit_date": "",
+   "exit_time": "",
+   "exit": 0.0,
+   "reason": "",
+   "pnl": 0.0,
+   "htf_weekly": "BUY-MOMENTUM",
+   "htf_daily": "BUY",
+   "notes": "HTF BUY-MOMENTUM/BUY → 1H IHM-BUY",
+   "ltp": 1409.0,
+   "live_pnl": 0.0
+  }
+ ],
  "closed": [
   {
    "id": 13,
@@ -2177,5 +2278,5 @@
    "live_pct": 0.62
   }
  ],
- "entered_this_run": 0
+ "entered_this_run": 3
 }
