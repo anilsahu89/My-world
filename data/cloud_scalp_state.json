@@ -15,8 +15,13 @@
    "r_multiple": 0.0,
    "lots": 2,
    "lot_qty": 65,
-   "status": "OPEN",
-   "structure": "trend-pullback"
+   "status": "CLOSED",
+   "structure": "trend-pullback",
+   "exit_bar": 0,
+   "exit_reason": "SL",
+   "exit_idx": 25173.2,
+   "pnl_pts": -109.0,
+   "pnl": -7081.75
   }
  ],
  "decisions": [
@@ -24,10 +29,15 @@
    "time": "10:46:16",
    "decision": "ENTRY",
    "detail": "VWAP bounce @ 25282.2 SL 25173.2 TGT 25500.1"
+  },
+  {
+   "time": "10:49:49",
+   "decision": "EXIT",
+   "detail": "NIFTY ATM CE SL @ 25173.2 -> -109.0 pts"
   }
  ],
  "day": "2027-01-01",
- "day_losses": 0,
+ "day_losses": 1,
  "done_date": "2027-01-01",
  "btc": {
   "position": null,
