@@ -2506,9 +2506,9 @@
    "htf_weekly": "SELL-MOMENTUM",
    "htf_daily": "SELL-MOMENTUM",
    "notes": "HTF SELL-MOMENTUM/SELL-MOMENTUM → 1H IHM-SELL",
-   "ltp": 1548.5,
-   "live_pnl": 0.6,
-   "live_pct": 0.01
+   "ltp": 1551.0,
+   "live_pnl": -14.4,
+   "live_pct": -0.15
   },
   {
    "id": 94,
@@ -2533,9 +2533,9 @@
    "htf_weekly": "SELL-MOMENTUM",
    "htf_daily": "SELL-MOMENTUM",
    "notes": "HTF SELL-MOMENTUM/SELL-MOMENTUM → 1H IHM-SELL",
-   "ltp": 1093.3,
-   "live_pnl": -22.5,
-   "live_pct": -0.23
+   "ltp": 1093.8,
+   "live_pnl": -27.0,
+   "live_pct": -0.28
   },
   {
    "id": 95,
@@ -2560,9 +2560,9 @@
    "htf_weekly": "BUY-MOMENTUM",
    "htf_daily": "BUY",
    "notes": "HTF BUY-MOMENTUM/BUY → 1H IHM-BUY",
-   "ltp": 1415.5,
-   "live_pnl": 45.5,
-   "live_pct": 0.46
+   "ltp": 1422.7,
+   "live_pnl": 95.9,
+   "live_pct": 0.97
   }
  ]
 }
