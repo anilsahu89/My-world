@@ -1,8 +1,31 @@
 {
  "version": 1,
- "next_id": 37,
- "trades": [],
- "decisions": [],
+ "next_id": 38,
+ "trades": [
+  {
+   "id": 37,
+   "setup": "VWAPBOUNCE",
+   "side": "CE",
+   "symbol": "NIFTY ATM CE",
+   "entry_date": "2027-01-01",
+   "entry_bar": 5,
+   "entry_idx": 25282.15,
+   "stop_idx": 25173.2,
+   "target_idx": 25500.05,
+   "r_multiple": 0.0,
+   "lots": 2,
+   "lot_qty": 65,
+   "status": "OPEN",
+   "structure": "trend-pullback"
+  }
+ ],
+ "decisions": [
+  {
+   "time": "10:46:16",
+   "decision": "ENTRY",
+   "detail": "VWAP bounce @ 25282.2 SL 25173.2 TGT 25500.1"
+  }
+ ],
  "day": "2027-01-01",
  "day_losses": 0,
  "done_date": "2027-01-01",
