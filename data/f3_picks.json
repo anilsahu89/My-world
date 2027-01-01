@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "scanned_at": "14:58:25",
+ "scanned_at": "15:01:53",
  "rule": "day's first 3 hourly candles same-side, each closing above the previous HIGH -> BUY | SL = candle-1 low - 0.5% | square-off 15:00 | NIFTY-gated | cutoff 13:30",
  "max_trades": 3,
  "signals": [
@@ -10,10 +10,10 @@
    "qty": 1,
    "entry": 1667.2,
    "sl": 1524.04,
-   "status": "OPEN",
-   "exit": null,
-   "reason": null,
-   "pnl": null
+   "status": "CLOSED",
+   "exit": 1681.3,
+   "reason": "EOD",
+   "pnl": 14.1
   },
   {
    "symbol": "ANGELONE",
@@ -21,10 +21,10 @@
    "qty": 7,
    "entry": 396.45,
    "sl": 382.18,
-   "status": "OPEN",
-   "exit": null,
-   "reason": null,
-   "pnl": null
+   "status": "CLOSED",
+   "exit": 394.75,
+   "reason": "EOD",
+   "pnl": -11.9
   },
   {
    "symbol": "LAURUSLABS",
@@ -32,10 +32,10 @@
    "qty": 1,
    "entry": 2713.0,
    "sl": 2602.02,
-   "status": "OPEN",
-   "exit": null,
-   "reason": null,
-   "pnl": null
+   "status": "CLOSED",
+   "exit": 2716.8,
+   "reason": "EOD",
+   "pnl": 3.8
   }
  ]
 }
