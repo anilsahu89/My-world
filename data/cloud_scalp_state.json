@@ -1,6 +1,6 @@
 {
  "version": 1,
- "next_id": 38,
+ "next_id": 39,
  "trades": [
   {
    "id": 37,
@@ -22,6 +22,23 @@
    "exit_idx": 25173.2,
    "pnl_pts": -109.0,
    "pnl": -7081.75
+  },
+  {
+   "id": 38,
+   "setup": "VWAPBOUNCE",
+   "side": "PE",
+   "symbol": "NIFTY ATM PE",
+   "entry_date": "2027-01-01",
+   "entry_bar": 19,
+   "entry_idx": 25264.05,
+   "stop_idx": 25277.1,
+   "target_idx": 25237.95,
+   "r_multiple": 0.0,
+   "lots": 1,
+   "lot_qty": 65,
+   "status": "OPEN",
+   "structure": "trend-pullback",
+   "reversal": true
   }
  ],
  "decisions": [
@@ -34,6 +51,11 @@
    "time": "10:49:49",
    "decision": "EXIT",
    "detail": "NIFTY ATM CE SL @ 25173.2 -> -109.0 pts"
+  },
+  {
+   "time": "14:16:49",
+   "decision": "REVERSAL",
+   "detail": "trend flip -> PE @ 25264.1 (half size)"
   }
  ],
  "day": "2027-01-01",
